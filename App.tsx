@@ -27,6 +27,7 @@ import {
   saveToken,
   SCOPES,
   SPOTIFY_CLIENT_ID,
+  SPOTIFY_LOGIN_ENABLED,
   Track,
 } from './src/spotify';
 
@@ -362,7 +363,7 @@ export default function App() {
           {deviceSupported && (
             <Text style={styles.loginNote}>YouTube Music, Spotify, MP3 çalar… hangisinden dinlersen. Hesap gerekmez.</Text>
           )}
-          {!!SPOTIFY_CLIENT_ID && (
+          {SPOTIFY_LOGIN_ENABLED && (
             <PressableScale
               style={[styles.btn, { backgroundColor: deviceSupported ? 'rgba(29,185,84,0.85)' : '#1DB954' }]}
               disabled={!request}

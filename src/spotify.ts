@@ -4,6 +4,9 @@ import type { MoodId } from './content';
 
 // https://developer.spotify.com/dashboard adresinden aldığınız Client ID
 export const SPOTIFY_CLIENT_ID = process.env.EXPO_PUBLIC_SPOTIFY_CLIENT_ID ?? '';
+// Spotify hesabıyla giriş yalnızca kişisel APK'da açıktır (Spotify geliştirici modu en fazla 5 kullanıcıya izin verir).
+// Play Store sürümünde kapalıdır; Spotify'dan dinleyenler "Telefonumda çalanlar" ile zaten görünür.
+export const SPOTIFY_LOGIN_ENABLED = !!SPOTIFY_CLIENT_ID && process.env.EXPO_PUBLIC_ENABLE_SPOTIFY === '1';
 
 export const discovery = {
   authorizationEndpoint: 'https://accounts.spotify.com/authorize',
