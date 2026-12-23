@@ -136,7 +136,7 @@ class Model:
 
     def _alt(self, idx):
         V = self.V
-        return (Metin(2, .4, 2).fit([V["soz"][i] for i in idx], V["Y"][idx]),
+        return (Metin(2, .4, 15).fit([V["soz"][i] for i in idx], V["Y"][idx]),
                 Metin(2, 1.0, 4).fit([V["ad"][i] for i in idx], V["Y"][idx]))
 
     def _ozn(self, idx, S, A):
