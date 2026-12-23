@@ -223,11 +223,8 @@ def tsx(betik, *arg):
     subprocess.run(["npx", "tsx", str(KOK / betik), *map(str, arg)], cwd=DEPO, check=True)
 
 
-def main():
-    ONB.mkdir(exist_ok=True)
-    S = [s for s in sozler.hepsi() if s["soz"]]
-    if len(S) < 300:
-        sys.exit(f"Yalnızca {len(S)} şarkının sözü alındı; ağ sorunu olabilir, eğitim durduruldu.")
+def hazirla(S):
+    """Şarkılardan modelin girdilerini çıkarır."""
     (ONB / "s.json").write_text(json.dumps(S), "utf-8")
     tsx("anahtar.ts", ONB / "s.json", ONB / "k.json")
     K = json.loads((ONB / "k.json").read_text())
@@ -239,6 +236,16 @@ def main():
     yar = Yardimci(H)
     V = {"ad": [s["sarki"] for s in S], "soz": [s["soz"] for s in S], "Y": Y, "kel": kel, "yar": yar.ham(metin),
          "ing": ingilizce(metin), "grup": np.array([duz(s["sanatci"]) for s in S])}
+    return V, yar, H, kel
+
+
+def main():
+    ONB.mkdir(exist_ok=True)
+    S = [s for s in sozler.hepsi() if s["soz"]]
+    if len(S) < 300:
+        sys.exit(f"Yalnızca {len(S)} şarkının sözü alındı; ağ sorunu olabilir, eğitim durduruldu.")
+    V, yar, H, kel = hazirla(S)
+    Y = V["Y"]
 
     P, n_tam = capraz(V)
     eski = kel + 1e-6 * Y.mean(0)  # kelime bulunamazsa en sık hâl

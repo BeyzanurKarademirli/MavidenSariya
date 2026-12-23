@@ -32,6 +32,7 @@ Ruh hâlini tahmin eden modeli kendimiz eğitiyoruz. Telefonda çalışır; API 
 
 - **Eğitim verisi:** `ai/veri/sarkilar.csv` (`şarkı|sanatçı|hâller|etiketleyen`). `taslak` yazanları yapay zekâ hazırladı; elle gözden geçirilmeleri gerekir. Sözler eğitim sırasında LRCLIB'den indirilir, depoya konmaz.
 - **Eğitmek:** `pip install -r ai/requirements.txt && npm run egit`. Sonuç `src/data/ruh-modeli.json` dosyasına yazılır, `src/ruhModeli.ts` onu kullanır.
+- **Toplu şarkı eklemek:** `python3 ai/tur.py yeni.csv`. Yeni şarkılar yalnızca eski şarkılardaki tahmini bozmuyorsa eklenir.
 - **Site:** `npm run site`. Şarkı dene, etiketi düzelt, **Eğitime gönder** de. `.github/workflows/model.yml` etiketleri ekler, modeli yeniden eğitir ve siteyi günceller. Yalnızca depo sahibi ve ekip üyelerinin etiketleri işlenir.
 - **Yeni model telefona ne zaman gelir?** Bir sonraki APK derlemesiyle (Actions → Android APK → Run workflow).
 - **Genel duygu verisi:** GoEmotions ve XED (CC BY 4.0).
