@@ -42,3 +42,8 @@ yarn-error.*
 
 .env
 *.zip
+
+# Yapay zekâ eğitimi: indirilen sözler ve ara dosyalar depoya girmez
+ai/.onbellek/
+__pycache__/
+site/model.js

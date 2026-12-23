@@ -11,6 +11,9 @@ on:
       - 'LICENSE'
       - '**.md'
       - 'screenshots/**'
+      - 'ai/**'
+      - 'site/**'
+      - '.github/workflows/model.yml'
   workflow_dispatch:
 
 permissions:

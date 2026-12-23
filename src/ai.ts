@@ -1,8 +1,12 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { MoodId } from './content';
+import { tahminEt } from './ruhModeli';
 import { Track } from './spotify';
 
-// Yapay zekâ ile tahmin: şarkı adı + sanatçı + söz, Mâverâ sunucusuna (Cloudflare Worker) gönderilir;
+// Önce kendi modelimiz (src/ruhModeli.ts) telefonda, internetsiz tahmin eder. Sunucu ayarlıysa ve açıksa
+// aşağıdaki sunucu yorumu onun yerine geçer; ulaşılamazsa kendi modelimizin tahmini kalır.
+//
+// Sunucuyla tahmin: şarkı adı + sanatçı + söz, Mâverâ sunucusuna (Cloudflare Worker) gönderilir;
 // sunucu Gemini'ye (olmazsa Cloudflare Workers AI'ya) sorar. Sunucuya kullanıcı kimliği gönderilmez.
 // Her şarkının sonucu telefonda saklanır; aynı şarkı tekrar sorulmaz.
 // Günlük hak: kullanıcı başına günde DAILY_LIMIT yeni şarkı. Dolunca telefondaki yöntemle devam edilir.
@@ -13,7 +17,7 @@ const ANALYZE_TRACKS = 12; // tahmine giren en son şarkılar
 const TIMEOUT_MS = 15_000;
 
 export type AiMoods = { moods: { id: MoodId; score: number }[]; reason?: string; provider?: string };
-export type AiStatus = 'ok' | 'limit' | 'off' | 'unavailable' | 'offline' | 'missing';
+export type AiStatus = 'yerel' | 'ok' | 'limit' | 'unavailable' | 'offline';
 export type AiInfo = { status: AiStatus; used: number; limit: number; analyzedNow: number };
 
 const K_ENABLED = 'ai:enabled';
@@ -56,12 +60,22 @@ export function songKey(t: Track) {
   return `${norm(t.name)}|${norm(t.artists[0] ?? '')}`;
 }
 
-/** Son şarkılara yapay zekâ sonucunu ekler. Hata/limit durumunda şarkılar olduğu gibi döner. */
-export async function attachAi(tracks: Track[]): Promise<{ tracks: Track[]; info: AiInfo }> {
+/** Kendi modelimizin tahminini ekler (hesap telefonda yapılır). */
+function attachLocal(tracks: Track[]): Track[] {
+  return tracks.map((t, i) => {
+    if (i >= ANALYZE_TRACKS) return t;
+    const ai = tahminEt(t.name, t.artists.join(', '), t.lyrics);
+    return ai ? { ...t, ai } : t;
+  });
+}
+
+/** Son şarkılara yapay zekâ sonucunu ekler. Sunucu yoksa ya da ulaşılamazsa kendi modelimizin tahmini kalır. */
+export async function attachAi(input: Track[]): Promise<{ tracks: Track[]; info: AiInfo }> {
+  const tracks = attachLocal(input);
   const quota = await getQuota();
   const base: AiInfo = { status: 'ok', used: quota.used, limit: quota.limit, analyzedNow: 0 };
-  if (!AI_URL) return { tracks, info: { ...base, status: 'missing' } };
-  if (!(await isAiEnabled())) return { tracks, info: { ...base, status: 'off' } };
+  if (!AI_URL) return { tracks, info: { ...base, status: 'yerel' } };
+  if (!(await isAiEnabled())) return { tracks, info: { ...base, status: 'yerel' } };
 
   const targets = tracks.slice(0, ANALYZE_TRACKS);
   const known: Record<string, AiMoods> = {};

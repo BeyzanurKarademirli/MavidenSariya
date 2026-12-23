@@ -54,9 +54,9 @@ export function Settings(p: Props) {
 
   const ai = p.aiInfo;
   const aiSub = !AI_URL
-    ? 'Bu sürümde yapay zekâ sunucusu ayarlı değil; tahmin telefondaki yöntemle yapılıyor.'
+    ? 'Mâverâ’nın kendi modeli telefonunda çalışıyor. Şarkıların yorumlanmak için dışarı gönderilmiyor.'
     : !p.aiEnabled
-      ? 'Kapalı: tahmin yalnızca şarkı sözü kelimeleri ve senin eğitiminle yapılıyor.'
+      ? 'Kapalı: yalnızca telefonundaki kendi modelimiz ve senin eğitimin kullanılıyor.'
       : `Şarkı adı, sanatçı ve sözler yorumlanmak üzere sunucuya gönderilir. Bugün ${ai?.used ?? 0} / ${ai?.limit ?? 40} yeni şarkı.`;
 
   return (
@@ -84,9 +84,9 @@ export function Settings(p: Props) {
 
             <Section title="Yapay zekâ tahmini">
               <Row
-                label="Yapay zekâ ile yorumla"
+                label={AI_URL ? 'Sunucudaki yapay zekâyı da kullan' : 'Kendi modelimiz'}
                 sub={aiSub}
-                right={<Switch value={p.aiEnabled && !!AI_URL} disabled={!AI_URL} onValueChange={p.onToggleAi} />}
+                right={AI_URL ? <Switch value={p.aiEnabled} onValueChange={p.onToggleAi} /> : undefined}
               />
               {!!AI_URL && (
                 <Row

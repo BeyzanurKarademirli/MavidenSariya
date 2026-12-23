@@ -28,7 +28,9 @@
     "android": "expo start --android",
     "ios": "expo start --ios",
     "web": "expo start --web",
-    "ayat": "tsx scripts/build-ayat.ts"
+    "ayat": "tsx scripts/build-ayat.ts",
+    "egit": "python3 ai/egit.py",
+    "site": "sh ai/site_kur.sh && python3 -m http.server 8080 -d site"
   },
   "private": true
 }

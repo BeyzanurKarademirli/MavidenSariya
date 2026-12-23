@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Mâverâ · Modeli eğit</title>
+<meta name="description" content="Şarkılardan ruh hâlini tahmin eden Mâverâ modelini dene, düzelt, eğit.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='15' fill='%23111'/><circle cx='16' cy='16' r='6' fill='%23e0a53a'/><circle cx='16' cy='16' r='1.5' fill='%23111'/></svg>">
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<section class="pikap" id="pikap">
+  <div class="tuval-kap"><canvas id="tuval" aria-label="Seçtiğin şarkıyı çalan pikap"></canvas></div>
+  <div class="masa">
+    <h1>Mâverâ şarkını dinlesin</h1>
+    <p class="giris">Bir şarkı seç. Modelimiz sözlerini okuyup hangi hâli taşıdığını söylesin. Yanılırsa düzelt, bir sonraki eğitimde öğrensin.</p>
+
+    <form id="ara" role="search">
+      <label for="soru">Şarkı ya da sanatçı</label>
+      <div class="ara-satir"><input id="soru" type="search" autocomplete="off" placeholder="Örneğin Firuze Sezen Aksu" maxlength="120"><button>Bul</button></div>
+      <ul id="adaylar" hidden></ul>
+    </form>
+    <button class="ikincil" id="siradaki" type="button">Listeden sıradaki şarkıyı sor</button>
+
+    <div id="sonuc" hidden>
+      <p class="calan" id="calan"></p>
+      <ol id="tahmin"></ol>
+      <p class="aciklama" id="aciklama"></p>
+      <fieldset>
+        <legend>Sence hangi hâl? En fazla üç tane seç.</legend>
+        <div id="haller"></div>
+      </fieldset>
+      <button id="ekle" type="button" disabled>Eğitime ekle</button>
+    </div>
+    <p id="mesaj" role="status"></p>
+  </div>
+</section>
+
+<aside class="sepet" id="sepet" hidden>
+  <span id="sepet-yazi"></span>
+  <button id="bosalt" type="button" class="ikincil">Boşalt</button>
+  <a id="gonder" target="_blank" rel="noopener">Eğitime gönder</a>
+</aside>
+
+<main>
+  <p class="ozet" id="ozet">Sonuçlar yükleniyor…</p>
+  <p class="durum" id="durum"></p>
+
+  <div class="ikili">
+    <section>
+      <h2>Şarkı ekledikçe ne oluyor?</h2>
+      <p class="alt">Gerçek hâl, modelin ilk üç tahmininden birinde mi? Aynı model daha az şarkıyla eğitilip denendi.</p>
+      <div class="grafik" id="g-egri"></div>
+    </section>
+    <section>
+      <h2>Eski yöntemle karşılaştırma</h2>
+      <p class="alt">Uygulama önceden yalnızca belirli kelimeleri sayıyordu.</p>
+      <div id="kiyas"></div>
+    </section>
+  </div>
+
+  <section>
+    <h2>Eğitim geçmişi</h2>
+    <div class="grafik kisa" id="g-gecmis" hidden></div>
+    <div class="tablo" id="t-gecmis"></div>
+  </section>
+
+  <section>
+    <h2>Hangi hâllerde yardıma ihtiyacı var?</h2>
+    <p class="alt">Çubuğun tamamı o hâlde etiketli şarkı sayısı, dolu kısmı modelin bulabildikleri. En az şarkısı olanlar üstte.</p>
+    <div id="g-haller"></div>
+  </section>
+
+  <section>
+    <h2>Eğitim şarkıları</h2>
+    <p class="alt">Taslak etiketleri yapay zekâ hazırladı, yanlış olabilir. Bir şarkıya dokun, pikaba koyup düzelt.</p>
+    <div class="suz"><label for="suz">Listede ara</label><input id="suz" type="search"><label class="kutucuk"><input id="yanlis" type="checkbox">Yalnızca modelin kaçırdıkları</label></div>
+    <div class="tablo uzun" id="t-sarki"></div>
+    <button class="ikincil" id="daha" type="button">Daha fazla göster</button>
+  </section>
+</main>
+
+<footer>
+  <p>Şarkı sözleri <a href="https://lrclib.net">LRCLIB</a>’den alınır, burada gösterilmez ve depoya konmaz. Genel duygu bilgisi: <a href="https://github.com/google-research/google-research/tree/master/goemotions">GoEmotions</a> ve <a href="https://github.com/Helsinki-NLP/XED">XED</a> (CC BY 4.0).</p>
+</footer>
+<div id="ipucu" role="status" hidden></div>
+<script type="module" src="uygulama.js"></script>
+</body>
+</html>

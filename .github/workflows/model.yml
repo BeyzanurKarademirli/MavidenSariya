@@ -1,0 +1,85 @@
+# Mâverâ'nın kendi modelini eğitir ve sonuç sitesini GitHub Pages'te yayınlar.
+# Ne zaman çalışır: siteden etiket gelince (issue), ai/ ya da site/ değişince, elle.
+name: Modeli eğit
+
+on:
+  push:
+    branches: [main]
+    paths: ['ai/**', 'site/**', 'src/mood.ts', 'src/ruhModeli.ts', '.github/workflows/model.yml']
+  issues:
+    types: [opened]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+  pages: write
+  id-token: write
+
+jobs:
+  egit:
+    # Etiketleri yalnızca depo sahibi ve ekip üyeleri gönderebilir
+    if: >-
+      github.event_name != 'issues' ||
+      (startsWith(github.event.issue.title, 'Etiket') &&
+       contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'), github.event.issue.author_association))
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    concurrency:
+      group: model
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.yayin.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+          cache: pip
+          cache-dependency-path: ai/requirements.txt
+      - run: npm ci
+      - run: pip install -r ai/requirements.txt
+      # İndirilen sözler depoya girmez, koşular arasında önbellekte durur
+      - uses: actions/cache@v4
+        with:
+          path: ai/.onbellek
+          key: sozler-${{ github.run_id }}
+          restore-keys: sozler-
+      - name: Gelen etiketleri işle
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/issues?state=open&per_page=100" > "$RUNNER_TEMP/issues.json"
+          python ai/etiket_al.py "$RUNNER_TEMP/issues.json" "$RUNNER_TEMP/islenen.txt"
+      - run: python -m unittest ai/test_ai.py
+      - run: python ai/egit.py
+      - run: npx tsc --noEmit
+      - name: Modeli ve sonucu depoya kaydet
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ai/veri src/data/ruh-modeli.json site/data
+          git diff --cached --quiet && exit 0
+          git commit -m "Model yeniden eğitildi"
+          git pull --rebase origin main
+          git push origin HEAD:main
+      - name: İşlenen etiket kayıtlarını kapat
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python -c "import json;k=json.load(open('site/data/sonuc.json'))['kosu'];print(f\"Etiketler eklendi, model {k['sarki']} şarkıyla yeniden eğitildi. İlk üç tahminde isabet: %{k['ilk3']*100:.1f}\")" > "$RUNNER_TEMP/yanit.txt"
+          while read -r no; do gh issue close "$no" --comment "$(cat "$RUNNER_TEMP/yanit.txt")"; done < "$RUNNER_TEMP/islenen.txt"
+      - run: sh ai/site_kur.sh
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: yayin
+        uses: actions/deploy-pages@v4

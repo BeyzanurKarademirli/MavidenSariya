@@ -630,6 +630,8 @@ function AiBadge({ info, usedAi, theme }: { info: AiInfo; usedAi: boolean; theme
     warn = true;
   } else if (info.status === 'ok' && usedAi) {
     text = `✨ Yapay zekâ ile yorumlandı · bugün ${info.used}/${info.limit}`;
+  } else if (info.status === 'yerel' && usedAi) {
+    text = '✨ Kendi modelimiz yorumladı · hesap telefonunda yapıldı';
   } else return null;
   return (
     <View style={[styles.aiBadge, warn && { borderColor: 'rgba(240,165,72,0.55)', backgroundColor: 'rgba(240,165,72,0.12)' }]}>

@@ -26,6 +26,16 @@ Liste üç kaynağın birleşimine dayanır:
 - **Cowen, Fang, Sauter & Keltner (PNAS, 2020)**, *What music makes us feel*: ABD ve Çin'de müziğin uyandırdığı 13 duygu boyutu (eğlence, sinir, kaygı, güzellik, sakinlik, hayalcilik, enerji, arzu, meydan okuma, neşe, hüzün, korku, zafer).
 - **Gazâlî, İhyâ-u Ulûmi'd-Dîn** – Münciyât (tövbe, sabır, şükür, havf, recâ, tevekkül, muhabbet, şevk, tefekkür) ve Mühlikât (gazap, haset) bölümlerindeki kalp hâlleri.
 
+## Kendi modelimiz
+
+Ruh hâlini tahmin eden modeli kendimiz eğitiyoruz. Telefonda çalışır; API anahtarı gerekmez.
+
+- **Eğitim verisi:** `ai/veri/sarkilar.csv` (`şarkı|sanatçı|hâller|etiketleyen`). `taslak` yazanları yapay zekâ hazırladı; elle gözden geçirilmeleri gerekir. Sözler eğitim sırasında LRCLIB'den indirilir, depoya konmaz.
+- **Eğitmek:** `pip install -r ai/requirements.txt && npm run egit`. Sonuç `src/data/ruh-modeli.json` dosyasına yazılır, `src/ruhModeli.ts` onu kullanır.
+- **Site:** `npm run site`. Şarkı dene, etiketi düzelt, **Eğitime gönder** de. `.github/workflows/model.yml` etiketleri ekler, modeli yeniden eğitir ve siteyi günceller. Yalnızca depo sahibi ve ekip üyelerinin etiketleri işlenir.
+- **Yeni model telefona ne zaman gelir?** Bir sonraki APK derlemesiyle (Actions → Android APK → Run workflow).
+- **Genel duygu verisi:** GoEmotions ve XED (CC BY 4.0).
+
 ## Ayet ve hadisler
 
 - **Ayetler (393 referans, 287 farklı ayet; hâl başına 10–16):** `src/content.ts` içinde yalnızca sure/ayet numarası tutulur. Meal ve Arapça metin `npm run ayat` komutuyla **Diyanet İşleri Başkanlığı meali** verisinden (tanzil.net `tr.diyanet`, `quran-json` paketi) `src/data/ayat.json` dosyasına üretilir. Uzun ayetlerde gösterilen kesit mealde **kelimesi kelimesine** geçmek zorundadır; geçmezse komut hata verir. Kesitli ayetlerde Arapça metin gösterilmez (tam metin ile kısmi meal karışmasın diye).

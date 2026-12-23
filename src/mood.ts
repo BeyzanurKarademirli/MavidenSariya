@@ -220,7 +220,8 @@ export function detectMood(allTracks: Track[], now = new Date(), model?: Model):
     const strength = Math.min(1, songTotal / 4); // yalnızca ad eşleşmesi (2 puan) yarım oy sayılır
     const vote = recency * strength;
     totalVotes += vote;
-    evidenceSum += strength * (t.ai?.moods?.length ? 2 : 1); // yapay zekânın okuduğu şarkı daha güçlü kanıt
+    // Büyük dil modelinin okuduğu şarkı daha güçlü kanıt; kendi modelimizin ('yerel') güveni sınamayla ayarlandı
+    evidenceSum += strength * (t.ai?.moods?.length && t.ai.provider !== 'yerel' ? 2 : 1);
     for (const m of ranked) scores[m] += (vote * raw[m]) / songTotal;
   });
 
