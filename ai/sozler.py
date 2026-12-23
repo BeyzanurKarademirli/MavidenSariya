@@ -67,12 +67,20 @@ def hepsi(liste=None, cizgi=6):
     def f(s):
         try:
             return {**s, "soz": bul(s)}
-        except Exception as e:  # ağ hatası önbelleğe yazılmaz, sonraki koşuda yeniden denenir
-            print("indirilemedi:", s["sarki"], e, file=sys.stderr)
-            return {**s, "soz": ""}
+        except Exception:  # ağ hatası önbelleğe yazılmaz
+            return {**s, "soz": None}
 
     with ThreadPoolExecutor(cizgi) as h:
-        return list(h.map(f, liste))
+        out = list(h.map(f, liste))
+    # Servisin hız sınırına takılanlar tek tek, araya süre konarak yeniden denenir
+    for i, s in enumerate(out):
+        if s["soz"] is None:
+            time.sleep(1)
+            out[i] = f(s)
+            if out[i]["soz"] is None:
+                print("indirilemedi:", s["sarki"], file=sys.stderr)
+                out[i]["soz"] = ""
+    return out
 
 
 if __name__ == "__main__":
