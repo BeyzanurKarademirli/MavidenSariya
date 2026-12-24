@@ -24,6 +24,7 @@ label,legend{font-weight:600}
 #adaylar{list-style:none;background:#0b1322;border-radius:8px;overflow:hidden;margin-bottom:.9rem}
 #adaylar button{width:100%;background:none;color:inherit;border-radius:0;font-weight:500;text-align:left;display:block;border-bottom:1px solid var(--cizgi)}
 #adaylar button:hover{background:var(--yuzey)}
+#adaylar button:disabled,#adaylar button:disabled:hover{background:none;color:#8d9ab0}
 #adaylar small{color:var(--soluk);font-size:.9rem;margin-left:.4rem}
 #sonuc{margin-top:1.8rem}
 .calan{font-size:1.25rem;font-weight:650;line-height:1.3}

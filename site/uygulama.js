@@ -1,3 +1,5 @@
+import { ara } from './ara.js';
+
 const $ = id => document.getElementById(id);
 const el = (ad, sinif, yazi) => { const e = document.createElement(ad); if (sinif) e.className = sinif; if (yazi != null) e.textContent = yazi; return e; };
 const AZ = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -16,42 +18,52 @@ async function lrclib(p) {
   if (!r.ok) throw new Error(r.status);
   return (await r.json()).filter(x => x.plainLyrics);
 }
-let sorgu = 0;
-$('ara').onsubmit = async e => {
-  e.preventDefault();
-  const q = $('soru').value.trim(), no = ++sorgu;
-  if (!q) return;
+let sorgu = 0, bekle, aranan = '';
+async function sozBul(s) {
+  const ad = M.duz(s.ad), l = await lrclib({ track_name: s.ad, artist_name: s.sanatci });
+  return (l.find(x => M.duz(x.trackName) === ad) ?? l[0])?.plainLyrics;
+}
+async function aramaYap(q) {
+  if (!q || !M || q === aranan) return;
+  const no = ++sorgu; aranan = q;
   mesaj('Aranıyor…');
-  try {
-    const gorulen = new Set(), liste = [];
-    for (const x of await lrclib({ q })) {
-      // "Sanatçı - Şarkı (Official Audio)" gibi video adlarını sadeleştir
-      const sanatci = x.artistName.trim(), on = M.duz(sanatci) + ' ';
-      const parca = x.trackName.replace(/\s*[([][^)\]]*(official|audio|video|lyric|kay[ıi]t|remaster|klip)[^)\]]*[)\]]/gi, '').split(' - ');
-      if (parca.length > 1 && M.duz(parca[0]) + ' ' === on) parca.shift();
-      const s = { ad: parca.join(' - ').trim() || x.trackName, sanatci, soz: x.plainLyrics }, k = anahtar(s);
-      if (!gorulen.has(k) && liste.length < 6) { gorulen.add(k); liste.push(s); }
-    }
-    if (no !== sorgu) return;
-    mesaj(liste.length ? '' : 'Sözü bulunan bir şarkı çıkmadı. Sanatçı adını da yazmayı dene.');
-    $('adaylar').hidden = !liste.length;
-    $('adaylar').replaceChildren(...liste.map(s => {
-      const li = el('li'), b = el('button', '', s.ad); b.type = 'button'; b.append(el('small', '', s.sanatci));
-      b.onclick = () => { $('adaylar').hidden = true; cal(s); };
-      li.append(b); return li;
-    }));
-  } catch { mesaj('Şarkı servisine ulaşılamadı. Biraz sonra yeniden dene.'); }
+  let liste;
+  try { liste = await ara(q, V.sarkilar, M.duz); } catch {
+    if (no === sorgu) { aranan = ''; mesaj('Arama servislerine ulaşılamadı. Biraz sonra yeniden dene.'); }
+    return;
+  }
+  if (no !== sorgu) return;
+  mesaj(liste.length ? '' : 'Buna benzeyen bir şarkı bulamadım. Sanatçı adını da yazmayı dene.');
+  $('adaylar').hidden = !liste.length;
+  const dugme = liste.map(s => {
+    const b = el('button', '', s.ad); b.type = 'button'; b.append(el('small', '', s.sanatci));
+    b.onclick = () => cal(s); return b;
+  });
+  $('adaylar').replaceChildren(...dugme.map(b => { const li = el('li'); li.append(b); return li; }));
+  // Sözler önden aranır: sözü olmayan şarkı seçilip boşa çıkmasın
+  await new Promise(r => setTimeout(r, 500));
+  liste.forEach(async (s, i) => {
+    if (no !== sorgu || s.soz || V.sarkilar.some(x => anahtar(x) === anahtar(s))) return;
+    try { s.soz = await sozBul(s); } catch { return; }
+    if (!s.soz) { dugme[i].disabled = true; dugme[i].lastChild.textContent = `${s.sanatci}, sözü bulunamadı`; }
+  });
+}
+$('ara').onsubmit = e => { e.preventDefault(); clearTimeout(bekle); aranan = ''; aramaYap($('soru').value.trim()); };
+$('soru').oninput = () => {
+  clearTimeout(bekle);
+  const q = $('soru').value.trim();
+  if (q.length < 3) { sorgu++; aranan = ''; $('adaylar').hidden = true; mesaj(''); return; }
+  bekle = setTimeout(() => aramaYap(q), 450);
 };
 
 // ───────── Tahmin ─────────
 async function cal(s) {
-  $('adaylar').hidden = true;
+  clearTimeout(bekle); aranan = ''; $('adaylar').hidden = true;
   const no = ++sorgu, kayit = V.sarkilar.find(x => anahtar(x) === anahtar(s));
   if (!s.soz) {
     mesaj('Sözler okunuyor…');
     try {
-      const ad = M.duz(s.ad), l = await lrclib({ track_name: s.ad, artist_name: s.sanatci });
-      s = { ...s, soz: (l.find(x => M.duz(x.trackName) === ad) ?? l[0])?.plainLyrics };
+      s = { ...s, soz: await sozBul(s) };
     } catch { /* aşağıda söylenir */ }
     if (no !== sorgu) return;
   }
