@@ -16,13 +16,14 @@
 export type MoodId =
   // Zor anlar
   | 'huzun' | 'yas' | 'ayrilik' | 'kaygi' | 'korku' | 'ofke' | 'kirginlik' | 'kiskanclik'
-  | 'umutsuzluk' | 'yalnizlik' | 'yorgunluk' | 'pismanlik' | 'isyan'
+  | 'umutsuzluk' | 'yalnizlik' | 'yorgunluk' | 'pismanlik' | 'isyan' | 'ihanet' | 'bosluk'
   // Gönül
-  | 'ozlem' | 'ask' | 'sefkat' | 'dostluk' | 'aile'
+  | 'ozlem' | 'ask' | 'sefkat' | 'dostluk' | 'aile' | 'nostalji' | 'gurbet' | 'karsiliksiz' | 'affetme'
   // Canlılık
-  | 'nese' | 'cosku' | 'guc' | 'sukur' | 'umut'
+  | 'nese' | 'cosku' | 'guc' | 'sukur' | 'umut' | 'ozgurluk'
   // Derinlik ve dinginlik
-  | 'huzur' | 'hayranlik' | 'hayal' | 'varolus' | 'sezgi' | 'arayis' | 'kararsizlik' | 'sevk';
+  | 'huzur' | 'hayranlik' | 'hayal' | 'varolus' | 'sezgi' | 'arayis' | 'kararsizlik' | 'sevk'
+  | 'sabir' | 'tevekkul';
 
 export type MoodGroup = 'zor' | 'gonul' | 'canli' | 'derin';
 
@@ -63,18 +64,25 @@ export const MOODS: Record<MoodId, Mood> = {
   yorgunluk: m('yorgunluk', 'zor', 'Yorgunluk', '🌫️', '#6B7A80', 'Bedenin ya da ruhun biraz tükenmiş.'),
   pismanlik: m('pismanlik', 'zor', 'Pişmanlık', '🥀', '#6E4F5E', 'Geçmişte kalan bir şey içini sızlatıyor.'),
   isyan: m('isyan', 'zor', 'İsyan', '✊', '#9E3D2C', 'Haksızlığa, düzene, kurallara kafa tutuyorsun.'),
+  ihanet: m('ihanet', 'zor', 'İhanet', '🗡️', '#6B2F3A', 'Güvendiğin biri sözünü tutmamış, seni aldatmış.'),
+  bosluk: m('bosluk', 'zor', 'Boşluk / Hissizlik', '🫥', '#5A5F66', 'İçin boşalmış, pek bir şey hissetmiyor gibisin.'),
 
   ozlem: m('ozlem', 'gonul', 'Özlem', '🌙', '#3E5C76', 'Birini, bir yeri ya da bir zamanı özlüyorsun.'),
   ask: m('ask', 'gonul', 'Aşk', '❤️', '#B03A5B', 'Kalbin birine ya da bir şeye bağlanmış.'),
   sefkat: m('sefkat', 'gonul', 'Şefkat', '🤲', '#B5717B', 'İçinde bir yumuşaklık, korumak isteği var.'),
   dostluk: m('dostluk', 'gonul', 'Dostluk', '🤝', '#C0763A', 'Sevdiklerinle bir arada olmanın havası var.'),
   aile: m('aile', 'gonul', 'Aile', '🏡', '#A0674B', 'Annen, baban, yuvan aklında.'),
+  nostalji: m('nostalji', 'gonul', 'Nostalji', '📻', '#9A6B3F', 'Eski günlere, geçip giden zamana dalmışsın.'),
+  gurbet: m('gurbet', 'gonul', 'Gurbet / Memleket', '🧳', '#6A5A3C', 'Aklın evinde, memleketinde; uzaktasın.'),
+  karsiliksiz: m('karsiliksiz', 'gonul', 'Karşılıksız Aşk', '🌹', '#8E3A6B', 'Seviyorsun ama karşılığını bulamıyorsun.'),
+  affetme: m('affetme', 'gonul', 'Affetme / Barışma', '🕊️', '#6F8FA0', 'Kırgınlığı bırakmak, barışmak istiyorsun.'),
 
   nese: m('nese', 'canli', 'Neşe', '☀️', '#D08C2F', 'Keyfin yerinde, yüzün gülüyor.'),
   cosku: m('cosku', 'canli', 'Coşku / Enerji', '⚡', '#D0632F', 'Enerjin tavan, harekete geçmek istiyorsun.'),
   guc: m('guc', 'canli', 'Güç / Zafer', '🏆', '#9C7A1E', 'Kendini güçlü, kazanmış hissediyorsun.'),
   sukur: m('sukur', 'canli', 'Şükür', '🌾', '#8A8A2E', 'Sahip olduklarının farkındasın.'),
   umut: m('umut', 'canli', 'Umut', '🌅', '#C9874B', 'Yeni bir başlangıca hazırlanıyorsun.'),
+  ozgurluk: m('ozgurluk', 'canli', 'Özgürlük', '🦅', '#3F86A8', 'Bağlarından kurtulup kendi yolunu çizmek istiyorsun.'),
 
   huzur: m('huzur', 'derin', 'Huzur', '🍃', '#4F8A6B', 'Sakin ve dingin bir hâldesin.'),
   hayranlik: m('hayranlik', 'derin', 'Hayranlık', '✨', '#3C6E8F', 'Güzelliğe, yaratılışa hayret ediyorsun.'),
@@ -84,6 +92,8 @@ export const MOODS: Record<MoodId, Mood> = {
   arayis: m('arayis', 'derin', 'Arayış', '🧭', '#4A6B6B', 'Bir yol, bir yön, kendini arıyorsun.'),
   kararsizlik: m('kararsizlik', 'derin', 'Kararsızlık', '⚖️', '#6A6F7A', 'İki yol arasında kalmışsın.'),
   sevk: m('sevk', 'derin', 'Manevi Coşku', '🕌', '#2F6B5A', 'Kalbin Rabbine doğru bir şevkle çarpıyor.'),
+  sabir: m('sabir', 'derin', 'Sabır', '⏳', '#7A6A4F', 'Zor bir zamanı dişini sıkıp bekleyerek geçiriyorsun.'),
+  tevekkul: m('tevekkul', 'derin', 'Tevekkül', '🌊', '#2F6F7E', 'Elinden geleni yapıp gerisini bırakıyorsun.'),
 };
 
 const a = (surahNo: number, ayah: string, excerpt?: string): Ayah => ({ kind: 'ayet', surahNo, ayah, excerpt });
@@ -219,6 +229,18 @@ export const CONTENT: Record<MoodId, Item[]> = {
     h('Buhârî, Mezâlim 4', '"Zalim de olsa mazlum da olsa kardeşine yardım et." "Ey Allah\'ın Resulü! Mazluma yardım ederiz; ama zalime nasıl yardım ederiz?" "Onu zulümden alıkoyarsın."'),
     H.guclu,
   ],
+  ihanet: [
+    a(8, '62', 'Seni aldatmak isterlerse, bil ki şüphesiz Allah sana kafidir.'), a(12, '18', 'artık bana güzelce sabır gerekir. Anlattıklarınıza ancak Allah\'tan yardım istenir'), a(12, '52'), a(14, '42'), a(16, '91', 'Allah\'ı kendinize kefil kılarak sağlama bağladığınız yeminleri bozmayın.'), a(17, '34', 'Ahdi de yerine getirin, doğrusu verilen ahidde sorumluluk vardır'), a(13, '20'), a(2, '9'), a(3, '173', '"Allah bize yeter. O ne güzel Vekil\'dir" dediler'), a(4, '107'), a(42, '40', 'Ama kim affeder ve barışırsa, onun ecri Allah\'a aittir.'), a(23, '8'), a(16, '126-127'),
+    h('Buhârî, İman 24; Müslim, İman 107', 'Münafığın alameti üçtür: Konuştuğunda yalan söyler, söz verdiğinde sözünde durmaz, kendisine bir şey emanet edildiğinde hıyanet eder.'),
+    h('Müslim, İman 164', 'Bizi aldatan bizden değildir.'),
+    h('Buhârî, Edeb 83; Müslim, Zühd 63', 'Mümin aynı delikten iki defa ısırılmaz.'),
+  ],
+  bosluk: [
+    a(57, '16', 'İnananların gönüllerinin Allah\'ı anması ve O\'ndan inen gerçeğe içten bağlanması zamanı daha gelmedi mi?'), a(57, '17'), a(13, '28'), a(94, '7-8'), a(23, '115', 'Sizi boşuna yarattığımızı ve Bize döndürülmeyeceğinizi mi sandınız?'), a(94, '1-4'), a(2, '152'), a(2, '186'), a(50, '16'), a(93, '3'), a(6, '122', 'Ölü iken kalbini diriltip, insanlar arasında yürürken önünü aydınlatacak bir nur verdiğimiz kimsenin durumu, karanlıklarda kalıp çıkamayan kimsenin durumu gibi midir?'), a(59, '19'),
+    h('Tirmizî, Daavât 89', 'Ey kalpleri evirip çeviren Allah\'ım! Kalbimi dinin üzere sabit kıl.'),
+    h('Buhârî, Rikâk 1', 'İki nimet vardır ki insanların çoğu onların kıymetini bilmez: Sağlık ve boş vakit.'),
+    H.kudsiYakinlik,
+  ],
 
   // ───────── Gönül ─────────
   ozlem: [
@@ -266,6 +288,29 @@ export const CONTENT: Record<MoodId, Item[]> = {
     h('Buhârî, Edeb 2; Müslim, Birr 1', 'Bir adam: "Ey Allah\'ın Resulü! İyilik etmeme en layık kimdir?" diye sordu. "Annen" buyurdu. "Sonra kim?" dedi. "Annen" buyurdu. "Sonra kim?" dedi. "Annen" buyurdu. "Sonra kim?" dedi. "Baban" buyurdu.'),
     H.aileyeHayirli,
   ],
+  nostalji: [
+    a(3, '140', 'bu günleri bazen lehe, bazen de aleyhe döndürüp duruyoruz'), a(30, '54'), a(18, '46'), a(57, '20', 'Bilin ki, dünya hayatı oyun, oyalanma, süslenme, aranızda övünme ve daha çok mal ve çocuk sahibi olmaktan ibarettir.'), a(59, '18'), a(103, '1-3'), a(12, '100', 'O zaman Yusuf: "Babacığım! İşte bu, vaktiyle gördüğüm rüyanın çıkışıdır; Rabbim onu gerçekleştirdi.'), a(93, '4-5'), a(16, '96', 'Sizde olanlar tükenir ama, Allah katında olanlar sonsuzdur, tükenmez.'), a(57, '23'), a(55, '26-27'), a(40, '67'),
+    h('Hâkim, el-Müstedrek 4/341', 'Beş şey gelmeden önce beş şeyin kıymetini bil: İhtiyarlıktan önce gençliğin, hastalıktan önce sağlığın, fakirlikten önce zenginliğin, meşguliyetten önce boş vaktin ve ölümden önce hayatın.'),
+    h('Buhârî, Rikâk 1', 'İki nimet vardır ki insanların çoğu onların kıymetini bilmez: Sağlık ve boş vakit.'),
+  ],
+  gurbet: [
+    a(4, '100', 'Allah yolunda hicret eden kişi, yeryüzünde çok bereketli yer ve genişlik bulur.'), a(28, '22'), a(28, '24'), a(28, '85', 'seni döneceğin yere döndürecektir'), a(29, '26'), a(29, '56'), a(57, '4', 'Nerede olursanız olun, O, sizinle beraberdir.'), a(14, '37'), a(37, '99'), a(2, '156'), a(93, '6-8'), a(9, '40', 'inkar edenler onu Mekke\'den çıkardıklarında mağarada bulunan iki kişiden biri olarak Allah ona yardım etmişti. Arkadaşına (Ebu Bekir\'e) "Üzülme, Allah bizimledir" diyordu'),
+    H.garip,
+    h('Buhârî, Zekât 54; Müslim, Hac 462', 'Uhud, bizi seven ve bizim de kendisini sevdiğimiz bir dağdır.'),
+    h('Tirmizî, Birr 7; Ebû Dâvûd, Vitir 29', 'Üç dua vardır ki kabul edileceğinde şüphe yoktur: Mazlumun duası, yolcunun duası ve babanın çocuğu için duası.'),
+  ],
+  karsiliksiz: [
+    a(2, '216', 'İhtimal ki hoşlanmadığınız şey sizin iyiliğinizedir ve ihtimal ki sevdiğiniz bir şey sizin kötülüğünüzedir. Siz bilmezsiniz, Allah bilir'), a(57, '23'), a(94, '5-6'), a(12, '86'), a(2, '153'), a(65, '7', 'Allah, güçlükten sonra kolaylık verir'), a(94, '7-8'), a(39, '10', 'Yalnız sabredenlere, ecirleri sonsuz olarak ödenecektir'), a(10, '107', 'Allah sana bir sıkıntı verirse, onu O\'ndan başkası gideremez. Sana bir iyilik dilerse O\'nun nimetini engelleyecek yoktur.'), a(13, '28'), a(2, '186'), a(93, '4-5'),
+    H.sevdigiIle,
+    h('Tirmizî, Birr 60', 'Sevdiğini ölçülü sev; olur ki bir gün buğzettiğin olur. Buğzettiğine de ölçülü buğzet; olur ki bir gün sevdiğin olur.'),
+    h('Tirmizî, Daavât 72', 'Allah\'ım! Senden seni sevmeyi, seni sevenleri sevmeyi ve beni senin sevgine ulaştıracak amelleri sevmeyi isterim.'),
+  ],
+  affetme: [
+    a(3, '134'), a(4, '149'), a(7, '199'), a(24, '22', 'affetsinler, geçsinler. Allah\'ın sizi bağışlamasından hoşlanmaz mısınız? Allah bağışlayandır, merhametli olandır'), a(41, '34'), a(42, '40', 'Ama kim affeder ve barışırsa, onun ecri Allah\'a aittir.'), a(42, '43'), a(12, '92', 'Yusuf: "Bugün azarlanacak değilsiniz, Allah sizi bağışlar. O, merhametlilerin merhametlisidir.'), a(64, '14', 'siz affeder, suçlarını örter ve bağışlarsanız bilin ki Allah da bağışlar ve acır'), a(15, '85', 'O halde yumuşak ve iyi davran'), a(2, '237', 'bağışlamanız Allah\'tan sakınmaya daha uygundur. Aranızdaki iyiliği unutmayın.'), a(2, '263'),
+    H.izzet,
+    H.rahmet,
+    h('Buhârî, Edeb 62; Müslim, Birr 25', 'Bir müslümanın, din kardeşine üç günden fazla küs durması helal olmaz. Karşılaştıklarında biri bir yana, diğeri öbür yana döner. Bunların en hayırlısı, önce selam verendir.'),
+  ],
 
   // ───────── Canlılık ─────────
   nese: [
@@ -305,6 +350,11 @@ export const CONTENT: Record<MoodId, Item[]> = {
     a(65, '2', 'Allah, kendisine karşı gelmekten sakınan kimseye kurtuluş yolu sağlar, ona beklemediği yerden rızık verir.'),
     a(94, '5-6'), a(7, '56', 'Allah\'a korkarak ve umutla yalvarın. Doğrusu Allah\'ın rahmeti iyi davrananlara yakındır'), a(93, '4-5'),
     H.rahmet, H.fidan, H.kudsiYakinlik,
+  ],
+  ozgurluk: [
+    a(2, '256', 'Dinde zorlama yoktur'), a(90, '12-13'), a(10, '99'), a(17, '70'), a(76, '3'), a(88, '21-22'), a(67, '19'), a(29, '56'), a(13, '11', 'Bir millet kendini bozmadıkça Allah onların durumunu değiştirmez.'), a(28, '21'), a(53, '39'), a(39, '53'),
+    h('Buhârî, Cihâd 171', 'Esiri kurtarın, aç olanı doyurun, hastayı ziyaret edin.'),
+    h('Ahmed b. Hanbel, Müsned 5/411', 'Arabın Arap olmayana, beyazın siyaha üstünlüğü yoktur; üstünlük ancak takva iledir.'),
   ],
 
   // ───────── Derinlik ve dinginlik ─────────
@@ -378,5 +428,16 @@ export const CONTENT: Record<MoodId, Item[]> = {
     a(57, '16', 'İnananların gönüllerinin Allah\'ı anması ve O\'ndan inen gerçeğe içten bağlanması zamanı daha gelmedi mi?'),
     h('Nesâî, Sehv 62', 'Allah\'ım! Senden, yüzüne bakmanın lezzetini ve sana kavuşmanın şevkini isterim.'),
     h('Buhârî, Rikâk 41; Müslim, Zikir 14', 'Kim Allah\'a kavuşmayı severse, Allah da ona kavuşmayı sever.'),
+  ],
+  sabir: [
+    a(2, '153'), a(2, '155-157'), a(3, '200', 'Sabredin, düşmanlarınızdan daha sabırlı olun'), a(8, '46', 'Sabredin, doğrusu Allah sabredenlerle beraberdir'), a(11, '115'), a(16, '127'), a(31, '17', 'başına gelene sabret; doğrusu bunlar, azmedilmeğe değer işlerdir'), a(39, '10', 'Yalnız sabredenlere, ecirleri sonsuz olarak ödenecektir'), a(70, '5'), a(74, '7'), a(94, '5-6'), a(103, '1-3'), a(12, '18', 'artık bana güzelce sabır gerekir. Anlattıklarınıza ancak Allah\'tan yardım istenir'),
+    h('Buhârî, Zekât 50; Müslim, Zekât 124', 'Kim sabretmeye çalışırsa Allah ona sabır verir. Hiç kimseye sabırdan daha hayırlı ve daha geniş bir nimet verilmemiştir.'),
+    h('Buhârî, Cenâiz 32; Müslim, Cenâiz 15', 'Asıl sabır, musibetin ilk geldiği andaki sabırdır.'),
+    H.mumininHali,
+  ],
+  tevekkul: [
+    a(3, '159', 'fakat karar verdin mi Allah\'a güven, doğrusu Allah güvenenleri sever'), a(3, '173', '"Allah bize yeter. O ne güzel Vekil\'dir" dediler'), a(8, '49', 'kim Allah\'a güvenirse bilmelidir ki Allah güçlüdür, hakimdir'), a(9, '51'), a(9, '129', 'Allah bana yeter; O\'ndan başka tanrı yoktur, yalnız O\'na güveniyorum'), a(11, '123'), a(14, '12'), a(25, '58'), a(33, '3'), a(40, '44', 'Ben işimi Allah\'a bırakıyorum. Doğrusu Allah, kulları görür'), a(64, '11'), a(65, '3', 'Allah\'a güvenen kimseye O yeter.'), a(2, '216', 'İhtimal ki hoşlanmadığınız şey sizin iyiliğinizedir ve ihtimal ki sevdiğiniz bir şey sizin kötülüğünüzedir. Siz bilmezsiniz, Allah bilir'),
+    h('Tirmizî, Kıyâmet 60', 'Bir adam: "Devemi bağlayıp mı tevekkül edeyim, bağlamadan mı?" diye sordu. "Önce bağla, sonra tevekkül et" buyurdu.'),
+    h('Tirmizî, Zühd 33; İbn Mâce, Zühd 14', 'Allah\'a hakkıyla tevekkül etseydiniz, sabah aç çıkıp akşam tok dönen kuşları rızıklandırdığı gibi sizi de rızıklandırırdı.'),
   ],
 };

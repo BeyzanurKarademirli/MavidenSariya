@@ -20,15 +20,15 @@ const KEYWORDS: Record<MoodId, string[]> = {
   kaygi: ['endişe', 'telaş', 'huzursuz', 'nefes alamı', 'boğuluyorum', 'sıkıştım', 'daraldım', 'bunaldım', 'kaygı', 'stres', 'panik', 'uykusuz', 'kaos', 'tedirgin', 'düşünce', 'anxiety', 'anxious', 'panic', 'pressure', 'stress', 'nervous', 'overthink', 'insomnia', 'chaos', 'help me'],
   korku: ['korku', 'kork', 'kabus', 'tehlike', 'karanlık', 'canavar', 'fear', 'scared', 'afraid', 'nightmare', 'monster', 'horror', 'ghost', 'dark', 'terror'],
   ofke: ['öfke', 'kızgın', 'sinirli', 'lanet', 'kahrol', 'defol', 'beddua', 'düşman', 'nefret', 'intikam', 'kavga', 'sinir', 'yakarım', 'yıkarım', 'hınç', 'rage', 'angry', 'hate', 'revenge', 'kill', 'burn', 'scream', '=mad', 'enemy', '=war', 'fight'],
-  kirginlik: ['kırgın', 'küs', 'incit', 'vefasız', 'ihanet', 'yalan', 'kandır', 'aldat', 'nankör', 'betray', 'liar', 'lies', 'fake', 'hurt me', 'backstab', 'trust', 'used me', 'cheat'],
+  kirginlik: ['kırgın', 'küs', 'incit', 'vefasız', 'yalan', 'kandır', 'nankör', 'liar', 'lies', 'fake', 'hurt me', 'trust', 'used me'],
   kiskanclik: ['kıskan', 'haset', 'başkası', 'rakip', 'jealous', 'envy', 'envious', 'green eyed', 'someone else'],
   umutsuzluk: ['çaresiz', 'çare yok', 'mahvol', 'bitik', 'dibe', 'son nefes', 'umutsuz', 'dayanamı', 'boşver', 'çıkış yok', 'kurtar', 'batıyorum', 'hopeless', 'helpless', 'give up', 'no way out', 'drowning', 'falling apart', 'sinking', 'can t go on', 'save me'],
-  yalnizlik: ['yalnız', 'tek başına', 'kimse', 'kimsesiz', 'sessiz', 'boşluk', 'ıssız', 'terk', 'gece', '=ay', 'aya', 'ayın', 'lonely', 'alone', 'nobody', 'no one', 'empty', 'solitude', 'isolation', 'by myself', 'night', 'moon'],
-  yorgunluk: ['yorgun', 'usandım', 'takatim', 'dermanım', 'halim yok', 'yoruldum', 'bitkin', 'uyku', 'tüken', 'ağır', 'bıktım', 'yeter', 'dinlen', 'tired', 'exhausted', 'sleep', 'numb', 'heavy', 'drained', 'burnout', 'weary'],
+  yalnizlik: ['yalnız', 'tek başına', 'kimse', 'kimsesiz', 'sessiz', 'ıssız', 'terk', 'gece', '=ay', 'aya', 'ayın', 'lonely', 'alone', 'nobody', 'no one', 'solitude', 'isolation', 'by myself', 'night', 'moon'],
+  yorgunluk: ['yorgun', 'usandım', 'takatim', 'dermanım', 'halim yok', 'yoruldum', 'bitkin', 'uyku', 'tüken', 'ağır', 'bıktım', 'yeter', 'dinlen', 'tired', 'exhausted', 'sleep', 'heavy', 'drained', 'burnout', 'weary'],
   pismanlik: ['pişman', 'özür', 'affet', 'hata', 'keşke', 'günah', 'geri al', 'suç', 'vicdan', 'tövbe', 'sorry', 'regret', 'forgive', 'mistake', 'apolog', 'wish i', 'guilty', 'my fault', 'take it back'],
-  isyan: ['isyan', 'başkaldır', 'kural', 'sistem', 'direniş', 'özgürlük', 'sokak', 'adalet', 'zulüm', 'rebel', 'riot', 'revolution', 'system', 'freedom', 'against', 'rules', 'outlaw', 'street', 'justice', 'resist'],
+  isyan: ['isyan', 'başkaldır', 'kural', 'sistem', 'direniş', 'sokak', 'adalet', 'zulüm', 'rebel', 'riot', 'revolution', 'system', 'against', 'rules', 'outlaw', 'street', 'justice', 'resist'],
   // Gönül
-  ozlem: ['özle', 'hasret', 'sıla', 'gurbet', 'uzak', 'hatıra', 'sensiz', '=dön', 'dönsen', 'dönmez', 'geri dön', 'dönüş', 'beni unutma', '=eski', 'eskiden', 'memleket', 'çocukluk', '=miss', 'missing', 'missed', 'far away', 'memories', 'remember', 'home', 'come back', 'nostalgia', 'used to', 'old days'],
+  ozlem: ['özle', 'hasret', 'uzak', 'hatıra', 'sensiz', '=dön', 'dönsen', 'dönmez', 'geri dön', 'dönüş', 'beni unutma', '=miss', 'missing', 'missed', 'far away', 'memories', 'remember', 'home', 'come back'],
   ask: ['aşk', 'aşık', 'aşığım', 'sevda', 'seviyorum', 'sevdim', 'sevdiğim', 'sevgilim', 'yâr', 'cananım', 'dilber', 'gönlüm', 'gönlümü', 'kalbimi', 'sevgi', 'güzel', 'sev', 'sevgili', 'kalbim', 'yarim', 'yare', 'canım', 'gönül', 'öpe', 'öpüş', 'öpücük', 'öptüm', 'gözlerin', 'birtanem', 'love', 'lover', 'kiss', 'darling', 'romance', 'baby', 'my heart', 'crush', 'valentine'],
   sefkat: ['şefkat', 'merhamet', 'bebek', 'ninni', 'kucak', 'yavrum', 'sarıl', 'koru', 'tender', 'hold me', 'hug', 'lullaby', 'gentle', '=care', 'caring', 'little one', 'angel', 'protect'],
   dostluk: ['dost', 'arkadaş', 'kardeş', 'birlikte', 'beraber', 'kanka', 'yoldaş', 'el ele', 'omuz', 'friend', 'together', 'brother', 'sister', 'buddy', 'homie', 'crew', 'count on me', 'stand by me'],
@@ -48,6 +48,15 @@ const KEYWORDS: Record<MoodId, string[]> = {
   arayis: ['arıyor', 'arayış', 'ararım', '=yol', 'yollar', 'yolun', 'yolum', 'kayboldum', 'nereye', 'yön', 'pusula', 'search', 'seeking', 'find', 'path', 'road', 'lost', 'wander', 'journey', 'where', 'direction', 'compass'],
   kararsizlik: ['kararsız', 'bilmiyorum', 'belki', 'acaba', 'ikilem', 'arada kaldım', 'seçim', 'maybe', 'perhaps', 'decide', 'choice', 'confused', 'don t know', 'torn', 'crossroads', 'should i', 'in between'],
   sevk: ['ilahi', 'ya rabbi', 'ya allah', 'mevlam', 'yaradan', 'yaratan', 'rabbena', 'ezan', 'namaz', 'tesbih', 'aşk ı ilahi', 'sübhan', 'salavat', 'resul', 'muhammed', 'nebi', 'peygamber', 'mahşer', 'subhanallah', 'allahu', 'la ilahe', 'illallah', 'zikir', 'dua', 'secde', 'allah', '=hu', 'sufi', 'semah', 'mevla', 'ya rab', 'rabbim', 'aşkın', 'hallelujah', 'praise', 'pray', 'divine', 'worship', 'holy', 'glory'],
+  ihanet: ['ihanet', 'aldat', 'hain', 'sadakatsiz', 'yeminler', 'betray', 'backstab', 'cheat', 'unfaithful', 'traitor', 'deceive', 'sözünde dur', 'başkasıyla', 'arkamdan'],
+  bosluk: ['boşluk', 'bomboş', 'hissiz', 'hissetmiyorum', 'anlamsız', 'uyuşuk', 'empty', 'numb', 'hollow', 'meaningless', 'emptiness', 'içim boş', 'feel nothing'],
+  nostalji: ['=eski', 'eskiden', 'çocukluk', 'gençlik', 'nostalji', 'hatıralar', 'yıllar', 'mazi', 'nostalgia', 'yesterday', 'childhood', 'younger', 'o günler', 'geçen yıl', 'used to', 'old days', 'back then', 'good old', 'when we were'],
+  gurbet: ['gurbet', 'memleket', 'sıla', 'köyüm', 'sılam', 'vatan', 'tren', 'turna', 'homeland', 'hometown', 'homesick', 'el oğlu', 'country road', 'going home'],
+  karsiliksiz: ['karşılıksız', 'sevilmedim', 'platonik', 'uzaktan', 'unrequited', 'beni sevmedi', 'sevmiyorsun', 'seni sevmiyor', 'haberin yok', 'don t love me', 'doesn t love', 'belong with me', 'never notice'],
+  affetme: ['affettim', 'affederim', 'bağışla', 'barış', 'barışalım', 'helal', 'forgiveness', 'forgiven', 'mercy', 'reconcile', 'hoş gör', 'make it right', 'second chance'],
+  ozgurluk: ['özgür', 'kanatlan', 'zincir', 'kuşlar', 'freedom', '=free', 'chains', 'escape', 'breakaway', 'break free', 'my own way', 'kimse karışamaz'],
+  sabir: ['sabır', 'sabret', 'sabrım', 'bekle', 'beklerim', 'dayan', 'katlan', 'patience', 'patient', 'waiting', 'endure', 'hold on', 'hang on', 'geçer elbet'],
+  tevekkul: ['tevekkül', 'teslim', 'kısmet', 'nasip', 'hayırlısı', 'takdir', 'surrender', 'boyun eğ', 'oluruna', 'let it be', 'whatever will be', 'in your hands', 'god s plan'],
 };
 
 const GENRES: Record<MoodId, string[]> = {
@@ -82,6 +91,15 @@ const GENRES: Record<MoodId, string[]> = {
   arayis: ['indie', 'indie folk', 'alternative'],
   kararsizlik: [],
   sevk: ['sufi', 'ilahi', 'nasheed', 'tasavvuf', 'qawwali', 'worship', 'spiritual'],
+  ihanet: [],
+  bosluk: ['dark wave', 'minimal'],
+  nostalji: ['retro', 'synthwave', '90lar'],
+  gurbet: ['halk müziği', 'bluegrass'],
+  karsiliksiz: ['fantezi'],
+  affetme: [],
+  ozgurluk: ['road trip', 'classic rock'],
+  sabir: [],
+  tevekkul: ['devotional', 'christian'],
 };
 
 export type MoodResult = {

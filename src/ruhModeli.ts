@@ -72,7 +72,7 @@ function puanla(t: Tablo, metin: string): { puan: number[]; bilinen: number } {
   return { puan, bilinen: say.size };
 }
 
-/** 31 hâlin olasılıkları (HALLER sırasında) */
+/** 40 hâlin olasılıkları (HALLER sırasında) */
 export function olasiliklar(ad: string, sanatci: string, soz: string): { p: number[]; bilinen: number } {
   const kel = detectMood([{ id: 'x', name: ad, artists: [sanatci], genres: [], lyrics: soz } as Track], OGLE).scores;
   const top = Object.values(kel).reduce((a, b) => a + b, 0);

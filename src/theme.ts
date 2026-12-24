@@ -97,4 +97,13 @@ export const PARTICLES: Record<MoodId, ParticleStyle> = {
   arayis: P('·', 'up', 0.6),
   kararsizlik: P('·', 'twinkle', 0.9),
   sevk: P('✧', 'up', 0.7, 14),
+  ihanet: P('✦', 'down', 0.9, 9), // kırık cam
+  bosluk: P('○', 'twinkle', 0.4, 6),
+  nostalji: P('❀', 'down', 0.5, 9),
+  gurbet: P('∿', 'up', 0.5, 9), // tren dumanı
+  karsiliksiz: P('♡', 'twinkle', 0.6, 9),
+  affetme: P('❋', 'up', 0.6, 10),
+  ozgurluk: P('✧', 'up', 1.3, 14),
+  sabir: P('·', 'down', 0.35, 14), // kum saati
+  tevekkul: P('∿', 'twinkle', 0.5, 10), // dalga
 };

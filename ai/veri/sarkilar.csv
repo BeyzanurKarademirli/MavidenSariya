@@ -2,7 +2,7 @@ sarki|sanatci|haller|etiketleyen
 Yakarım Geceleri|Ahmet Kaya|huzun,ofke|taslak
 Kum Gibi|Ahmet Kaya|ayrilik,huzun|taslak
 Söyle|Ahmet Kaya|huzun,ayrilik|taslak
-Hani Benim Gençliğim|Ahmet Kaya|ozlem,isyan|taslak
+Hani Benim Gençliğim|Ahmet Kaya|ozlem,isyan,nostalji|taslak
 Şafak Türküsü|Ahmet Kaya|yas,aile|taslak
 Başım Belada|Ahmet Kaya|isyan,umutsuzluk|taslak
 Acılara Tutunmak|Ahmet Kaya|huzun,ozlem|taslak
@@ -12,12 +12,12 @@ Benzemez Kimse Sana|Müzeyyen Senar|ask,hayranlik|taslak
 Hatıran Yeter|Ferdi Tayfur|ozlem,huzun|taslak
 Bana Sor|Ferdi Tayfur|huzun,umutsuzluk|taslak
 Batsın Bu Dünya|Orhan Gencebay|isyan,umutsuzluk|taslak
-Hatasız Kul Olmaz|Orhan Gencebay|pismanlik,ask|taslak
+Hatasız Kul Olmaz|Orhan Gencebay|pismanlik,ask,affetme|taslak
 Dil Yarası|Orhan Gencebay|kirginlik,huzun|taslak
 Bir Teselli Ver|Orhan Gencebay|huzun,ask|taslak
 İtirazım Var|Müslüm Gürses|isyan,umutsuzluk|taslak
 Nilüfer|Müslüm Gürses|ask,huzun|taslak
-Affet|Müslüm Gürses|pismanlik,ayrilik|taslak
+Affet|Müslüm Gürses|pismanlik,ayrilik,affetme|taslak
 Sensiz Olmaz|Müslüm Gürses|ozlem,ask|taslak
 Hangimiz Sevmedik|Müslüm Gürses|ask,huzun|taslak
 Paramparça|Teoman|ayrilik,yalnizlik|taslak
@@ -25,7 +25,7 @@ Paramparça|Teoman|ayrilik,yalnizlik|taslak
 Papatya|Teoman|ask,ayrilik|taslak
 Senden Önce Senden Sonra|Teoman|ask,ayrilik|taslak
 Rüzgar Gülü|Teoman|arayis,yalnizlik|taslak
-17|Teoman|ozlem,varolus|taslak
+17|Teoman|ozlem,varolus,nostalji|taslak
 Bir Derdim Var|mor ve ötesi|kaygi,huzun|taslak
 Cambaz|mor ve ötesi|isyan,kaygi|taslak
 Deli|mor ve ötesi|isyan,yalnizlik|taslak
@@ -56,30 +56,30 @@ Hal Hal|Barış Manço|ask,nese|taslak
 Dönence|Barış Manço|umut,varolus|taslak
 Anlıyorsun Değil mi|Barış Manço|ask,sefkat|taslak
 Resimdeki Gözyaşları|Cem Karaca|ayrilik,huzun|taslak
-Tamirci Çırağı|Cem Karaca|ask,isyan|taslak
+Tamirci Çırağı|Cem Karaca|ask,isyan,karsiliksiz|taslak
 Islak Islak|Cem Karaca|ask,ozlem|taslak
 Namus Belası|Cem Karaca|ofke,pismanlik|taslak
 Bu Son Olsun|Cem Karaca|ayrilik,yorgunluk|taslak
-Allah Yar|Cem Karaca|sevk,sukur|taslak
+Allah Yar|Cem Karaca|sevk,sukur,tevekkul|taslak
 Ömrüm|Cem Karaca|varolus,huzun|taslak
-Fesupanallah|Erkin Koray|isyan,kaygi|taslak
+Fesupanallah|Erkin Koray|isyan,kaygi,tevekkul|taslak
 Cemalim|Erkin Koray|yas,huzun|taslak
 Şaşkın|Erkin Koray|kararsizlik,ask|taslak
 Yalnızlar Rıhtımı|Erkin Koray|yalnizlik,huzun|taslak
 Estarabim|Erkin Koray|nese|taslak
-Öyle Bir Geçer Zaman ki|Erkin Koray|varolus,ozlem|taslak
+Öyle Bir Geçer Zaman ki|Erkin Koray|varolus,ozlem,nostalji|taslak
 Arap Saçı|Erkin Koray|ask,kararsizlik|taslak
-Uzun İnce Bir Yoldayım|Âşık Veysel|varolus,arayis|taslak
+Uzun İnce Bir Yoldayım|Âşık Veysel|varolus,arayis,tevekkul|taslak
 Kara Toprak|Âşık Veysel|varolus,sukur|taslak
-Güzelliğin On Para Etmez|Âşık Veysel|ask|taslak
+Güzelliğin On Para Etmez|Âşık Veysel|ask,karsiliksiz|taslak
 Dostlar Beni Hatırlasın|Âşık Veysel|yas,dostluk|taslak
-Neredesin Sen|Neşet Ertaş|ozlem,ask|taslak
+Neredesin Sen|Neşet Ertaş|ozlem,ask,karsiliksiz|taslak
 Gönül Dağı|Neşet Ertaş|ask,huzun|taslak
-Zahidem|Neşet Ertaş|ask,ozlem|taslak
+Zahidem|Neşet Ertaş|ask,ozlem,karsiliksiz|taslak
 Yalan Dünya|Neşet Ertaş|varolus,umutsuzluk|taslak
 Mühür Gözlüm|Neşet Ertaş|ask,hayranlik|taslak
 Sen Ağlama|Sezen Aksu|sefkat,ayrilik|taslak
-Kaybolan Yıllar|Sezen Aksu|pismanlik,ozlem|taslak
+Kaybolan Yıllar|Sezen Aksu|pismanlik,ozlem,nostalji|taslak
 Gülümse|Sezen Aksu|umut,ayrilik|taslak
 Hadi Bakalım|Sezen Aksu|cosku,nese|taslak
 Şinanay|Sezen Aksu|nese,cosku|taslak
@@ -91,7 +91,7 @@ Belalım|Sezen Aksu|ask,huzun|taslak
 Geri Dön|Sezen Aksu|ozlem,ayrilik|taslak
 Vazgeçtim|Sezen Aksu|ayrilik,yorgunluk|taslak
 Seni Yerler|Sezen Aksu|nese,ask|taslak
-Masum Değiliz|Sezen Aksu|pismanlik,varolus|taslak
+Masum Değiliz|Sezen Aksu|pismanlik,varolus,affetme|taslak
 Yalnızca Sitem|Sezen Aksu|kirginlik,ayrilik|taslak
 Tutsak|Sezen Aksu|ask,kirginlik|taslak
 Kuzu Kuzu|Tarkan|pismanlik,ask|taslak
@@ -107,17 +107,17 @@ Gülümse Kaderine|Tarkan|umut,guc|taslak
 Unut Beni|Tarkan|ayrilik,pismanlik|taslak
 Yakar Geçerim|Ajda Pekkan|guc,ofke|taslak
 Bambaşka Biri|Ajda Pekkan|guc,ayrilik|taslak
-Palavra Palavra|Ajda Pekkan|kirginlik,ofke|taslak
-Hoş Gör Sen|Ajda Pekkan|umut,huzur|taslak
+Palavra Palavra|Ajda Pekkan|kirginlik,ofke,ihanet|taslak
+Hoş Gör Sen|Ajda Pekkan|umut,huzur,affetme|taslak
 Kimler Geldi Kimler Geçti|Ajda Pekkan|guc,ayrilik|taslak
 Çakkıdı|Kenan Doğulu|nese,cosku|taslak
-Tutamıyorum Zamanı|Kenan Doğulu|ayrilik,ozlem|taslak
-Beyaz Yalan|Kenan Doğulu|kirginlik,ayrilik|taslak
+Tutamıyorum Zamanı|Kenan Doğulu|ayrilik,ozlem,nostalji|taslak
+Beyaz Yalan|Kenan Doğulu|kirginlik,ayrilik,ihanet|taslak
 Aşk Kaç Beden Giyer|Hadise|guc,kirginlik|taslak
 Düm Tek Tek|Hadise|ask,cosku|taslak
 Prenses|Hadise|guc,nese|taslak
-Ellerim Bomboş|Fatih Erkoç|yalnizlik,ayrilik|taslak
-Divane|Yaşar|ask,umutsuzluk|taslak
+Ellerim Bomboş|Fatih Erkoç|yalnizlik,ayrilik,bosluk|taslak
+Divane|Yaşar|ask,umutsuzluk,karsiliksiz|taslak
 Kumralım|Yaşar|ask,ozlem|taslak
 Sil Baştan|Şebnem Ferah|umut,ayrilik|taslak
 Bu Aşk Fazla Sana|Şebnem Ferah|kirginlik,guc|taslak
@@ -126,7 +126,7 @@ Can Kırıkları|Şebnem Ferah|huzun,umut|taslak
 Ben Şarkımı Söylerken|Şebnem Ferah|guc,isyan|taslak
 Yağmurlar|Şebnem Ferah|yalnizlik,huzun|taslak
 Aşk|Candan Erçetin|ask,umutsuzluk|taslak
-Yalan|Candan Erçetin|kirginlik,ayrilik|taslak
+Yalan|Candan Erçetin|kirginlik,ayrilik,ihanet|taslak
 Kırık Kalpler Durağında|Candan Erçetin|ayrilik,umut|taslak
 Annem|Candan Erçetin|aile,ozlem|taslak
 Gamsız Hayat|Candan Erçetin|nese,huzur|taslak
@@ -136,17 +136,17 @@ Benimle Oynar mısın|Bülent Ortaçgil|dostluk,hayal|taslak
 Sensiz Olmaz|Bülent Ortaçgil|ask,ozlem|taslak
 Yüzünü Dökme Küçük Kız|Bülent Ortaçgil|sefkat,umut|taslak
 Olmalı mı Olmamalı mı|Bülent Ortaçgil|kararsizlik,ask|taslak
-Eylül Akşamı|Bülent Ortaçgil|huzur,ozlem|taslak
-Leylim Ley|Zülfü Livaneli|ozlem,huzun|taslak
-Karlı Kayın Ormanı|Zülfü Livaneli|ozlem,yalnizlik|taslak
+Eylül Akşamı|Bülent Ortaçgil|huzur,ozlem,nostalji|taslak
+Leylim Ley|Zülfü Livaneli|ozlem,huzun,gurbet|taslak
+Karlı Kayın Ormanı|Zülfü Livaneli|ozlem,yalnizlik,gurbet|taslak
 Güneş Topla Benim İçin|Zülfü Livaneli|umut,ask|taslak
 Memik Oğlan|Zülfü Livaneli|yas,isyan|taslak
 Yiğidim Aslanım|Zülfü Livaneli|yas,isyan|taslak
-Özgürlük|Zülfü Livaneli|isyan,umut|taslak
+Özgürlük|Zülfü Livaneli|isyan,umut,ozgurluk|taslak
 Bekle Bizi İstanbul|Edip Akbayram|umut,isyan|taslak
-Aldırma Gönül|Edip Akbayram|umut,isyan|taslak
+Aldırma Gönül|Edip Akbayram|umut,isyan,sabir|taslak
 Hasretinle Yandı Gönlüm|Edip Akbayram|ozlem,ask|taslak
-Güzel Günler Göreceğiz|Edip Akbayram|umut|taslak
+Güzel Günler Göreceğiz|Edip Akbayram|umut,sabir|taslak
 Endamın Yeter|Kıraç|ask,hayranlik|taslak
 Haydi Söyle|İbrahim Tatlıses|ask,kararsizlik|taslak
 Ayağında Kundura|İbrahim Tatlıses|ask,nese|taslak
@@ -155,11 +155,11 @@ Limon Çiçekleri|Mustafa Ceceli|ask,sukur|taslak
 Es|Mustafa Ceceli|ozlem,ask|taslak
 Bir Yanlış Kaç Doğru|Mustafa Ceceli|pismanlik,ayrilik|taslak
 Seni Dert Etmeler|Madrigal|ayrilik,yorgunluk|taslak
-Dip|Madrigal|umutsuzluk,yalnizlik|taslak
+Dip|Madrigal|umutsuzluk,yalnizlik,bosluk|taslak
 Bırakma Kendini|Kaan Boşnak|umut,sefkat|taslak
 Kumsalda|Sertab Erener|nese,huzur|taslak
 Everyway That I Can|Sertab Erener|ask,kiskanclik|taslak
-Olsun|Sertab Erener|umut,guc|taslak
+Olsun|Sertab Erener|umut,guc,sabir|taslak
 Yanarım|Sertab Erener|ayrilik,pismanlik|taslak
 Mecbursun|Sertab Erener|ayrilik,umut|taslak
 Lal|Sertab Erener|huzun,ask|taslak
@@ -194,7 +194,7 @@ Vasiyet|Sagopa Kajmer|yas,varolus|taslak
 Belki Bir Gün Özlersin|Emre Aydın|ayrilik,ozlem|taslak
 Afili Yalnızlık|Emre Aydın|yalnizlik,ayrilik|taslak
 Bu Yağmurlar|Emre Aydın|ayrilik,yalnizlik|taslak
-Dayan Yalnızlığım|Emre Aydın|yalnizlik,huzun|taslak
+Dayan Yalnızlığım|Emre Aydın|yalnizlik,huzun,sabir|taslak
 Hoşçakal|Emre Aydın|ayrilik,yas|taslak
 Kağıt Evler|Emre Aydın|ayrilik,umutsuzluk|taslak
 Bir Pazar Kahvaltısı|Emre Aydın|ozlem,yalnizlik|taslak
@@ -204,18 +204,18 @@ Gel|Mabel Matiz|ozlem,ask|taslak
 Aşk Yok Olmaktır|Mabel Matiz|ask,varolus|taslak
 Yollarda Bulurum Seni|Haluk Levent|arayis,ask|taslak
 Elfida|Haluk Levent|sefkat,huzun|taslak
-Ankara|Haluk Levent|ozlem,yalnizlik|taslak
+Ankara|Haluk Levent|ozlem,yalnizlik,gurbet|taslak
 Beni Vur|Ahmet Kaya|ayrilik,isyan|taslak
 Gönül|Fikret Kızılok|ask,varolus|taslak
-Bu Kalp Seni Unutur mu|Fikret Kızılok|ozlem,ask|taslak
+Bu Kalp Seni Unutur mu|Fikret Kızılok|ozlem,ask,karsiliksiz|taslak
 Yeter ki|Fikret Kızılok|ask,umut|taslak
 Haberin Var mı|Fikret Kızılok|ask,ozlem|taslak
 Arkadaş|Melike Demirağ|dostluk,ozlem|taslak
 Şimdi Uzaklardasın|Zeki Müren|ozlem,ask|taslak
-Elbet Bir Gün Buluşacağız|Zeki Müren|umut,ozlem|taslak
+Elbet Bir Gün Buluşacağız|Zeki Müren|umut,ozlem,sabir|taslak
 Gitme Sana Muhtacım|Zeki Müren|ayrilik,umutsuzluk|taslak
 Sorma|Zeki Müren|huzun,ask|taslak
-Dost Bildiklerim|Zeki Müren|kirginlik,dostluk|taslak
+Dost Bildiklerim|Zeki Müren|kirginlik,dostluk,ihanet|taslak
 Vaziyetler|Sıla|ayrilik,huzun|taslak
 Kafa|Sıla|yorgunluk,ayrilik|taslak
 Yan Benimle|Sıla|ask,cosku|taslak
@@ -227,7 +227,7 @@ Dünyadan Uzak|Pinhani|hayal,huzur|taslak
 Hele Bi Gel|Pinhani|ozlem,umut|taslak
 Bilir O Beni|Pinhani|ask,huzur|taslak
 İstanbul'da|Pinhani|yalnizlik,arayis|taslak
-Ne Farkeder|Yüzyüzeyken Konuşuruz|umutsuzluk,ayrilik|taslak
+Ne Farkeder|Yüzyüzeyken Konuşuruz|umutsuzluk,ayrilik,bosluk|taslak
 Sandal|Yüzyüzeyken Konuşuruz|yalnizlik,hayal|taslak
 Dinle Beni Bi'|Yüzyüzeyken Konuşuruz|ask,ayrilik|taslak
 Cevapsız Sorular|Manga|arayis,ayrilik|taslak
@@ -240,39 +240,39 @@ Aşk Yeniden|Yeni Türkü|ask,umut|taslak
 Maskeli Balo|Yeni Türkü|hayal,yalnizlik|taslak
 Telli Telli|Yeni Türkü|ozlem,nese|taslak
 Olmasa Mektubun|Yeni Türkü|ayrilik,ozlem|taslak
-Başka Türlü Bir Şey|Yeni Türkü|arayis,hayal|taslak
+Başka Türlü Bir Şey|Yeni Türkü|arayis,hayal,ozgurluk|taslak
 Yağmurun Elleri|Yeni Türkü|ask,huzur|taslak
 Çember|Yeni Türkü|varolus,arayis|taslak
 Hasbi Rabbi|Sami Yusuf|sevk,sukur|taslak
 Al-Mu'allim|Sami Yusuf|sevk,hayranlik|taslak
-Supplication|Sami Yusuf|sevk,pismanlik|taslak
-Insha Allah|Maher Zain|umut,sevk|taslak
+Supplication|Sami Yusuf|sevk,pismanlik,tevekkul|taslak
+Insha Allah|Maher Zain|umut,sevk,sabir|taslak
 Ya Nabi Salam Alayka|Maher Zain|sevk,ozlem|taslak
 Thank You Allah|Maher Zain|sukur,sevk|taslak
-Mawlaya|Maher Zain|sevk,ask|taslak
+Mawlaya|Maher Zain|sevk,ask,tevekkul|taslak
 Number One for Me|Maher Zain|aile,sukur|taslak
-Always Be There|Maher Zain|sevk,umut|taslak
+Always Be There|Maher Zain|sevk,umut,tevekkul|taslak
 Open Your Eyes|Maher Zain|hayranlik,sevk|taslak
 For the Rest of My Life|Maher Zain|ask,sukur|taslak
 Palestine Will Be Free|Maher Zain|isyan,umut|taslak
-Bana Seni Gerek Seni|Yunus Emre|sevk,ask|taslak
+Bana Seni Gerek Seni|Yunus Emre|sevk,ask,tevekkul|taslak
 Someone Like You|Adele|ayrilik,ozlem|taslak
 Hello|Adele|pismanlik,ozlem|taslak
 Rolling in the Deep|Adele|ofke,kirginlik|taslak
-Easy on Me|Adele|pismanlik,ayrilik|taslak
+Easy on Me|Adele|pismanlik,ayrilik,affetme|taslak
 Set Fire to the Rain|Adele|ayrilik,ofke|taslak
 Tears in Heaven|Eric Clapton|yas,huzun|taslak
 See You Again|Wiz Khalifa|yas,dostluk|taslak
 Supermarket Flowers|Ed Sheeran|yas,aile|taslak
 My Immortal|Evanescence|yas,huzun|taslak
-Fast Car|Tracy Chapman|umut,arayis|taslak
-Hurt|Johnny Cash|pismanlik,umutsuzluk|taslak
-Everybody Hurts|R.E.M.|sefkat,huzun|taslak
-Creep|Radiohead|yalnizlik,kiskanclik|taslak
-No Surprises|Radiohead|yorgunluk,umutsuzluk|taslak
+Fast Car|Tracy Chapman|umut,arayis,ozgurluk|taslak
+Hurt|Johnny Cash|pismanlik,umutsuzluk,bosluk|taslak
+Everybody Hurts|R.E.M.|sefkat,huzun,sabir|taslak
+Creep|Radiohead|yalnizlik,kiskanclik,karsiliksiz|taslak
+No Surprises|Radiohead|yorgunluk,umutsuzluk,bosluk|taslak
 Karma Police|Radiohead|kaygi,isyan|taslak
 Paranoid Android|Radiohead|kaygi,ofke|taslak
-Stressed Out|Twenty One Pilots|kaygi,ozlem|taslak
+Stressed Out|Twenty One Pilots|kaygi,ozlem,nostalji|taslak
 Ride|Twenty One Pilots|varolus,kaygi|taslak
 Breathin|Ariana Grande|kaygi,umut|taslak
 thank u, next|Ariana Grande|sukur,guc|taslak
@@ -289,62 +289,62 @@ Disturbia|Rihanna|korku,kaygi|taslak
 Somebody's Watching Me|Rockwell|korku,kaygi|taslak
 Killing in the Name|Rage Against the Machine|isyan,ofke|taslak
 Break Stuff|Limp Bizkit|ofke,cosku|taslak
-You Oughta Know|Alanis Morissette|ofke,kiskanclik|taslak
+You Oughta Know|Alanis Morissette|ofke,kiskanclik,ihanet|taslak
 Lose Yourself|Eminem|guc,cosku|taslak
 Mockingbird|Eminem|aile,sefkat|taslak
 Not Afraid|Eminem|guc,umut|taslak
 Cleanin' Out My Closet|Eminem|ofke,aile|taslak
-Before He Cheats|Carrie Underwood|ofke,kiskanclik|taslak
+Before He Cheats|Carrie Underwood|ofke,kiskanclik,ihanet|taslak
 Jolene|Dolly Parton|kiskanclik,korku|taslak
 Mr. Brightside|The Killers|kiskanclik,kaygi|taslak
 Jealous|Labrinth|kiskanclik,ayrilik|taslak
 Jealous|Nick Jonas|kiskanclik,ask|taslak
-Jealous Guy|John Lennon|kiskanclik,pismanlik|taslak
+Jealous Guy|John Lennon|kiskanclik,pismanlik,affetme|taslak
 Every Breath You Take|The Police|kiskanclik,ozlem|taslak
 Hey Jealousy|Gin Blossoms|kiskanclik,pismanlik|taslak
-Jessie's Girl|Rick Springfield|kiskanclik,ask|taslak
+Jessie's Girl|Rick Springfield|kiskanclik,ask,karsiliksiz|taslak
 jealousy, jealousy|Olivia Rodrigo|kiskanclik,kaygi|taslak
-Heather|Conan Gray|kiskanclik,yalnizlik|taslak
-Dancing On My Own|Robyn|kiskanclik,yalnizlik|taslak
+Heather|Conan Gray|kiskanclik,yalnizlik,karsiliksiz|taslak
+Dancing On My Own|Robyn|kiskanclik,yalnizlik,karsiliksiz|taslak
 Look What You Made Me Do|Taylor Swift|ofke,guc|taslak
-Back to December|Taylor Swift|pismanlik,ozlem|taslak
+Back to December|Taylor Swift|pismanlik,ozlem,affetme|taslak
 Love Story|Taylor Swift|ask,hayal|taslak
 Shake It Off|Taylor Swift|nese,guc|taslak
-Never Grow Up|Taylor Swift|sefkat,aile|taslak
+Never Grow Up|Taylor Swift|sefkat,aile,nostalji|taslak
 We Are Never Ever Getting Back Together|Taylor Swift|ayrilik,guc|taslak
 Anti-Hero|Taylor Swift|kaygi,pismanlik|taslak
 Lies|McFly|kirginlik,ofke|taslak
 Big Girls Cry|Sia|yalnizlik,huzun|taslak
 Chandelier|Sia|umutsuzluk,cosku|taslak
 Unstoppable|Sia|guc,yalnizlik|taslak
-Breathe Me|Sia|umutsuzluk,yalnizlik|taslak
-Numb|Linkin Park|yorgunluk,isyan|taslak
+Breathe Me|Sia|umutsuzluk,yalnizlik,bosluk|taslak
+Numb|Linkin Park|yorgunluk,isyan,bosluk|taslak
 In the End|Linkin Park|umutsuzluk,yorgunluk|taslak
 Crawling|Linkin Park|kaygi,umutsuzluk|taslak
 Heavy|Linkin Park|yorgunluk,kaygi|taslak
 One More Light|Linkin Park|yas,sefkat|taslak
-Somewhere I Belong|Linkin Park|arayis,umut|taslak
-What I've Done|Linkin Park|pismanlik,umut|taslak
+Somewhere I Belong|Linkin Park|arayis,umut,bosluk|taslak
+What I've Done|Linkin Park|pismanlik,umut,affetme|taslak
 Boulevard of Broken Dreams|Green Day|yalnizlik,arayis|taslak
 Wake Me Up When September Ends|Green Day|yas,ozlem|taslak
 American Idiot|Green Day|isyan,ofke|taslak
-Good Riddance (Time of Your Life)|Green Day|varolus,ozlem|taslak
+Good Riddance (Time of Your Life)|Green Day|varolus,ozlem,nostalji|taslak
 I'm So Tired|The Beatles|yorgunluk,ozlem|taslak
 Help!|The Beatles|kaygi,dostluk|taslak
-Yesterday|The Beatles|ozlem,pismanlik|taslak
-Let It Be|The Beatles|huzur,umut|taslak
-Here Comes the Sun|The Beatles|umut,huzur|taslak
+Yesterday|The Beatles|ozlem,pismanlik,nostalji|taslak
+Let It Be|The Beatles|huzur,umut,tevekkul|taslak
+Here Comes the Sun|The Beatles|umut,huzur,sabir|taslak
 Hey Jude|The Beatles|sefkat,umut|taslak
 With a Little Help from My Friends|The Beatles|dostluk,nese|taslak
-Eleanor Rigby|The Beatles|yalnizlik,varolus|taslak
+Eleanor Rigby|The Beatles|yalnizlik,varolus,bosluk|taslak
 All You Need Is Love|The Beatles|ask,nese|taslak
 Across the Universe|The Beatles|hayal,huzur|taslak
 Lucy in the Sky with Diamonds|The Beatles|hayal|taslak
 Revolution|The Beatles|isyan,umut|taslak
-Blackbird|The Beatles|umut,huzur|taslak
+Blackbird|The Beatles|umut,huzur,ozgurluk|taslak
 Imagine|John Lennon|hayal,umut|taslak
 Mother|John Lennon|aile,huzun|taslak
-Sorry|Justin Bieber|pismanlik,ask|taslak
+Sorry|Justin Bieber|pismanlik,ask,affetme|taslak
 Apologize|OneRepublic|kirginlik,ayrilik|taslak
 Counting Stars|OneRepublic|arayis,umut|taslak
 I Lived|OneRepublic|sukur,cosku|taslak
@@ -357,43 +357,43 @@ Too Good at Goodbyes|Sam Smith|kirginlik,ayrilik|taslak
 Stay with Me|Sam Smith|yalnizlik,ask|taslak
 Pray|Sam Smith|arayis,umutsuzluk|taslak
 Perfect|Ed Sheeran|ask,sukur|taslak
-Photograph|Ed Sheeran|ozlem,ask|taslak
-Castle on the Hill|Ed Sheeran|ozlem,dostluk|taslak
+Photograph|Ed Sheeran|ozlem,ask,nostalji|taslak
+Castle on the Hill|Ed Sheeran|ozlem,dostluk,nostalji|taslak
 Afterglow|Ed Sheeran|ask,huzur|taslak
 All of Me|John Legend|ask|taslak
 Just the Way You Are|Bruno Mars|ask,hayranlik|taslak
 Count on Me|Bruno Mars|dostluk,sefkat|taslak
 When I Was Your Man|Bruno Mars|pismanlik,ayrilik|taslak
-Grenade|Bruno Mars|kirginlik,ask|taslak
+Grenade|Bruno Mars|kirginlik,ask,karsiliksiz|taslak
 Uptown Funk|Mark Ronson|nese,cosku|taslak
 The Lazy Song|Bruno Mars|huzur,nese|taslak
 Happy|Pharrell Williams|nese|taslak
 Can't Stop the Feeling!|Justin Timberlake|nese,cosku|taslak
-Cry Me a River|Justin Timberlake|kirginlik,ayrilik|taslak
+Cry Me a River|Justin Timberlake|kirginlik,ayrilik,ihanet|taslak
 Walking on Sunshine|Katrina and the Waves|nese,ask|taslak
-Don't Worry Be Happy|Bobby McFerrin|nese,huzur|taslak
-Three Little Birds|Bob Marley|huzur,umut|taslak
-Redemption Song|Bob Marley|isyan,umut|taslak
-Get Up, Stand Up|Bob Marley|isyan,guc|taslak
-No Woman, No Cry|Bob Marley|sefkat,ozlem|taslak
+Don't Worry Be Happy|Bobby McFerrin|nese,huzur,tevekkul|taslak
+Three Little Birds|Bob Marley|huzur,umut,tevekkul|taslak
+Redemption Song|Bob Marley|isyan,umut,ozgurluk|taslak
+Get Up, Stand Up|Bob Marley|isyan,guc,ozgurluk|taslak
+No Woman, No Cry|Bob Marley|sefkat,ozlem,sabir|taslak
 Don't Stop Me Now|Queen|cosku,nese|taslak
 We Are the Champions|Queen|guc|taslak
 We Will Rock You|Queen|guc,cosku|taslak
 Bohemian Rhapsody|Queen|pismanlik,varolus|taslak
-The Show Must Go On|Queen|guc,yorgunluk|taslak
+The Show Must Go On|Queen|guc,yorgunluk,sabir|taslak
 You're My Best Friend|Queen|dostluk,ask|taslak
 Eye of the Tiger|Survivor|guc,cosku|taslak
 Stronger|Kelly Clarkson|guc,ayrilik|taslak
 Because of You|Kelly Clarkson|korku,kirginlik|taslak
-Breakaway|Kelly Clarkson|arayis,umut|taslak
+Breakaway|Kelly Clarkson|arayis,umut,ozgurluk|taslak
 Roar|Katy Perry|guc,umut|taslak
 Firework|Katy Perry|umut,guc|taslak
-Teenage Dream|Katy Perry|ask,hayal|taslak
+Teenage Dream|Katy Perry|ask,hayal,nostalji|taslak
 Titanium|David Guetta|guc|taslak
 Without Me|Halsey|kirginlik,ofke|taslak
 You're So Vain|Carly Simon|kirginlik,ofke|taslak
-Back Stabbers|The O'Jays|kirginlik,dostluk|taslak
-Lyin' Eyes|Eagles|kirginlik,yalnizlik|taslak
+Back Stabbers|The O'Jays|kirginlik,dostluk,ihanet|taslak
+Lyin' Eyes|Eagles|kirginlik,yalnizlik,ihanet|taslak
 Hotel California|Eagles|korku,varolus|taslak
 Desperado|Eagles|yalnizlik,sefkat|taslak
 Lean on Me|Bill Withers|dostluk,sefkat|taslak
@@ -414,7 +414,7 @@ Morning Has Broken|Cat Stevens|sukur,huzur|taslak
 Papa Don't Preach|Madonna|aile,kararsizlik|taslak
 Like a Prayer|Madonna|sevk,ask|taslak
 Isn't She Lovely|Stevie Wonder|aile,nese|taslak
-I Wish|Stevie Wonder|ozlem,nese|taslak
+I Wish|Stevie Wonder|ozlem,nese,nostalji|taslak
 Superstition|Stevie Wonder|korku,cosku|taslak
 You'll Be in My Heart|Phil Collins|sefkat,aile|taslak
 In the Air Tonight|Phil Collins|ofke,sezgi|taslak
@@ -426,10 +426,10 @@ Viva la Vida|Coldplay|varolus,pismanlik|taslak
 Paradise|Coldplay|hayal,umut|taslak
 A Sky Full of Stars|Coldplay|hayranlik,ask|taslak
 Lullaby|Billy Joel|sefkat,aile|taslak
-Vienna|Billy Joel|yorgunluk,huzur|taslak
+Vienna|Billy Joel|yorgunluk,huzur,sabir|taslak
 Bridge over Troubled Water|Simon & Garfunkel|sefkat,dostluk|taslak
 The Sound of Silence|Simon & Garfunkel|yalnizlik,varolus|taslak
-Homeward Bound|Simon & Garfunkel|ozlem,yorgunluk|taslak
+Homeward Bound|Simon & Garfunkel|ozlem,yorgunluk,gurbet|taslak
 America|Simon & Garfunkel|arayis,yalnizlik|taslak
 What a Wonderful World|Louis Armstrong|sukur,hayranlik|taslak
 Thank U|Alanis Morissette|sukur,arayis|taslak
@@ -442,33 +442,33 @@ White Flag|Dido|ask,ayrilik|taslak
 Life for Rent|Dido|arayis,varolus|taslak
 Somewhere Over the Rainbow|Israel Kamakawiwo'ole|hayal,umut|taslak
 Hallelujah|Jeff Buckley|sevk,huzun|taslak
-Amazing Grace|Judy Collins|sevk,sukur|taslak
-Oceans (Where Feet May Fail)|Hillsong United|sevk,umut|taslak
+Amazing Grace|Judy Collins|sevk,sukur,tevekkul|taslak
+Oceans (Where Feet May Fail)|Hillsong United|sevk,umut,tevekkul|taslak
 My Sweet Lord|George Harrison|sevk,arayis|taslak
 Dust in the Wind|Kansas|varolus,huzun|taslak
-Time|Pink Floyd|varolus,pismanlik|taslak
+Time|Pink Floyd|varolus,pismanlik,nostalji|taslak
 Wish You Were Here|Pink Floyd|ozlem,varolus|taslak
-Comfortably Numb|Pink Floyd|yorgunluk,hayal|taslak
+Comfortably Numb|Pink Floyd|yorgunluk,hayal,bosluk|taslak
 Another Brick in the Wall, Pt. 2|Pink Floyd|isyan,ofke|taslak
 Breathe (In the Air)|Pink Floyd|varolus,huzur|taslak
 Nothing Else Matters|Metallica|ask,huzur|taslak
-Fade to Black|Metallica|umutsuzluk,yorgunluk|taslak
+Fade to Black|Metallica|umutsuzluk,yorgunluk,bosluk|taslak
 The Unforgiven|Metallica|kirginlik,isyan|taslak
 Starman|David Bowie|umut,hayal|taslak
 Space Oddity|David Bowie|yalnizlik,varolus|taslak
 Heroes|David Bowie|guc,ask|taslak
 Changes|David Bowie|varolus,arayis|taslak
-Forever Young|Alphaville|varolus,umut|taslak
-Forever Young|Bob Dylan|sefkat,umut|taslak
+Forever Young|Alphaville|varolus,umut,nostalji|taslak
+Forever Young|Bob Dylan|sefkat,umut,nostalji|taslak
 Blowin' in the Wind|Bob Dylan|arayis,isyan|taslak
 Like a Rolling Stone|Bob Dylan|yalnizlik,ofke|taslak
 Knockin' on Heaven's Door|Bob Dylan|yas,yorgunluk|taslak
 Stairway to Heaven|Led Zeppelin|arayis,sezgi|taslak
 I Still Haven't Found What I'm Looking For|U2|arayis,sevk|taslak
 Beautiful Day|U2|umut,sukur|taslak
-One|U2|kirginlik,dostluk|taslak
+One|U2|kirginlik,dostluk,affetme|taslak
 Sunday Bloody Sunday|U2|isyan,yas|taslak
-Where the Streets Have No Name|U2|arayis,ozlem|taslak
+Where the Streets Have No Name|U2|arayis,ozlem,ozgurluk|taslak
 Losing My Religion|R.E.M.|kararsizlik,kaygi|taslak
 Should I Stay or Should I Go|The Clash|kararsizlik,cosku|taslak
 Torn|Natalie Imbruglia|kirginlik,kararsizlik|taslak
@@ -492,25 +492,25 @@ Go Your Own Way|Fleetwood Mac|ayrilik,ofke|taslak
 Rhiannon|Fleetwood Mac|hayal,sezgi|taslak
 Dreams|The Cranberries|hayal,ask|taslak
 Zombie|The Cranberries|isyan,yas|taslak
-Ode to My Family|The Cranberries|aile,ozlem|taslak
+Ode to My Family|The Cranberries|aile,ozlem,nostalji|taslak
 Linger|The Cranberries|kirginlik,ask|taslak
-Mad World|Gary Jules|umutsuzluk,varolus|taslak
+Mad World|Gary Jules|umutsuzluk,varolus,bosluk|taslak
 Lost Stars|Adam Levine|arayis,hayal|taslak
 Lost Boy|Ruth B.|yalnizlik,hayal|taslak
 Wonderwall|Oasis|sefkat,kararsizlik|taslak
 Don't Look Back in Anger|Oasis|umut,pismanlik|taslak
 Wake Me Up|Avicii|arayis,umut|taslak
-The Nights|Avicii|aile,cosku|taslak
+The Nights|Avicii|aile,cosku,nostalji|taslak
 Hey Brother|Avicii|dostluk,aile|taslak
 Levels|Avicii|cosku,nese|taslak
 Waka Waka|Shakira|cosku,guc|taslak
 Whenever, Wherever|Shakira|ask,cosku|taslak
 Jump|Van Halen|cosku,umut|taslak
-Born to Be Wild|Steppenwolf|cosku,isyan|taslak
+Born to Be Wild|Steppenwolf|cosku,isyan,ozgurluk|taslak
 Highway to Hell|AC/DC|cosku,isyan|taslak
 Thunderstruck|AC/DC|cosku,guc|taslak
 Livin' on a Prayer|Bon Jovi|umut,cosku|taslak
-It's My Life|Bon Jovi|guc,isyan|taslak
+It's My Life|Bon Jovi|guc,isyan,ozgurluk|taslak
 Always|Bon Jovi|ask,ayrilik|taslak
 Running on Empty|Jackson Browne|yorgunluk,arayis|taslak
 Tired|Alan Walker|sefkat,yorgunluk|taslak
@@ -528,7 +528,7 @@ Holding Out for a Hero|Bonnie Tyler|cosku,arayis|taslak
 Skyfall|Adele|korku,guc|taslak
 Lovely|Billie Eilish|umutsuzluk,yalnizlik|taslak
 when the party's over|Billie Eilish|ayrilik,yorgunluk|taslak
-What Was I Made For?|Billie Eilish|varolus,arayis|taslak
+What Was I Made For?|Billie Eilish|varolus,arayis,bosluk|taslak
 everything i wanted|Billie Eilish|korku,sefkat|taslak
 Creep|Stone Temple Pilots|kararsizlik,huzun|taslak
 Stay or Leave|Dave Matthews Band|kararsizlik,ayrilik|taslak
@@ -539,9 +539,9 @@ The Sound of Settling|Death Cab for Cutie|kararsizlik,pismanlik|taslak
 Say Something|A Great Big World|umutsuzluk,ayrilik|taslak
 I Can See Clearly Now|Johnny Nash|umut,sukur|taslak
 Bad Moon Rising|Creedence Clearwater Revival|sezgi,korku|taslak
-A Change Is Gonna Come|Sam Cooke|umut,sezgi|taslak
+A Change Is Gonna Come|Sam Cooke|umut,sezgi,sabir|taslak
 Suspicious Minds|Elvis Presley|kiskanclik,ask|taslak
-I Heard It Through the Grapevine|Marvin Gaye|sezgi,kiskanclik|taslak
+I Heard It Through the Grapevine|Marvin Gaye|sezgi,kiskanclik,ihanet|taslak
 Something's Coming|West Side Story|sezgi,umut|taslak
 Monster|Skillet|korku,ofke|taslak
 Heads Will Roll|Yeah Yeah Yeahs|cosku,korku|taslak
@@ -552,14 +552,14 @@ Under Pressure|Queen|kaygi,ask|taslak
 Basket Case|Green Day|kaygi|taslak
 Obsessed|Olivia Rodrigo|kiskanclik|taslak
 Girlfriend|Avril Lavigne|kiskanclik,cosku|taslak
-You Belong with Me|Taylor Swift|kiskanclik,ask|taslak
+You Belong with Me|Taylor Swift|kiskanclik,ask,karsiliksiz|taslak
 Run for Your Life|The Beatles|kiskanclik,ofke|taslak
 Vincent|Don McLean|hayranlik,huzun|taslak
-You're Beautiful|James Blunt|hayranlik,ozlem|taslak
+You're Beautiful|James Blunt|hayranlik,ozlem,karsiliksiz|taslak
 Wonderful Tonight|Eric Clapton|hayranlik,ask|taslak
 Pretty Woman|Roy Orbison|hayranlik,ask|taslak
 Oh, Pretty Woman|Roy Orbison|hayranlik,ask|taslak
-She's Like the Wind|Patrick Swayze|hayranlik,ozlem|taslak
+She's Like the Wind|Patrick Swayze|hayranlik,ozlem,karsiliksiz|taslak
 Annie's Song|John Denver|hayranlik,ask|taslak
 Beautiful|Christina Aguilera|guc,sefkat|taslak
 Lady in Red|Chris de Burgh|hayranlik,ask|taslak
@@ -575,16 +575,16 @@ Bubbly|Colbie Caillat|ask,nese|taslak
 You've Got a Friend|James Taylor|dostluk,sefkat|taslak
 We're Going to Be Friends|The White Stripes|dostluk,ozlem|taslak
 Friends Will Be Friends|Queen|dostluk|taslak
-Cat's in the Cradle|Harry Chapin|aile,pismanlik|taslak
-The Best Day|Taylor Swift|aile,sukur|taslak
+Cat's in the Cradle|Harry Chapin|aile,pismanlik,nostalji|taslak
+The Best Day|Taylor Swift|aile,sukur,nostalji|taslak
 Mother|Pink Floyd|aile,korku|taslak
 Daughters|John Mayer|aile,sefkat|taslak
 Thank You for the Music|ABBA|sukur,nese|taslak
-Gratitude|Brandon Lake|sukur,sevk|taslak
-10,000 Reasons|Matt Redman|sevk,sukur|taslak
+Gratitude|Brandon Lake|sukur,sevk,tevekkul|taslak
+10,000 Reasons|Matt Redman|sevk,sukur,tevekkul|taslak
 How Great Thou Art|Carrie Underwood|sevk,hayranlik|taslak
 Breathe|Pink Floyd|huzur,varolus|taslak
-Peaceful Easy Feeling|Eagles|huzur|taslak
+Peaceful Easy Feeling|Eagles|huzur,tevekkul|taslak
 Sunday Morning|Maroon 5|huzur,ask|taslak
 Orinoco Flow|Enya|hayal,huzur|taslak
 Only Time|Enya|huzur,varolus|taslak
@@ -596,30 +596,30 @@ Mr. Tambourine Man|Bob Dylan|hayal,yorgunluk|taslak
 Who Wants to Live Forever|Queen|varolus,huzun|taslak
 Bodies|Drowning Pool|ofke,cosku|taslak
 Given Up|Linkin Park|ofke,umutsuzluk|taslak
-Down in a Hole|Alice in Chains|umutsuzluk,yalnizlik|taslak
+Down in a Hole|Alice in Chains|umutsuzluk,yalnizlik,bosluk|taslak
 Black Hole Sun|Soundgarden|umutsuzluk,hayal|taslak
-Nutshell|Alice in Chains|umutsuzluk,yalnizlik|taslak
-Hurt|Nine Inch Nails|umutsuzluk,pismanlik|taslak
+Nutshell|Alice in Chains|umutsuzluk,yalnizlik,bosluk|taslak
+Hurt|Nine Inch Nails|umutsuzluk,pismanlik,bosluk|taslak
 Lullaby|Shawn Mullins|sefkat|taslak
 Sweet Child O' Mine|Guns N' Roses|hayranlik,ask|taslak
 Bilmem mi|Sefo|ask,kararsizlik|taslak
 Yorgunum|Haluk Levent|yorgunluk|taslak
-Gelevera Deresi|Kazım Koyuncu|ozlem,ask|taslak
+Gelevera Deresi|Kazım Koyuncu|ozlem,ask,gurbet|taslak
 Didou Nana|Kazım Koyuncu|sefkat,huzun|taslak
 Cerrahpaşa|Volkan Konak|yas,huzun|taslak
 Aleni Aleni|Volkan Konak|ask,isyan|taslak
 Haydi Gel Benimle Ol|Sezen Aksu|ask,sefkat|taslak
 Kusura Bakma|Sezen Aksu|pismanlik,ayrilik|taslak
-Depresyondayım|Göksel|kaygi,yorgunluk|taslak
+Depresyondayım|Göksel|kaygi,yorgunluk,bosluk|taslak
 Acıyor|Göksel|huzun,ayrilik|taslak
 Karar Verdim|Göksel|kararsizlik,ayrilik|taslak
 Masal|Sertab Erener|hayal,ask|taslak
 Ateşe Düştüm|Mert Demir|ask,umutsuzluk|taslak
-Antidepresan|Mabel Matiz|kaygi,ask|taslak
+Antidepresan|Mabel Matiz|kaygi,ask,bosluk|taslak
 Hayat Bayram Olsa|Şenay|umut,nese|taslak
-Sev Kardeşim|Şenay|dostluk,umut|taslak
-Memleketim|Ayten Alpman|ozlem,hayranlik|taslak
-Bir Başkadır Benim Memleketim|Ayten Alpman|hayranlik,ozlem|taslak
+Sev Kardeşim|Şenay|dostluk,umut,affetme|taslak
+Memleketim|Ayten Alpman|ozlem,hayranlik,gurbet|taslak
+Bir Başkadır Benim Memleketim|Ayten Alpman|hayranlik,ozlem,gurbet|taslak
 Kendim Ettim Kendim Buldum|Neşet Ertaş|pismanlik|taslak
 Fırtınam|Hayko Cepkin|korku,umutsuzluk|taslak
 Bertaraf Et|Hayko Cepkin|ofke,isyan|taslak
@@ -630,21 +630,21 @@ The Times They Are A-Changin'|Bob Dylan|sezgi,umut|taslak
 Everybody Knows|Leonard Cohen|sezgi,umutsuzluk|taslak
 The Sign|Ace of Base|sezgi,ayrilik|taslak
 Truth Hurts|Lizzo|guc,ayrilik|taslak
-Little Lies|Fleetwood Mac|sezgi,kirginlik|taslak
+Little Lies|Fleetwood Mac|sezgi,kirginlik,ihanet|taslak
 Psycho Killer|Talking Heads|korku,kaygi|taslak
 People Are Strange|The Doors|yalnizlik,kaygi|taslak
 Riders on the Storm|The Doors|korku,varolus|taslak
-Paint It Black|The Rolling Stones|yas,umutsuzluk|taslak
-Bring Me to Life|Evanescence|umutsuzluk,arayis|taslak
+Paint It Black|The Rolling Stones|yas,umutsuzluk,bosluk|taslak
+Bring Me to Life|Evanescence|umutsuzluk,arayis,bosluk|taslak
 Control|Halsey|korku,kaygi|taslak
 Somebody That I Used to Know|Gotye|kirginlik,ayrilik|taslak
 Since U Been Gone|Kelly Clarkson|ayrilik,guc|taslak
-Tainted Love|Soft Cell|kirginlik,ayrilik|taslak
+Tainted Love|Soft Cell|kirginlik,ayrilik,ihanet|taslak
 Drivers License|Olivia Rodrigo|kiskanclik,ayrilik|taslak
-Traitor|Olivia Rodrigo|kirginlik,kiskanclik|taslak
-Teardrops on My Guitar|Taylor Swift|kiskanclik,ask|taslak
-If I Were a Boy|Beyoncé|kirginlik,pismanlik|taslak
-Irreplaceable|Beyoncé|guc,ayrilik|taslak
+Traitor|Olivia Rodrigo|kirginlik,kiskanclik,ihanet|taslak
+Teardrops on My Guitar|Taylor Swift|kiskanclik,ask,karsiliksiz|taslak
+If I Were a Boy|Beyoncé|kirginlik,pismanlik,ihanet|taslak
+Irreplaceable|Beyoncé|guc,ayrilik,ihanet|taslak
 Halo|Beyoncé|hayranlik,ask|taslak
 You Are So Beautiful|Joe Cocker|hayranlik,ask|taslak
 The Most Beautiful Girl in the World|Prince|hayranlik,ask|taslak
@@ -661,33 +661,33 @@ Should I Go|Brandy|kararsizlik|taslak
 Bleeding Love|Leona Lewis|ask,kirginlik|taslak
 Complicated|Avril Lavigne|kirginlik|taslak
 I'm with You|Avril Lavigne|yalnizlik,arayis|taslak
-Somewhere Only We Know|Keane|ozlem,yorgunluk|taslak
-Hard to Say I'm Sorry|Chicago|pismanlik,ask|taslak
-Please Forgive Me|Bryan Adams|pismanlik,ask|taslak
-Mad World|Tears for Fears|yorgunluk,yalnizlik|taslak
+Somewhere Only We Know|Keane|ozlem,yorgunluk,nostalji|taslak
+Hard to Say I'm Sorry|Chicago|pismanlik,ask,affetme|taslak
+Please Forgive Me|Bryan Adams|pismanlik,ask,affetme|taslak
+Mad World|Tears for Fears|yorgunluk,yalnizlik,bosluk|taslak
 Exhausted|Foo Fighters|yorgunluk|taslak
 Sixteen Tons|Tennessee Ernie Ford|yorgunluk,isyan|taslak
-Sitting on the Dock of the Bay|Otis Redding|yalnizlik,yorgunluk|taslak
+Sitting on the Dock of the Bay|Otis Redding|yalnizlik,yorgunluk,gurbet|taslak
 The Weight|The Band|yorgunluk,dostluk|taslak
 Bitter Sweet Symphony|The Verve|varolus,yorgunluk|taslak
 Mama Said|Lukas Graham|aile,umut|taslak
-7 Years|Lukas Graham|aile,varolus|taslak
+7 Years|Lukas Graham|aile,varolus,nostalji|taslak
 Papa Was a Rollin' Stone|The Temptations|aile,kirginlik|taslak
 Coat of Many Colors|Dolly Parton|aile,sukur|taslak
 My Girl|The Temptations|ask,nese|taslak
-Forever Young|Rod Stewart|sefkat,umut|taslak
+Forever Young|Rod Stewart|sefkat,umut,nostalji|taslak
 Lullabye (Goodnight, My Angel)|Billy Joel|sefkat,aile|taslak
 True Colors|Cyndi Lauper|sefkat,umut|taslak
 That's What Friends Are For|Dionne Warwick|dostluk,sukur|taslak
 Ain't No Mountain High Enough|Marvin Gaye|dostluk,ask|taslak
 What a Beautiful Name|Hillsong Worship|sevk,hayranlik|taslak
-Good Good Father|Chris Tomlin|sevk,sukur|taslak
-Way Maker|Sinach|sevk,umut|taslak
-Goodness of God|Bethel Music|sukur,sevk|taslak
-California Dreamin'|The Mamas & The Papas|hayal,ozlem|taslak
+Good Good Father|Chris Tomlin|sevk,sukur,tevekkul|taslak
+Way Maker|Sinach|sevk,umut,tevekkul|taslak
+Goodness of God|Bethel Music|sukur,sevk,tevekkul|taslak
+California Dreamin'|The Mamas & The Papas|hayal,ozlem,gurbet|taslak
 Pure Imagination|Gene Wilder|hayal|taslak
 Fly Me to the Moon|Frank Sinatra|hayal,ask|taslak
-Take It Easy|Eagles|huzur|taslak
+Take It Easy|Eagles|huzur,tevekkul,ozgurluk|taslak
 Moon River|Audrey Hepburn|hayal,arayis|taslak
 Holocene|Bon Iver|huzur,varolus|taslak
 Zalim|Yalın|kirginlik,ask|taslak
@@ -697,7 +697,7 @@ Yaz Yaz Yaz|Ajda Pekkan|ozlem,kirginlik|taslak
 Tükeneceğiz|Sezen Aksu|yorgunluk,ayrilik|taslak
 Ünzile|Sezen Aksu|sefkat,umutsuzluk|taslak
 Şarkı Söylemek Lazım|Sezen Aksu|umut,nese|taslak
-Acele Etme|Hande Yener|kararsizlik,ask|taslak
+Acele Etme|Hande Yener|kararsizlik,ask,sabir|taslak
 Kırmızı|Hande Yener|cosku,ask|taslak
 Romeo|Hande Yener|ask,nese|taslak
 Aşkın Ateşi|Hande Yener|ask|taslak
@@ -717,13 +717,13 @@ Gönülçelen|Teoman|ask,hayal|taslak
 Renkli Rüyalar Oteli|Teoman|yalnizlik,hayal|taslak
 Yürekten|Duman|ask|taslak
 Elleri Ellerime|Duman|ozlem,ask|taslak
-Hayatı Yaşa|Duman|varolus,umut|taslak
+Hayatı Yaşa|Duman|varolus,umut,ozgurluk|taslak
 Bir İhtimal Daha Var|Müzeyyen Senar|umutsuzluk,ask|taslak
-Gözlerin Doğuyor Gecelerime|Zeki Müren|ozlem,ask|taslak
-Ah Bu Şarkıların Gözü Kör Olsun|Zeki Müren|ozlem,huzun|taslak
+Gözlerin Doğuyor Gecelerime|Zeki Müren|ozlem,ask,karsiliksiz|taslak
+Ah Bu Şarkıların Gözü Kör Olsun|Zeki Müren|ozlem,huzun,nostalji|taslak
 Yıldızların Altında|Kargo|ask,huzur|taslak
 Sen Bir Meleksin|Kargo|hayranlik,ask|taslak
-Kalamış|Kargo|ozlem,huzur|taslak
+Kalamış|Kargo|ozlem,huzur,nostalji|taslak
 Düşler Sokağı|Ezginin Günlüğü|hayal,ozlem|taslak
 Aşk Bitti|Ezginin Günlüğü|ayrilik|taslak
 Gemi|Ezginin Günlüğü|arayis,hayal|taslak
@@ -731,13 +731,13 @@ Yalnızlık Senfonisi|Sezen Aksu|yalnizlik,ayrilik|taslak
 Bu Su Hiç Durmaz|Bülent Ortaçgil|varolus,umut|taslak
 Suna Abla|Bülent Ortaçgil|aile,varolus|taslak
 Fabrika Kızı|Alpay|yorgunluk,sefkat|taslak
-Anadolu'yum|Fikret Kızılok|guc,hayranlik|taslak
+Anadolu'yum|Fikret Kızılok|guc,hayranlik,gurbet|taslak
 Ölünmüyor|Emre Aydın|ayrilik,umutsuzluk|taslak
-Uzaktan|Göksel|ozlem|taslak
+Uzaktan|Göksel|ozlem,karsiliksiz|taslak
 Git|Candan Erçetin|ayrilik,kararsizlik|taslak
 Onlar Yanlış Biliyor|Candan Erçetin|varolus,umut|taslak
 Elbette|Candan Erçetin|umut|taslak
-Sevdim Sevilmedim|Candan Erçetin|kirginlik,umutsuzluk|taslak
+Sevdim Sevilmedim|Candan Erçetin|kirginlik,umutsuzluk,karsiliksiz|taslak
 Ben Kimim|Candan Erçetin|arayis,varolus|taslak
 Sigara|Şebnem Ferah|yalnizlik,yorgunluk|taslak
 Çakıl Taşları|Şebnem Ferah|yalnizlik,arayis|taslak
@@ -746,8 +746,8 @@ Babam Oğlum|Şebnem Ferah|aile,sefkat|taslak
 Delgeç|Şebnem Ferah|kirginlik,ofke|taslak
 İstisnalar Kaideyi Bozmaz|Sagopa Kajmer|varolus,isyan|taslak
 Sertlik Kanında Var Hayatın|Sagopa Kajmer|yorgunluk,varolus|taslak
-Zaman|Kıraç|varolus,ozlem|taslak
-Akdeniz Akşamları|Haluk Levent|ozlem,ask|taslak
+Zaman|Kıraç|varolus,ozlem,nostalji|taslak
+Akdeniz Akşamları|Haluk Levent|ozlem,ask,nostalji|taslak
 Sevenler Ağlarmış|Haluk Levent|huzun,ayrilik|taslak
 Aşkın Mapushane|Haluk Levent|ask,umutsuzluk|taslak
 Araba|Mustafa Sandal|nese,cosku|taslak
@@ -762,35 +762,35 @@ Kıl Oldum|Tarkan|kirginlik,ofke|taslak
 Gül Döktüm Yollarına|Tarkan|ozlem,ask|taslak
 İnci Tanem|Tarkan|hayranlik,ask|taslak
 Kaç Kadeh Kırıldı|Müslüm Gürses|yalnizlik,umutsuzluk|taslak
-Tanrı İstemezse|Müslüm Gürses|sevk,umutsuzluk|taslak
+Tanrı İstemezse|Müslüm Gürses|sevk,umutsuzluk,tevekkul|taslak
 Seni Yazdım|Müslüm Gürses|ask,ozlem|taslak
 Dom Dom Kurşunu|İbrahim Tatlıses|umutsuzluk,ask|taslak
 Kardeşin Duymaz|Zülfü Livaneli|dostluk,kirginlik|taslak
-Ey Özgürlük|Zülfü Livaneli|umut,hayranlik|taslak
+Ey Özgürlük|Zülfü Livaneli|umut,hayranlik,ozgurluk|taslak
 Mecburen|MFÖ|yorgunluk,kararsizlik|taslak
 Yandım|MFÖ|ask,pismanlik|taslak
 Bodrum|MFÖ|ozlem,huzur|taslak
 Diday Diday Day|MFÖ|nese|taslak
 Hep Yaşın 19|MFÖ|hayranlik,nese|taslak
 Çocuklar Gibi|Sezen Aksu|sefkat,nese|taslak
-Gidiyorum Bu Şehirden|Sezen Aksu|ayrilik|taslak
+Gidiyorum Bu Şehirden|Sezen Aksu|ayrilik,gurbet|taslak
 Keskin Bıçak|Sezen Aksu|umutsuzluk,ask|taslak
-Adı Bende Saklı|Sezen Aksu|ask,kirginlik|taslak
+Adı Bende Saklı|Sezen Aksu|ask,kirginlik,karsiliksiz|taslak
 Pervane|Zuhal Olcay|ask|taslak
 Zor|Nev|ayrilik|taslak
 Değmesin Ellerimiz|Model|ayrilik,ask|taslak
 Pembe Mezarlık|Model|korku,umutsuzluk|taslak
-Dağılmak İstiyorum|Model|yorgunluk,umutsuzluk|taslak
-Buzdan Şato|Model|hayal,yalnizlik|taslak
-Fesuphanallah|Erkin Koray|isyan,kaygi|taslak
+Dağılmak İstiyorum|Model|yorgunluk,umutsuzluk,bosluk|taslak
+Buzdan Şato|Model|hayal,yalnizlik,bosluk|taslak
+Fesuphanallah|Erkin Koray|isyan,kaygi,tevekkul|taslak
 Sevince|Erkin Koray|ask,nese|taslak
 Yağmur|Teoman|yalnizlik,ozlem|taslak
 Kupa Kızı ve Sinek Valesi|Teoman|kirginlik,ask|taslak
-Kimseye Etmem Şikayet|Müzeyyen Senar|umutsuzluk,korku|taslak
+Kimseye Etmem Şikayet|Müzeyyen Senar|umutsuzluk,korku,sabir|taslak
 Yaz Gazeteci Yaz|Selda Bağcan|isyan,yas|taslak
 Adaletin Bu mu Dünya|Selda Bağcan|isyan,varolus|taslak
 Yuh Yuh|Selda Bağcan|isyan,ofke|taslak
-Gesi Bağları|Selda Bağcan|ozlem,aile|taslak
+Gesi Bağları|Selda Bağcan|ozlem,aile,gurbet|taslak
 Ağlama Anne|Selda Bağcan|aile,yas|taslak
 Hastalıkta Sağlıkta|Mustafa Ceceli|ask,dostluk|taslak
 Boş Yere|Sıla|pismanlik,ayrilik|taslak
@@ -801,13 +801,13 @@ Bir Hadise Var|Nazan Öncel|sezgi,ayrilik|taslak
 Hay Hay|Nazan Öncel|nese|taslak
 Seni Seviyorum|Rafet El Roman|ask|taslak
 Kalbine Sürgün|Rafet El Roman|ozlem,ask|taslak
-Rumour Has It|Adele|sezgi,kirginlik|taslak
-Mama, I'm Coming Home|Ozzy Osbourne|ozlem,yorgunluk|taslak
-Something in the Way|Nirvana|yalnizlik,umutsuzluk|taslak
+Rumour Has It|Adele|sezgi,kirginlik,ihanet|taslak
+Mama, I'm Coming Home|Ozzy Osbourne|ozlem,yorgunluk,gurbet|taslak
+Something in the Way|Nirvana|yalnizlik,umutsuzluk,bosluk|taslak
 It's Too Late|Carole King|sezgi,ayrilik|taslak
 You've Lost That Lovin' Feelin'|The Righteous Brothers|sezgi,ayrilik|taslak
 Who Knew|P!nk|yas,pismanlik|taslak
-Family Portrait|P!nk|aile,kirginlik|taslak
+Family Portrait|P!nk|aile,kirginlik,nostalji|taslak
 Just Give Me a Reason|P!nk|kaygi,ask|taslak
 Hello|Lionel Richie|ozlem,ask|taslak
 Sound of Silence|Simon & Garfunkel|yalnizlik,varolus|taslak
@@ -820,12 +820,12 @@ Geceler|Nilüfer|yalnizlik,ozlem|taslak
 Kar Taneleri|Nilüfer|yalnizlik,ayrilik|taslak
 Dünya Dönüyor|Nilüfer|varolus,umut|taslak
 Son Arzum|Nilüfer|ayrilik,umutsuzluk|taslak
-Ta Uzak Yollardan|Nilüfer|ozlem,umut|taslak
+Ta Uzak Yollardan|Nilüfer|ozlem,umut,gurbet|taslak
 Ben Sana Vurgunum|Nükhet Duru|ask,hayranlik|taslak
 Mahmure|Nükhet Duru|hayranlik|taslak
 Melankoli|Nükhet Duru|huzun,yalnizlik|taslak
 Ağlamak Güzeldir|Sezen Aksu|huzun,sefkat|taslak
-Afedersin|Demet Akalın|kirginlik,guc|taslak
+Afedersin|Demet Akalın|kirginlik,guc,affetme|taslak
 Tatil|Demet Akalın|cosku|taslak
 Bebek|Demet Akalın|kiskanclik,kirginlik|taslak
 Evli Mutlu Çocuklu|Demet Akalın|kiskanclik,kirginlik|taslak
@@ -838,7 +838,7 @@ Arapsaçı|Funda Arar|kararsizlik,ask|taslak
 Sevda Yanığı|Funda Arar|ask,huzun|taslak
 Benim İçin Üzülme|Funda Arar|ayrilik,sefkat|taslak
 Anlamazdın|Ayla Dikmen|kirginlik,ayrilik|taslak
-Yaş Hikayesi|Merve Özbey|varolus,kirginlik|taslak
+Yaş Hikayesi|Merve Özbey|varolus,kirginlik,nostalji|taslak
 Topsuz Tüfeksiz|Merve Özbey|ayrilik,guc|taslak
 Hoş Geldin|Koray Avcı|ask,sukur|taslak
 Yakarım Geceleri|Koray Avcı|umutsuzluk,ozlem|taslak
@@ -852,7 +852,7 @@ Takvim|Ferhat Göçer|ozlem,ayrilik|taslak
 Zalim|Levent Yüksel|kirginlik,ask|taslak
 Med Cezir|Levent Yüksel|kararsizlik,ask|taslak
 Tuana|Levent Yüksel|ozlem,ask|taslak
-Beni Bırakın|Levent Yüksel|yalnizlik,yorgunluk|taslak
+Beni Bırakın|Levent Yüksel|yalnizlik,yorgunluk,ozgurluk|taslak
 Kadınım|Levent Yüksel|ask,hayranlik|taslak
 Yeter ki Onursuz Olmasın Aşk|Levent Yüksel|kirginlik,ayrilik|taslak
 Bu Gece Son|Levent Yüksel|ayrilik|taslak
@@ -873,7 +873,7 @@ Belki Üstümüzden Bir Kuş Geçer|Yüksek Sadakat|umut,ozlem|taslak
 Döneceksin Diye Söz Ver|Yüksek Sadakat|ayrilik,ozlem|taslak
 Kafile|Yüksek Sadakat|arayis,varolus|taslak
 Ben Seni Arayamam|Yüksek Sadakat|ozlem,kirginlik|taslak
-Beni Bul Anne|Ahmet Kaya|aile,ozlem|taslak
+Beni Bul Anne|Ahmet Kaya|aile,ozlem,gurbet|taslak
 Giderim|Ahmet Kaya|ayrilik,kirginlik|taslak
 Nereden Bileceksiniz|Ahmet Kaya|isyan,yorgunluk|taslak
 Hep Sonradan|Ahmet Kaya|pismanlik,varolus|taslak
@@ -882,11 +882,11 @@ Mahur|Ahmet Kaya|ozlem,yas|taslak
 Arka Mahalle|Ahmet Kaya|yas,isyan|taslak
 Oy Benim Canım|Ahmet Kaya|ozlem,sefkat|taslak
 Yorgun Demokrat|Ahmet Kaya|yorgunluk|taslak
-Yolcu|Neşet Ertaş|varolus,sevk|taslak
+Yolcu|Neşet Ertaş|varolus,sevk,tevekkul|taslak
 Sarı Gelin|Yavuz Bingöl|ayrilik,ask|taslak
-Turnalar|Yavuz Bingöl|ozlem|taslak
-Mihriban|Musa Eroğlu|ask,ayrilik|taslak
-Telli Turnam|Musa Eroğlu|ozlem|taslak
+Turnalar|Yavuz Bingöl|ozlem,gurbet|taslak
+Mihriban|Musa Eroğlu|ask,ayrilik,karsiliksiz|taslak
+Telli Turnam|Musa Eroğlu|ozlem,gurbet|taslak
 Nem Kaldı|Selda Bağcan|umutsuzluk,ayrilik|taslak
 İnce İnce Bir Kar Yağar|Selda Bağcan|isyan,sefkat|taslak
 Mesafe|Serdar Ortaç|ayrilik,kirginlik|taslak
@@ -909,7 +909,7 @@ Runaway|Del Shannon|arayis,ayrilik|taslak
 You Don't Bring Me Flowers|Barbra Streisand|kirginlik,ayrilik|taslak
 Burning House|Cam|korku,hayal|taslak
 I Will Remember You|Sarah McLachlan|yas,ozlem|taslak
-Angel|Sarah McLachlan|yorgunluk,huzur|taslak
+Angel|Sarah McLachlan|yorgunluk,huzur,affetme|taslak
 Gone Too Soon|Michael Jackson|yas|taslak
 Tears of a Clown|Smokey Robinson|huzun,yalnizlik|taslak
 He Stopped Loving Her Today|George Jones|yas,ask|taslak
@@ -923,23 +923,23 @@ Monsters|James Blunt|yas,aile|taslak
 How to Save a Life|The Fray|yas,pismanlik|taslak
 Like a Stone|Audioslave|yas,yalnizlik|taslak
 Someone Saved My Life Tonight|Elton John|sukur,dostluk|taslak
-Daniel|Elton John|aile,ozlem|taslak
-Treat You Better|Shawn Mendes|kiskanclik,ask|taslak
+Daniel|Elton John|aile,ozlem,gurbet|taslak
+Treat You Better|Shawn Mendes|kiskanclik,ask,karsiliksiz|taslak
 Love the Way You Lie|Eminem|ofke,ask|taslak
-Headlights|Eminem|pismanlik,aile|taslak
+Headlights|Eminem|pismanlik,aile,affetme|taslak
 The Way I Am|Eminem|ofke,isyan|taslak
 Animal I Have Become|Three Days Grace|ofke,umutsuzluk|taslak
-I Hate Everything About You|Three Days Grace|ofke,kararsizlik|taslak
+I Hate Everything About You|Three Days Grace|ofke,kararsizlik,bosluk|taslak
 Pain|Three Days Grace|umutsuzluk|taslak
 Riot|Three Days Grace|ofke,isyan|taslak
 Down with the Sickness|Disturbed|ofke|taslak
 Duality|Slipknot|ofke,kaygi|taslak
 Before I Forget|Slipknot|ofke,guc|taslak
 Bulls on Parade|Rage Against the Machine|isyan,ofke|taslak
-We're Not Gonna Take It|Twisted Sister|isyan,guc|taslak
+We're Not Gonna Take It|Twisted Sister|isyan,guc,ozgurluk|taslak
 Fortunate Son|Creedence Clearwater Revival|isyan,ofke|taslak
-How to Disappear Completely|Radiohead|kaygi,yalnizlik|taslak
-Street Spirit (Fade Out)|Radiohead|umutsuzluk,korku|taslak
+How to Disappear Completely|Radiohead|kaygi,yalnizlik,bosluk|taslak
+Street Spirit (Fade Out)|Radiohead|umutsuzluk,korku,bosluk|taslak
 Lose You to Love Me|Selena Gomez|ayrilik,guc|taslak
 Haunted|Taylor Swift|korku,ayrilik|taslak
 Haunted|Evanescence|korku|taslak
@@ -961,20 +961,20 @@ Where Is the Love?|The Black Eyed Peas|arayis,isyan|taslak
 Ordinary World|Duran Duran|arayis,ozlem|taslak
 Man in the Mirror|Michael Jackson|arayis,umut|taslak
 Lost|Frank Ocean|arayis|taslak
-Learning to Fly|Tom Petty|arayis,umut|taslak
-Free Fallin'|Tom Petty|pismanlik,ozlem|taslak
+Learning to Fly|Tom Petty|arayis,umut,ozgurluk|taslak
+Free Fallin'|Tom Petty|pismanlik,ozlem,ozgurluk|taslak
 Who Will Save Your Soul|Jewel|varolus,arayis|taslak
-100 Years|Five for Fighting|varolus,aile|taslak
+100 Years|Five for Fighting|varolus,aile,nostalji|taslak
 Turn! Turn! Turn!|The Byrds|varolus,umut|taslak
 Before Your Very Eyes|Atoms for Peace|varolus|taslak
 Tell Her About It|Billy Joel|sefkat|taslak
-I'm Not the Only One|Sam Smith|sezgi,kirginlik|taslak
+I'm Not the Only One|Sam Smith|sezgi,kirginlik,ihanet|taslak
 Smooth Operator|Sade|sezgi,hayranlik|taslak
 No Ordinary Love|Sade|ask,kirginlik|taslak
 By Your Side|Sade|sefkat,dostluk|taslak
-Unwritten|Natasha Bedingfield|umut,cosku|taslak
+Unwritten|Natasha Bedingfield|umut,cosku,ozgurluk|taslak
 Eye in the Sky|The Alan Parsons Project|sezgi,kirginlik|taslak
-Que Sera, Sera|Doris Day|sezgi,huzur|taslak
+Que Sera, Sera|Doris Day|sezgi,huzur,tevekkul|taslak
 We've Got Tonight|Bob Seger|yalnizlik,ask|taslak
 Maneater|Hall & Oates|sezgi|taslak
 Careless Whisper|George Michael|pismanlik,ayrilik|taslak
@@ -986,24 +986,24 @@ Huzurum Kalmadı|Ferdi Tayfur|kaygi,ask|taslak
 Merak Etme Sen|Ferdi Tayfur|kirginlik,ayrilik|taslak
 Acıların Kadını|Bergen|umutsuzluk|taslak
 Sarı Sarı|Mahsun Kırmızıgül|hayranlik,ask|taslak
-Hemşerim Memleket Nire|Barış Manço|dostluk,varolus|taslak
+Hemşerim Memleket Nire|Barış Manço|dostluk,varolus,gurbet|taslak
 Alla Beni Pulla Beni|Barış Manço|ask,nese|taslak
 Müsaadenizle Çocuklar|Barış Manço|nese,sefkat|taslak
-Yine Yol Göründü Gurbete|Barış Manço|ozlem,ayrilik|taslak
-Nerede|Barış Manço|ozlem,arayis|taslak
+Yine Yol Göründü Gurbete|Barış Manço|ozlem,ayrilik,gurbet|taslak
+Nerede|Barış Manço|ozlem,arayis,nostalji|taslak
 Hastane Önünde İncir Ağacı|Zara|yas,umutsuzluk|taslak
-Uzun İnce Bir Yoldayım|Tarkan|varolus,arayis|taslak
+Uzun İnce Bir Yoldayım|Tarkan|varolus,arayis,tevekkul|taslak
 Koçari|Kazım Koyuncu|cosku|taslak
-İşte Gidiyorum|Kazım Koyuncu|ayrilik,yas|taslak
+İşte Gidiyorum|Kazım Koyuncu|ayrilik,yas,gurbet|taslak
 Hayde|Kazım Koyuncu|cosku,ask|taslak
 Yarim Yarim|Volkan Konak|ozlem,ask|taslak
 Göklerde Kartal Gibiydim|Volkan Konak|yalnizlik,umutsuzluk|taslak
 Mimoza Çiçeğim|Volkan Konak|ozlem,ask|taslak
 Efulim|Volkan Konak|ask,hayranlik|taslak
 Sen Benim Şarkılarımsın|Grup Gündoğarken|ask,hayranlik|taslak
-Ankara'dan Abim Geldi|Grup Gündoğarken|aile,nese|taslak
-Yaşamak İstemem|Yavuz Çetin|umutsuzluk,isyan|taslak
-Oyuncak Dünya|Yavuz Çetin|hayal,umutsuzluk|taslak
+Ankara'dan Abim Geldi|Grup Gündoğarken|aile,nese,gurbet|taslak
+Yaşamak İstemem|Yavuz Çetin|umutsuzluk,isyan,bosluk|taslak
+Oyuncak Dünya|Yavuz Çetin|hayal,umutsuzluk,bosluk|taslak
 Cherokee|Yavuz Çetin|isyan|taslak
 Sadece Senin Olmak|Yavuz Çetin|ask|taslak
 Bul Beni|Yavuz Çetin|yalnizlik,arayis|taslak
@@ -1017,7 +1017,7 @@ Beklenen Şarkı|Zeki Müren|ozlem,umut|taslak
 Manolyam|Zeki Müren|hayranlik,ask|taslak
 Rüyalarda Buluşuruz|Zeki Müren|hayal,ozlem|taslak
 Sana Neler Edeceğim|Ajda Pekkan|ofke,kiskanclik|taslak
-Boş Vermişim Dünyaya|Ajda Pekkan|huzur,isyan|taslak
+Boş Vermişim Dünyaya|Ajda Pekkan|huzur,isyan,tevekkul|taslak
 Arada Sırada|Ajda Pekkan|ozlem|taslak
 Uykusuz Her Gece|Ajda Pekkan|ozlem,kaygi|taslak
 Son Yolcu|Ajda Pekkan|ayrilik|taslak
@@ -1035,7 +1035,7 @@ Ali Yazar Veli Bozar|Barış Manço|sezgi,varolus|taslak
 Aynalı Kemer|Barış Manço|hayranlik,ask|taslak
 Ahmet Beyin Ceketi|Barış Manço|varolus,sukur|taslak
 İşte Hendek İşte Deve|Barış Manço|kararsizlik,guc|taslak
-Ölüm Allah'ın Emri|Barış Manço|yas,ayrilik|taslak
+Ölüm Allah'ın Emri|Barış Manço|yas,ayrilik,tevekkul|taslak
 Bir Selam Sana|Barış Manço|ozlem,ask|taslak
 Aman Yavaş Aheste|Barış Manço|huzur|taslak
 Kazma|Barış Manço|sezgi,varolus|taslak
@@ -1047,7 +1047,7 @@ Everybody's Changing|Keane|kaygi,arayis|taslak
 Time in a Bottle|Jim Croce|varolus,ask|taslak
 For No One|The Beatles|ayrilik,yalnizlik|taslak
 I'm a Loser|The Beatles|kirginlik,yalnizlik|taslak
-Nowhere Man|The Beatles|kararsizlik,arayis|taslak
+Nowhere Man|The Beatles|kararsizlik,arayis,bosluk|taslak
 You Can't Do That|The Beatles|kiskanclik,ofke|taslak
 I'm Looking Through You|The Beatles|sezgi,kirginlik|taslak
 Pity Party|Melanie Martinez|yalnizlik,ofke|taslak
@@ -1062,10 +1062,10 @@ Visiting Hours|Ed Sheeran|yas,aile|taslak
 Afire Love|Ed Sheeran|yas,aile|taslak
 Small Bump|Ed Sheeran|yas,sefkat|taslak
 When I Get Where I'm Going|Brad Paisley|yas,umut|taslak
-Go Rest High on That Mountain|Vince Gill|yas,sevk|taslak
+Go Rest High on That Mountain|Vince Gill|yas,sevk,tevekkul|taslak
 Keep Me in Your Heart|Warren Zevon|yas,ask|taslak
 Smells Like Teen Spirit|Nirvana|isyan|taslak
-Lithium|Nirvana|kararsizlik,yalnizlik|taslak
+Lithium|Nirvana|kararsizlik,yalnizlik,bosluk|taslak
 Intuition|Jewel|sezgi|taslak
 Instant Karma!|John Lennon|sezgi,varolus|taslak
 Shadow of the Day|Linkin Park|umutsuzluk,huzur|taslak
@@ -1077,7 +1077,7 @@ Ben Ne Yangınlar Gördüm|Zakkum|guc,yorgunluk|taslak
 Gönül|Zerrin Özer|ask|taslak
 Paşa Gönlüm|Zerrin Özer|nese|taslak
 Son Mektup|Zerrin Özer|ayrilik|taslak
-Ben de Yoluma Giderim|Sezen Aksu|guc,ayrilik|taslak
+Ben de Yoluma Giderim|Sezen Aksu|guc,ayrilik,ozgurluk|taslak
 Kurşun Adres Sormaz ki|Kenan Doğulu|ask|taslak
 Aşk ile Yap|Kenan Doğulu|umut,sukur|taslak
 Baş Harfi Ben|Kenan Doğulu|ayrilik|taslak
@@ -1090,22 +1090,22 @@ Aşk|Sertab Erener|ask|taslak
 Rengarenk|Sertab Erener|nese,umut|taslak
 Açık Adres|Sertab Erener|yalnizlik,arayis|taslak
 Yolun Başı|Sertab Erener|umut,arayis|taslak
-Aldırma Deli Gönlüm|Sertab Erener|umut,sefkat|taslak
+Aldırma Deli Gönlüm|Sertab Erener|umut,sefkat,sabir|taslak
 Vur Yüreğim|Sertab Erener|guc,ask|taslak
-Gel Barışalım Artık|Sertab Erener|pismanlik,ask|taslak
+Gel Barışalım Artık|Sertab Erener|pismanlik,ask,affetme|taslak
 Ay İnanmıyorum|Aşkın Nur Yengi|sezgi,kirginlik|taslak
 Serserim Benim|Aşkın Nur Yengi|ask|taslak
-Yalancı Bahar|Aşkın Nur Yengi|kirginlik|taslak
+Yalancı Bahar|Aşkın Nur Yengi|kirginlik,ihanet|taslak
 Hasretim|İzel|ozlem|taslak
 Bir Küçük Aşk|İzel|ask|taslak
 Emanet|İzel|ayrilik|taslak
 Kızımız Olacaktı|İzel|pismanlik,aile|taslak
 Her Gece|Mirkelam|ozlem,ask|taslak
 Tavla|Mirkelam|nese|taslak
-Hatıralar|Mirkelam|ozlem|taslak
+Hatıralar|Mirkelam|ozlem,nostalji|taslak
 Asuman Pansuman|Mirkelam|nese|taslak
 Delice Bir Sevda|Ege|ask,ozlem|taslak
-Beni Aldattın|Asya|kirginlik,ofke|taslak
+Beni Aldattın|Asya|kirginlik,ofke,ihanet|taslak
 Vurulmuşum Sana|Asya|ask|taslak
 Olmadı Yar|Asya|ayrilik,kirginlik|taslak
 Senden Çok Var|Rober Hatemo|guc,ofke|taslak
@@ -1137,17 +1137,17 @@ Bikinisinde Astronomi|Son Feci Bisiklet|hayranlik,hayal|taslak
 Bu Kız|Son Feci Bisiklet|hayranlik,ask|taslak
 I Say a Little Prayer|Aretha Franklin|ask,sevk|taslak
 Respect|Aretha Franklin|guc,isyan|taslak
-Chain of Fools|Aretha Franklin|kirginlik,sezgi|taslak
+Chain of Fools|Aretha Franklin|kirginlik,sezgi,ihanet|taslak
 (You Make Me Feel Like) A Natural Woman|Aretha Franklin|sukur,ask|taslak
 Spirit in the Sky|Norman Greenbaum|sevk,umut|taslak
-Jesus, Take the Wheel|Carrie Underwood|sevk,korku|taslak
+Jesus, Take the Wheel|Carrie Underwood|sevk,korku,tevekkul|taslak
 Oh Happy Day|Edwin Hawkins|sevk,sukur|taslak
-Jireh|Elevation Worship|sevk,huzur|taslak
+Jireh|Elevation Worship|sevk,huzur,tevekkul|taslak
 Reckless Love|Cory Asbury|sevk,sukur|taslak
-Cornerstone|Hillsong Worship|sevk,umut|taslak
+Cornerstone|Hillsong Worship|sevk,umut,tevekkul|taslak
 King of My Heart|Bethel Music|sevk|taslak
 I Can Only Imagine|MercyMe|sevk,hayal|taslak
-Kun Faya Kun|A. R. Rahman|sevk|taslak
+Kun Faya Kun|A. R. Rahman|sevk,tevekkul|taslak
 Two Minds|Nero|kararsizlik|taslak
 What a Fool Believes|The Doobie Brothers|pismanlik,hayal|taslak
 Should've Been a Cowboy|Toby Keith|hayal,ozlem|taslak
@@ -1158,7 +1158,7 @@ Stop and Stare|OneRepublic|arayis,yorgunluk|taslak
 Secrets|OneRepublic|arayis|taslak
 When I Come Around|Green Day|kararsizlik|taslak
 Time of Dying|Three Days Grace|guc,korku|taslak
-Never Too Late|Three Days Grace|umut,yorgunluk|taslak
+Never Too Late|Three Days Grace|umut,yorgunluk,sabir|taslak
 Iris|Goo Goo Dolls|ask,yalnizlik|taslak
 Name|Goo Goo Dolls|ozlem,yalnizlik|taslak
 Slide|Goo Goo Dolls|ask,kararsizlik|taslak
@@ -1169,33 +1169,33 @@ Run|Snow Patrol|ayrilik,umut|taslak
 You Found Me|The Fray|umutsuzluk,sevk|taslak
 Over My Head (Cable Car)|The Fray|kirginlik,dostluk|taslak
 Bad Day|Daniel Powter|yorgunluk,sefkat|taslak
-Home|Michael Bublé|ozlem,yorgunluk|taslak
+Home|Michael Bublé|ozlem,yorgunluk,gurbet|taslak
 Haven't Met You Yet|Michael Bublé|umut,ask|taslak
-Feeling Good|Nina Simone|guc,umut|taslak
-Ain't Got No, I Got Life|Nina Simone|sukur,guc|taslak
+Feeling Good|Nina Simone|guc,umut,ozgurluk|taslak
+Ain't Got No, I Got Life|Nina Simone|sukur,guc,ozgurluk|taslak
 I Put a Spell on You|Screamin' Jay Hawkins|kiskanclik,ask|taslak
 Don't Let Me Be Misunderstood|The Animals|pismanlik,kaygi|taslak
 The House of the Rising Sun|The Animals|pismanlik,aile|taslak
-We Gotta Get Out of This Place|The Animals|isyan,yorgunluk|taslak
-Wicked Game|Chris Isaak|ask,umutsuzluk|taslak
-Crazy|Patsy Cline|ask,pismanlik|taslak
-I Fall to Pieces|Patsy Cline|ozlem,ayrilik|taslak
-She's Got You|Patsy Cline|kiskanclik,ozlem|taslak
+We Gotta Get Out of This Place|The Animals|isyan,yorgunluk,ozgurluk|taslak
+Wicked Game|Chris Isaak|ask,umutsuzluk,karsiliksiz|taslak
+Crazy|Patsy Cline|ask,pismanlik,karsiliksiz|taslak
+I Fall to Pieces|Patsy Cline|ozlem,ayrilik,karsiliksiz|taslak
+She's Got You|Patsy Cline|kiskanclik,ozlem,karsiliksiz|taslak
 Walkin' After Midnight|Patsy Cline|arayis,yalnizlik|taslak
-Your Cheatin' Heart|Hank Williams|kirginlik,kiskanclik|taslak
+Your Cheatin' Heart|Hank Williams|kirginlik,kiskanclik,ihanet|taslak
 I'm So Lonesome I Could Cry|Hank Williams|yalnizlik,huzun|taslak
 Ring of Fire|Johnny Cash|ask|taslak
 Folsom Prison Blues|Johnny Cash|pismanlik,ozlem|taslak
 I Walk the Line|Johnny Cash|ask|taslak
 The Tracks of My Tears|Smokey Robinson|huzun,ayrilik|taslak
 Use Me|Bill Withers|kararsizlik,ask|taslak
-Grandma's Hands|Bill Withers|aile,sukur|taslak
+Grandma's Hands|Bill Withers|aile,sukur,nostalji|taslak
 What's Going On|Marvin Gaye|isyan,sefkat|taslak
 Mercy Mercy Me (The Ecology)|Marvin Gaye|huzun,isyan|taslak
 If You Don't Know Me by Now|Harold Melvin & The Blue Notes|kiskanclik,kirginlik|taslak
-Me and Mrs. Jones|Billy Paul|ask,kararsizlik|taslak
-Suspicion|Elvis Presley|kiskanclik,kaygi|taslak
-Always on My Mind|Elvis Presley|pismanlik,ask|taslak
+Me and Mrs. Jones|Billy Paul|ask,kararsizlik,ihanet|taslak
+Suspicion|Elvis Presley|kiskanclik,kaygi,ihanet|taslak
+Always on My Mind|Elvis Presley|pismanlik,ask,affetme|taslak
 Are You Lonesome Tonight?|Elvis Presley|yalnizlik,ozlem|taslak
 Heartbreak Hotel|Elvis Presley|yalnizlik,umutsuzluk|taslak
 In the Ghetto|Elvis Presley|yas,sefkat|taslak
@@ -1203,7 +1203,7 @@ If I Can Dream|Elvis Presley|umut,hayal|taslak
 Can't Help Falling in Love|Elvis Presley|ask|taslak
 Unchained Melody|The Righteous Brothers|ozlem,ask|taslak
 Crying|Roy Orbison|ozlem,huzun|taslak
-In Dreams|Roy Orbison|hayal,ozlem|taslak
+In Dreams|Roy Orbison|hayal,ozlem,karsiliksiz|taslak
 Running Scared|Roy Orbison|korku,kiskanclik|taslak
 Only the Lonely|Roy Orbison|yalnizlik|taslak
 Dream a Little Dream of Me|The Mamas & The Papas|hayal,ask|taslak
@@ -1216,7 +1216,7 @@ Yellow Submarine|The Beatles|hayal,nese|taslak
 She's Leaving Home|The Beatles|aile,ayrilik|taslak
 I'll Follow the Sun|The Beatles|ayrilik,umut|taslak
 Things We Said Today|The Beatles|ask,ozlem|taslak
-Watching the Wheels|John Lennon|huzur,varolus|taslak
+Watching the Wheels|John Lennon|huzur,varolus,tevekkul|taslak
 Woman|John Lennon|sukur,ask|taslak
 Beautiful Boy (Darling Boy)|John Lennon|aile,sefkat|taslak
 Working Class Hero|John Lennon|isyan,yorgunluk|taslak
@@ -1237,18 +1237,18 @@ Delikanlım|Yıldız Tilbe|ask,sefkat|taslak
 El Adamı|Yıldız Tilbe|kirginlik,ayrilik|taslak
 Vazgeçtim|Yıldız Tilbe|ayrilik,yorgunluk|taslak
 Yürü Anca Gidersin|Yıldız Tilbe|guc,ofke|taslak
-Aşk Laftan Anlamaz|Yıldız Tilbe|ask|taslak
+Aşk Laftan Anlamaz|Yıldız Tilbe|ask,karsiliksiz|taslak
 Hastayım Sana|Yıldız Tilbe|ask|taslak
 Çabuk Olalım Aşkım|Yıldız Tilbe|ask,ozlem|taslak
 Ben Senin Var Ya|Yıldız Tilbe|ofke,ask|taslak
-Dayan Yüreğim|Yıldız Tilbe|guc,umut|taslak
+Dayan Yüreğim|Yıldız Tilbe|guc,umut,sabir|taslak
 Götür Beni Gittiğin Yere|Emrah|ask,ayrilik|taslak
 Kalp Yarası|Özcan Deniz|kirginlik,ask|taslak
 Meleğim|Özcan Deniz|ask,hayranlik|taslak
 Leyla|Özcan Deniz|ask|taslak
 Canım|Özcan Deniz|ask|taslak
 Beyaz Kelebeğim|Özcan Deniz|ask|taslak
-Tamirci|Kıraç|yorgunluk|taslak
+Tamirci|Kıraç|yorgunluk,karsiliksiz|taslak
 Gidemem|Ferhat Göçer|ask,kararsizlik|taslak
 Hayat Gibi|Toygar Işıklı|varolus,ask|taslak
 Sonunda|Toygar Işıklı|ask,sukur|taslak
@@ -1268,21 +1268,21 @@ Zorun Ne Sevgilim|İrem Derici|kararsizlik,kirginlik|taslak
 Aşkımız Olay Olacak|İrem Derici|ask,cosku|taslak
 Tektaş|İrem Derici|guc|taslak
 Hoşçakal|Şebnem Ferah|ayrilik|taslak
-Deli Kızım Uyan|Şebnem Ferah|umut,arayis|taslak
+Deli Kızım Uyan|Şebnem Ferah|umut,arayis,ozgurluk|taslak
 Vazgeçtim Dünyadan|Şebnem Ferah|umutsuzluk|taslak
 Oyunlar|Şebnem Ferah|kirginlik,arayis|taslak
 Bugün|Şebnem Ferah|umut|taslak
 Yalnız|Şebnem Ferah|yalnizlik|taslak
-Eski|Şebnem Ferah|ozlem|taslak
+Eski|Şebnem Ferah|ozlem,nostalji|taslak
 Perdeler|Şebnem Ferah|yalnizlik|taslak
-Çocukken|Şebnem Ferah|ozlem,hayal|taslak
+Çocukken|Şebnem Ferah|ozlem,hayal,nostalji|taslak
 Dilek Taşı|Gülden Karaböcek|umutsuzluk,ozlem|taslak
 Sürünüyorum|Gülden Karaböcek|umutsuzluk|taslak
 Hovarda|Emel Müftüoğlu|kirginlik,kiskanclik|taslak
 Sorma Neden|Rafet El Roman|ayrilik|taslak
-Gençliğin Gözyaşı|Rafet El Roman|pismanlik,ozlem|taslak
+Gençliğin Gözyaşı|Rafet El Roman|pismanlik,ozlem,nostalji|taslak
 Çav Bella|Grup Yorum|isyan,guc|taslak
-Uğurlama|Grup Yorum|yas,isyan|taslak
+Uğurlama|Grup Yorum|yas,isyan,gurbet|taslak
 Cemo|Grup Yorum|yas,isyan|taslak
 Haklıyız Kazanacağız|Grup Yorum|isyan,guc|taslak
 Düşenlere|Grup Yorum|yas,guc|taslak
@@ -1293,7 +1293,7 @@ Dağlara Gel|Grup Yorum|isyan|taslak
 Kavga|Cem Karaca|isyan|taslak
 Parka|Cem Karaca|yas,isyan|taslak
 Oy Babo|Cem Karaca|aile,yas|taslak
-Bekle Beni|Cem Karaca|ozlem,umut|taslak
+Bekle Beni|Cem Karaca|ozlem,umut,sabir|taslak
 Beni Siz Delirttiniz|Cem Karaca|isyan,ofke|taslak
 Deniz Üstü Köpürür|Cem Karaca|ozlem|taslak
 Sevda Kuşun Kanadında|Cem Karaca|ask|taslak
@@ -1316,7 +1316,7 @@ Namus|Sezen Aksu|isyan|taslak
 Kalaşnikof|Sezen Aksu|cosku|taslak
 Son Bakış|Sezen Aksu|ayrilik|taslak
 İzmir'in Kızları|Sezen Aksu|hayranlik,nese|taslak
-Deli Kızın Türküsü|Sezen Aksu|yalnizlik,arayis|taslak
+Deli Kızın Türküsü|Sezen Aksu|yalnizlik,arayis,ozgurluk|taslak
 Kavaklar|Sezen Aksu|ozlem,yas|taslak
 Yarası Saklım|Sezen Aksu|sefkat,umutsuzluk|taslak
 Perişanım Şimdi|Sezen Aksu|umutsuzluk|taslak
@@ -1324,10 +1324,10 @@ Git|Sezen Aksu|ayrilik,kararsizlik|taslak
 Ne Kavgam Bitti Ne Sevdam|Sezen Aksu|guc,ask|taslak
 El Gibi|Sezen Aksu|kirginlik,ayrilik|taslak
 Beni Unutma|Sezen Aksu|ayrilik,ozlem|taslak
-Zor Yıllar|Sezen Aksu|yorgunluk|taslak
+Zor Yıllar|Sezen Aksu|yorgunluk,sabir|taslak
 Biliyorsun|Sezen Aksu|ask,kirginlik|taslak
 Karşıyım|Sezen Aksu|isyan|taslak
-Eskidendi, Çok Eskiden|Sezen Aksu|ozlem|taslak
+Eskidendi, Çok Eskiden|Sezen Aksu|ozlem,nostalji|taslak
 Bile Bile|Sezen Aksu|sezgi,ask|taslak
 Yine mi Çiçek|Sezen Aksu|nese,umut|taslak
 Sorma|Sezen Aksu|huzun|taslak
@@ -1341,11 +1341,11 @@ Ya Tutarsa|Gülşen|umut,ask|taslak
 Yeni Biri|Gülşen|umut,ayrilik|taslak
 Bir İhtimal Biliyorum|Gülşen|umut,sezgi|taslak
 Irgalamaz Beni|Gülşen|guc|taslak
-Mevlana|Maher Zain|sevk|taslak
+Mevlana|Maher Zain|sevk,tevekkul,affetme|taslak
 Allahi Allah Kiya Karo|Maher Zain|sevk|taslak
 Assalamu Alayka|Maher Zain|sevk,ozlem|taslak
-Ramadan|Maher Zain|sevk,nese|taslak
-Forgive Me|Maher Zain|pismanlik,sevk|taslak
+Ramadan|Maher Zain|sevk,nese,tevekkul|taslak
+Forgive Me|Maher Zain|pismanlik,sevk,affetme|taslak
 Awaken|Maher Zain|pismanlik,varolus|taslak
 Hold My Hand|Maher Zain|dostluk,umut|taslak
 Paradise|Maher Zain|sevk,umut|taslak
@@ -1353,8 +1353,8 @@ My Ummah|Sami Yusuf|sevk,umut|taslak
 Mother|Sami Yusuf|aile,sukur|taslak
 You Came to Me|Sami Yusuf|sevk,sukur|taslak
 Healing|Sami Yusuf|sefkat,sukur|taslak
-Worry Ends|Sami Yusuf|huzur,umut|taslak
-Make Me Strong|Sami Yusuf|sevk,guc|taslak
+Worry Ends|Sami Yusuf|huzur,umut,sabir|taslak
+Make Me Strong|Sami Yusuf|sevk,guc,sabir|taslak
 The Way of Love|Mustafa Ceceli|sevk,sukur|taslak
 Aşkım Benim|Mustafa Ceceli|ask|taslak
 Eksik|Mustafa Ceceli|ozlem|taslak
@@ -1369,7 +1369,7 @@ Hüsran|Mustafa Ceceli|umutsuzluk|taslak
 Dön|Mustafa Ceceli|ozlem|taslak
 Tenlerin Seçimi|Mustafa Ceceli|kararsizlik,ask|taslak
 Yalnızlık|Gülben Ergen|yalnizlik|taslak
-Giden Günlerim Oldu|Gülben Ergen|pismanlik,ozlem|taslak
+Giden Günlerim Oldu|Gülben Ergen|pismanlik,ozlem,nostalji|taslak
 Lay La Lay Lalay|Gülben Ergen|nese|taslak
 Avrupa|Gülben Ergen|cosku|taslak
 Sürpriz|Gülben Ergen|ask|taslak
@@ -1402,31 +1402,31 @@ Afeta|Murat Dalkılıç|hayranlik|taslak
 Dönmem|Murat Dalkılıç|guc,ayrilik|taslak
 Intuition|Natalie Imbruglia|sezgi|taslak
 I Knew I Loved You|Savage Garden|sezgi,ask|taslak
-I Knew You Were Trouble.|Taylor Swift|sezgi,pismanlik|taslak
-Should've Said No|Taylor Swift|ofke,kirginlik|taslak
+I Knew You Were Trouble.|Taylor Swift|sezgi,pismanlik,ihanet|taslak
+Should've Said No|Taylor Swift|ofke,kirginlik,ihanet|taslak
 Say My Name|Destiny's Child|sezgi,kiskanclik|taslak
 Survivor|Destiny's Child|guc|taslak
 Bills, Bills, Bills|Destiny's Child|kirginlik,ofke|taslak
-It Wasn't Me|Shaggy|sezgi|taslak
-Your Love Is a Lie|Simple Plan|sezgi,kirginlik|taslak
+It Wasn't Me|Shaggy|sezgi,ihanet|taslak
+Your Love Is a Lie|Simple Plan|sezgi,kirginlik,ihanet|taslak
 Perfect|Simple Plan|aile,kirginlik|taslak
 Welcome to My Life|Simple Plan|yalnizlik,isyan|taslak
 Untitled (How Could This Happen to Me?)|Simple Plan|pismanlik,yas|taslak
-Does He Know?|One Direction|kiskanclik,sezgi|taslak
-Story of My Life|One Direction|yorgunluk,ask|taslak
+Does He Know?|One Direction|kiskanclik,sezgi,ihanet|taslak
+Story of My Life|One Direction|yorgunluk,ask,nostalji|taslak
 You & I|One Direction|ask,umut|taslak
-Night Changes|One Direction|ozlem,varolus|taslak
+Night Changes|One Direction|ozlem,varolus,nostalji|taslak
 What Makes You Beautiful|One Direction|hayranlik|taslak
 Little Things|One Direction|hayranlik,sefkat|taslak
 Hey There Delilah|Plain White T's|ozlem,umut|taslak
 Angie|The Rolling Stones|ayrilik,huzun|taslak
 Wild Horses|The Rolling Stones|ask,huzun|taslak
-You Can't Always Get What You Want|The Rolling Stones|varolus|taslak
+You Can't Always Get What You Want|The Rolling Stones|varolus,sabir,tevekkul|taslak
 Ruby Tuesday|The Rolling Stones|ayrilik|taslak
 As Tears Go By|The Rolling Stones|huzun,varolus|taslak
-(I Can't Get No) Satisfaction|The Rolling Stones|isyan|taslak
+(I Can't Get No) Satisfaction|The Rolling Stones|isyan,bosluk|taslak
 Cold Water|Major Lazer|dostluk,sefkat|taslak
-Rise Up|Andra Day|guc,sefkat|taslak
+Rise Up|Andra Day|guc,sefkat,sabir|taslak
 You Raise Me Up|Josh Groban|sukur,guc|taslak
 To Where You Are|Josh Groban|yas,umut|taslak
 Lean on Me|Glee Cast|dostluk|taslak
@@ -1435,8 +1435,8 @@ The Rose|Bette Midler|umut,ask|taslak
 From a Distance|Bette Midler|umut,sevk|taslak
 Friends|Bette Midler|dostluk|taslak
 Wannabe|Spice Girls|dostluk,nese|taslak
-Friends Forever (Graduation)|Vitamin C|dostluk,ayrilik|taslak
-Graduation|Vitamin C|dostluk,ayrilik|taslak
+Friends Forever (Graduation)|Vitamin C|dostluk,ayrilik,nostalji|taslak
+Graduation|Vitamin C|dostluk,ayrilik,nostalji|taslak
 See You Again|Carrie Underwood|yas,umut|taslak
 Best Friend|Harry Nilsson|dostluk|taslak
 Anytime You Need a Friend|Mariah Carey|dostluk,sevk|taslak
@@ -1445,13 +1445,13 @@ F**kin' Perfect|P!nk|sefkat,guc|taslak
 Try|P!nk|guc,ask|taslak
 What About Us|P!nk|isyan,umut|taslak
 So What|P!nk|guc,ofke|taslak
-Sober|P!nk|kaygi,yalnizlik|taslak
+Sober|P!nk|kaygi,yalnizlik,bosluk|taslak
 Dear Mr. President|P!nk|isyan|taslak
 Brave|Sara Bareilles|guc,umut|taslak
 Gravity|Sara Bareilles|kararsizlik,ask|taslak
 She Used to Be Mine|Sara Bareilles|pismanlik,ozlem|taslak
 Love Song|Sara Bareilles|isyan|taslak
-Piece by Piece|Kelly Clarkson|aile,sukur|taslak
+Piece by Piece|Kelly Clarkson|aile,sukur,affetme|taslak
 Fight Song|Rachel Platten|guc|taslak
 Warrior|Demi Lovato|guc,umut|taslak
 Skyscraper|Demi Lovato|guc,umutsuzluk|taslak
@@ -1459,22 +1459,22 @@ Anyone|Demi Lovato|yalnizlik,umutsuzluk|taslak
 Stone Cold|Demi Lovato|kiskanclik,ayrilik|taslak
 Heart Attack|Demi Lovato|korku,ask|taslak
 Wide Awake|Katy Perry|pismanlik,guc|taslak
-The One That Got Away|Katy Perry|pismanlik,ozlem|taslak
+The One That Got Away|Katy Perry|pismanlik,ozlem,nostalji|taslak
 Unconditionally|Katy Perry|sefkat,ask|taslak
 Issues|Julia Michaels|kaygi,ask|taslak
-idontwannabeyouanymore|Billie Eilish|umutsuzluk,yalnizlik|taslak
+idontwannabeyouanymore|Billie Eilish|umutsuzluk,yalnizlik,bosluk|taslak
 Ocean Eyes|Billie Eilish|hayranlik,korku|taslak
 Happier Than Ever|Billie Eilish|ofke,ayrilik|taslak
 1-800-273-8255|Logic|umutsuzluk,umut|taslak
-Teenage Dirtbag|Wheatus|kiskanclik,yalnizlik|taslak
+Teenage Dirtbag|Wheatus|kiskanclik,yalnizlik,karsiliksiz|taslak
 I Will Follow You into the Dark|Death Cab for Cutie|ask,varolus|taslak
 Casimir Pulaski Day|Sufjan Stevens|yas,sevk|taslak
 Fourth of July|Sufjan Stevens|yas,aile|taslak
 The Night We Met|Lord Huron|pismanlik,ozlem|taslak
 Skinny Love|Bon Iver|kirginlik,ayrilik|taslak
-Youth|Daughter|umutsuzluk,ayrilik|taslak
+Youth|Daughter|umutsuzluk,ayrilik,bosluk|taslak
 Liability|Lorde|yalnizlik,kirginlik|taslak
-Ribs|Lorde|kaygi,ozlem|taslak
+Ribs|Lorde|kaygi,ozlem,nostalji|taslak
 Royals|Lorde|isyan|taslak
 Take Me to Church|Hozier|isyan,ask|taslak
 Cherry Wine|Hozier|umutsuzluk,ask|taslak
@@ -1484,7 +1484,7 @@ Senede Bir Gün|Emel Sayın|ozlem|taslak
 Artık Sevmeyeceğim|Neşe Karaböcek|kirginlik|taslak
 İntizar|Neşe Karaböcek|ofke,ayrilik|taslak
 Deli Gibi Sevdim|Neşe Karaböcek|ask|taslak
-Hani Bekleyecektin|Hakan Altun|kirginlik|taslak
+Hani Bekleyecektin|Hakan Altun|kirginlik,sabir,ihanet|taslak
 Sevdim|Hakan Altun|ask|taslak
 İlan-ı Aşk|Kutsi|ask|taslak
 Yalan|Tan Taşçı|kirginlik|taslak
@@ -1519,7 +1519,7 @@ Bugün Sevgililer Günü|Hande Yener|yalnizlik|taslak
 Çanta|Demet Akalın|kiskanclik,guc|taslak
 Herkes Hak Ettiği Gibi Yaşıyor|Demet Akalın|kirginlik,ofke|taslak
 Mucize|Demet Akalın|umut,ask|taslak
-Yıkıl Karşımdan|Demet Akalın|ofke|taslak
+Yıkıl Karşımdan|Demet Akalın|ofke,ihanet|taslak
 Yeminim Var|Demet Akalın|kirginlik|taslak
 Pırlanta|Demet Akalın|ask|taslak
 Ders Olsun|Demet Akalın|pismanlik|taslak
@@ -1544,7 +1544,7 @@ Everglow|Coldplay|ozlem,yas|taslak
 Magic|Coldplay|ask|taslak
 Don't Panic|Coldplay|huzur,kaygi|taslak
 Lost!|Coldplay|umut,guc|taslak
-Up&Up|Coldplay|umut|taslak
+Up&Up|Coldplay|umut,sabir|taslak
 Shape of My Heart|Backstreet Boys|pismanlik|taslak
 I Want It That Way|Backstreet Boys|ask,ayrilik|taslak
 Show Me the Meaning of Being Lonely|Backstreet Boys|yalnizlik|taslak
@@ -1561,7 +1561,7 @@ Mercy|Shawn Mendes|ask,umutsuzluk|taslak
 There's Nothing Holdin' Me Back|Shawn Mendes|cosku,ask|taslak
 The A Team|Ed Sheeran|umutsuzluk,sefkat|taslak
 Happier|Ed Sheeran|kiskanclik,ayrilik|taslak
-Don't|Ed Sheeran|kirginlik,ofke|taslak
+Don't|Ed Sheeran|kirginlik,ofke,ihanet|taslak
 Bad Habits|Ed Sheeran|pismanlik,cosku|taslak
 Lego House|Ed Sheeran|ask,pismanlik|taslak
 Happier|Marshmello|ayrilik,kararsizlik|taslak
@@ -1586,14 +1586,14 @@ Dog Days Are Over|Florence + The Machine|umut,cosku|taslak
 Shake It Out|Florence + The Machine|pismanlik,umut|taslak
 Never Let Me Go|Florence + The Machine|huzur,varolus|taslak
 Cosmic Love|Florence + The Machine|ask|taslak
-Jar of Hearts|Christina Perri|kirginlik,ofke|taslak
+Jar of Hearts|Christina Perri|kirginlik,ofke,ihanet|taslak
 A Thousand Years|Christina Perri|ask|taslak
 Human|Christina Perri|yorgunluk,kirginlik|taslak
 Say Something|Justin Timberlake|kararsizlik|taslak
 Mirrors|Justin Timberlake|ask|taslak
 Not Like the Movies|Katy Perry|arayis,ask|taslak
 Not Over You|Gavin DeGraw|ozlem|taslak
-I Don't Want to Be|Gavin DeGraw|arayis,guc|taslak
+I Don't Want to Be|Gavin DeGraw|arayis,guc,ozgurluk|taslak
 Follow Through|Gavin DeGraw|ask|taslak
 Bent|Matchbox Twenty|kaygi|taslak
 If You're Gone|Matchbox Twenty|korku,ask|taslak
@@ -1602,7 +1602,7 @@ Push|Matchbox Twenty|ofke|taslak
 Superman (It's Not Easy)|Five for Fighting|yorgunluk,arayis|taslak
 Everything You Want|Vertical Horizon|kiskanclik,kirginlik|taslak
 You're a God|Vertical Horizon|kirginlik|taslak
-Stop Crying Your Heart Out|Oasis|sefkat,umut|taslak
+Stop Crying Your Heart Out|Oasis|sefkat,umut,sabir|taslak
 Champagne Supernova|Oasis|varolus|taslak
 Bittersweet|Panic! At The Disco|huzun|taslak
 I Write Sins Not Tragedies|Panic! At The Disco|kirginlik,isyan|taslak
@@ -1612,11 +1612,11 @@ I'm Not Okay (I Promise)|My Chemical Romance|kaygi,yalnizlik|taslak
 Teenagers|My Chemical Romance|isyan,korku|taslak
 The Only Exception|Paramore|ask,umut|taslak
 Ain't It Fun|Paramore|guc|taslak
-Last Hope|Paramore|umut,yorgunluk|taslak
+Last Hope|Paramore|umut,yorgunluk,sabir|taslak
 Misery Business|Paramore|kiskanclik,ofke|taslak
 Hard Times|Paramore|yorgunluk|taslak
-Fake Happy|Paramore|yalnizlik,yorgunluk|taslak
-Car Radio|Twenty One Pilots|kaygi,varolus|taslak
+Fake Happy|Paramore|yalnizlik,yorgunluk,bosluk|taslak
+Car Radio|Twenty One Pilots|kaygi,varolus,bosluk|taslak
 Migraine|Twenty One Pilots|kaygi|taslak
 Gül Tükendi Ben Tükendim|Kıvırcık Ali|umutsuzluk,yorgunluk|taslak
 Isırgan Otu|Kıvırcık Ali|kirginlik|taslak
@@ -1633,7 +1633,7 @@ Küskünüm|Müslüm Gürses|kirginlik|taslak
 Esrarlı Gözler|Müslüm Gürses|hayranlik,ask|taslak
 Unutamadım|Müslüm Gürses|ozlem|taslak
 İkimizin Yerine|Müslüm Gürses|umutsuzluk,ayrilik|taslak
-Yıllar Utansın|Müslüm Gürses|pismanlik,ayrilik|taslak
+Yıllar Utansın|Müslüm Gürses|pismanlik,ayrilik,nostalji|taslak
 Bir Kulunu Çok Sevdim|İbrahim Tatlıses|ask,umutsuzluk|taslak
 Allah Allah|İbrahim Tatlıses|ask|taslak
 Tek Tek|İbrahim Tatlıses|ask|taslak
@@ -1642,18 +1642,18 @@ Aramam|İbrahim Tatlıses|kirginlik,ayrilik|taslak
 Bebeğim|İbrahim Tatlıses|ask|taslak
 Kara Üzüm Habbesi|İbrahim Tatlıses|hayranlik,ask|taslak
 Şemmame|İbrahim Tatlıses|cosku|taslak
-Nankör Kedi|İbrahim Tatlıses|kirginlik,ofke|taslak
+Nankör Kedi|İbrahim Tatlıses|kirginlik,ofke,ihanet|taslak
 Sabuha|İbrahim Tatlıses|ask,umutsuzluk|taslak
 Mutlu Ol Yeter|İbrahim Tatlıses|ayrilik|taslak
 Seni Sana Bırakmam|İbrahim Tatlıses|ask,kiskanclik|taslak
 Özledim|Selami Şahin|ozlem|taslak
-Ben Bir Tek Kadın Sevdim|Selami Şahin|ask|taslak
+Ben Bir Tek Kadın Sevdim|Selami Şahin|ask,karsiliksiz|taslak
 Seninle Başım Dertte|Selami Şahin|ask,kararsizlik|taslak
 Gitme Sana Muhtacım|Selami Şahin|ayrilik,ask|taslak
 Ayrılık Rüzgarı|Alpay|ayrilik|taslak
 Hayalimdeki Resim|Alpay|hayal,ozlem|taslak
 Samanyolu|Berkant|ask|taslak
-Gurbet|Özdemir Erdoğan|ozlem,yalnizlik|taslak
+Gurbet|Özdemir Erdoğan|ozlem,yalnizlik,gurbet|taslak
 İkinci Bahar|Özdemir Erdoğan|umut,ask|taslak
 Pervane|Özdemir Erdoğan|ask|taslak
 Sevdim Seni Bir Kere|Özdemir Erdoğan|ask|taslak
@@ -1668,27 +1668,27 @@ Koy Koy Koy|Tanju Okan|umutsuzluk|taslak
 Deniz ve Mehtap|Dario Moreno|ask,hayal|taslak
 Her Akşam Votka Rakı ve Şarap|Dario Moreno|umutsuzluk|taslak
 Bak Bir Varmış Bir Yokmuş|İlham Gencer|varolus,ozlem|taslak
-Söz Vermiştin|Candan Erçetin|kirginlik,ozlem|taslak
+Söz Vermiştin|Candan Erçetin|kirginlik,ozlem,ihanet|taslak
 Neden|Candan Erçetin|kararsizlik,ayrilik|taslak
 Umrumda Değil|Candan Erçetin|guc,ayrilik|taslak
 Anlatma Sakın|Candan Erçetin|kirginlik,sezgi|taslak
 Her Aşk Bitermiş|Candan Erçetin|ayrilik|taslak
 Unut Sevme|Candan Erçetin|ayrilik|taslak
-Ben Böyleyim|Candan Erçetin|guc|taslak
-Hayırsız|Candan Erçetin|kirginlik|taslak
+Ben Böyleyim|Candan Erçetin|guc,ozgurluk|taslak
+Hayırsız|Candan Erçetin|kirginlik,ihanet|taslak
 Parole|Candan Erçetin|ask|taslak
 Kill Bill|SZA|kiskanclik,ofke|taslak
 Good 4 U|Olivia Rodrigo|ofke,kiskanclik|taslak
 deja vu|Olivia Rodrigo|kiskanclik|taslak
 happier|Olivia Rodrigo|kiskanclik,ayrilik|taslak
-vampire|Olivia Rodrigo|kirginlik,ofke|taslak
+vampire|Olivia Rodrigo|kirginlik,ofke,ihanet|taslak
 brutal|Olivia Rodrigo|kaygi,ofke|taslak
 The Boy Is Mine|Brandy|kiskanclik|taslak
 Womanizer|Britney Spears|sezgi,guc|taslak
 Toxic|Britney Spears|ask|taslak
 Everytime|Britney Spears|pismanlik,ozlem|taslak
-Lucky|Britney Spears|yalnizlik|taslak
-Overprotected|Britney Spears|isyan,arayis|taslak
+Lucky|Britney Spears|yalnizlik,bosluk|taslak
+Overprotected|Britney Spears|isyan,arayis,ozgurluk|taslak
 Stronger|Britney Spears|guc,ayrilik|taslak
 I'm Not a Girl, Not Yet a Woman|Britney Spears|arayis,kararsizlik|taslak
 Oops!... I Did It Again|Britney Spears|nese|taslak
@@ -1703,23 +1703,23 @@ Superman|Eminem|ofke|taslak
 Beautiful|Eminem|yorgunluk,umut|taslak
 Life Goes On|2Pac|yas,dostluk|taslak
 Ghetto Gospel|2Pac|umut,isyan|taslak
-Keep Ya Head Up|2Pac|sefkat,umut|taslak
+Keep Ya Head Up|2Pac|sefkat,umut,sabir|taslak
 Gangsta's Paradise|Coolio|korku,varolus|taslak
 Hate Me|Blue October|pismanlik|taslak
-The Reason|Hoobastank|pismanlik,ask|taslak
+The Reason|Hoobastank|pismanlik,ask,affetme|taslak
 Here Without You|3 Doors Down|ozlem,yalnizlik|taslak
 Kryptonite|3 Doors Down|kararsizlik,dostluk|taslak
 When I'm Gone|3 Doors Down|ozlem|taslak
 It's Not My Time|3 Doors Down|guc|taslak
 Broken|Seether|ozlem,ask|taslak
-Fine Again|Seether|yorgunluk,umutsuzluk|taslak
+Fine Again|Seether|yorgunluk,umutsuzluk,bosluk|taslak
 So Far Away|Staind|umut,huzur|taslak
-It's Been Awhile|Staind|pismanlik,yorgunluk|taslak
-Outside|Staind|yalnizlik|taslak
+It's Been Awhile|Staind|pismanlik,yorgunluk,bosluk|taslak
+Outside|Staind|yalnizlik,bosluk|taslak
 Wherever You Will Go|The Calling|ask,yas|taslak
 Headstrong|Trapt|ofke|taslak
 Savior|Rise Against|kirginlik,sefkat|taslak
-Photograph|Nickelback|ozlem,dostluk|taslak
+Photograph|Nickelback|ozlem,dostluk,nostalji|taslak
 How You Remind Me|Nickelback|kirginlik,pismanlik|taslak
 Far Away|Nickelback|pismanlik,ask|taslak
 Someday|Nickelback|ayrilik,umut|taslak
@@ -1729,26 +1729,26 @@ Second Chance|Shinedown|arayis,aile|taslak
 45|Shinedown|umutsuzluk,varolus|taslak
 Scars|Papa Roach|kirginlik|taslak
 Last Resort|Papa Roach|umutsuzluk,ofke|taslak
-Boston|Augustana|arayis|taslak
+Boston|Augustana|arayis,gurbet|taslak
 The Middle|Jimmy Eat World|umut,guc|taslak
 All the Small Things|blink-182|ask,nese|taslak
 I Miss You|blink-182|ozlem,korku|taslak
-Adam's Song|blink-182|umutsuzluk,yalnizlik|taslak
+Adam's Song|blink-182|umutsuzluk,yalnizlik,bosluk|taslak
 Stay Together for the Kids|blink-182|aile,ofke|taslak
 What's My Age Again?|blink-182|isyan,nese|taslak
 Dammit|blink-182|kiskanclik,ayrilik|taslak
 Breaking the Habit|Linkin Park|kaygi,arayis|taslak
-Iridescent|Linkin Park|umutsuzluk,umut|taslak
-Waiting for the End|Linkin Park|yorgunluk,umut|taslak
+Iridescent|Linkin Park|umutsuzluk,umut,affetme|taslak
+Waiting for the End|Linkin Park|yorgunluk,umut,sabir|taslak
 Castle of Glass|Linkin Park|arayis|taslak
 Runaway|Linkin Park|arayis,isyan|taslak
 Faint|Linkin Park|ofke|taslak
 Papercut|Linkin Park|kaygi,korku|taslak
 One Step Closer|Linkin Park|ofke|taslak
-Nobody's Home|Avril Lavigne|yalnizlik,umutsuzluk|taslak
+Nobody's Home|Avril Lavigne|yalnizlik,umutsuzluk,bosluk|taslak
 My Happy Ending|Avril Lavigne|kirginlik,ayrilik|taslak
 When You're Gone|Avril Lavigne|ozlem|taslak
-Keep Holding On|Avril Lavigne|dostluk,guc|taslak
+Keep Holding On|Avril Lavigne|dostluk,guc,sabir|taslak
 Don't Tell Me|Avril Lavigne|guc,kirginlik|taslak
 Sk8er Boi|Avril Lavigne|pismanlik,nese|taslak
 Alice|Avril Lavigne|korku,hayal|taslak
@@ -1759,7 +1759,7 @@ Reverans|Sıla|ayrilik|taslak
 Zor Sevdiğimden|Sıla|ask|taslak
 Aslan Gibi|Sıla|guc|taslak
 Dan Sonra|Sıla|ayrilik,ozlem|taslak
-Oluruna Bırak|Sıla|huzur|taslak
+Oluruna Bırak|Sıla|huzur,tevekkul|taslak
 Korkma|Sıla|sefkat,umut|taslak
 Alain Delon|Sıla|hayranlik|taslak
 Hediye|Sıla|sukur|taslak
@@ -1799,31 +1799,31 @@ Bandıra Bandıra|Yonca Evcimik|cosku|taslak
 Bum Bum|Seden Gürel|ask|taslak
 Tutunamadım|Işın Karaca|yalnizlik,umutsuzluk|taslak
 Yetinmeyi Bilir misin|Işın Karaca|sukur|taslak
-Bekleyelim de Görelim|Işın Karaca|kararsizlik,umut|taslak
-Başka Bahar|Işın Karaca|umut|taslak
-Sabır|Göksel|umut|taslak
+Bekleyelim de Görelim|Işın Karaca|kararsizlik,umut,sabir|taslak
+Başka Bahar|Işın Karaca|umut,sabir|taslak
+Sabır|Göksel|umut,sabir|taslak
 Yollar|Göksel|arayis,ozlem|taslak
 Körebe|Göksel|arayis|taslak
 Gidemiyorum|Göksel|kararsizlik,ask|taslak
 Günün Birinde|Göksel|umut|taslak
 Ay'da Yürüdüm|Göksel|hayal|taslak
-Hiç Yok|Göksel|yalnizlik|taslak
+Hiç Yok|Göksel|yalnizlik,bosluk|taslak
 Lookin' Out My Back Door|Creedence Clearwater Revival|hayal,nese|taslak
 Who'll Stop the Rain|Creedence Clearwater Revival|varolus,yorgunluk|taslak
 Long As I Can See the Light|Creedence Clearwater Revival|yorgunluk,umut|taslak
-Lodi|Creedence Clearwater Revival|yorgunluk,umutsuzluk|taslak
+Lodi|Creedence Clearwater Revival|yorgunluk,umutsuzluk,gurbet|taslak
 Proud Mary|Creedence Clearwater Revival|cosku,huzur|taslak
 I Am a Rock|Simon & Garfunkel|yalnizlik|taslak
 Scarborough Fair|Simon & Garfunkel|ozlem|taslak
-The Boxer|Simon & Garfunkel|guc,yalnizlik|taslak
+The Boxer|Simon & Garfunkel|guc,yalnizlik,sabir|taslak
 Me and Julio Down by the Schoolyard|Paul Simon|nese|taslak
 50 Ways to Leave Your Lover|Paul Simon|kararsizlik,ayrilik|taslak
 Slip Slidin' Away|Paul Simon|varolus,pismanlik|taslak
-Still Crazy After All These Years|Paul Simon|ozlem,yalnizlik|taslak
+Still Crazy After All These Years|Paul Simon|ozlem,yalnizlik,nostalji|taslak
 Mother and Child Reunion|Paul Simon|yas|taslak
 Graceland|Paul Simon|arayis,ayrilik|taslak
-Take Me Home, Country Roads|John Denver|ozlem|taslak
-Leaving on a Jet Plane|John Denver|ayrilik,ozlem|taslak
+Take Me Home, Country Roads|John Denver|ozlem,gurbet|taslak
+Leaving on a Jet Plane|John Denver|ayrilik,ozlem,gurbet|taslak
 Sunshine on My Shoulders|John Denver|huzur|taslak
 Rocky Mountain High|John Denver|huzur,hayranlik|taslak
 Heart of Gold|Neil Young|arayis|taslak
@@ -1834,11 +1834,11 @@ Wild World|Cat Stevens|ayrilik,sefkat|taslak
 Moonshadow|Cat Stevens|huzur,sukur|taslak
 Peace Train|Cat Stevens|umut|taslak
 Trouble|Cat Stevens|umutsuzluk|taslak
-If You Want to Sing Out, Sing Out|Cat Stevens|umut,nese|taslak
+If You Want to Sing Out, Sing Out|Cat Stevens|umut,nese,ozgurluk|taslak
 A Case of You|Joni Mitchell|ask|taslak
-River|Joni Mitchell|pismanlik,ozlem|taslak
+River|Joni Mitchell|pismanlik,ozlem,gurbet|taslak
 Big Yellow Taxi|Joni Mitchell|pismanlik|taslak
-California|Joni Mitchell|ozlem|taslak
+California|Joni Mitchell|ozlem,gurbet|taslak
 You're So Vain|Marilyn Manson|kirginlik|taslak
 So Far Away|Carole King|ozlem|taslak
 Will You Love Me Tomorrow|Carole King|kararsizlik,kaygi|taslak
@@ -1849,40 +1849,40 @@ One of These Nights|Eagles|arayis|taslak
 Take It to the Limit|Eagles|yorgunluk,arayis|taslak
 The Long Run|Eagles|umut|taslak
 Wasted Time|Eagles|pismanlik,ayrilik|taslak
-More Than a Feeling|Boston|ozlem|taslak
+More Than a Feeling|Boston|ozlem,nostalji|taslak
 Carry On Wayward Son|Kansas|arayis,umut|taslak
 Don't Stop Believin'|Journey|umut|taslak
 Open Arms|Journey|ask|taslak
-Faithfully|Journey|ozlem,ask|taslak
+Faithfully|Journey|ozlem,ask,gurbet|taslak
 Separate Ways (Worlds Apart)|Journey|ayrilik|taslak
 Cold as Ice|Foreigner|kirginlik|taslak
-Waiting for a Girl Like You|Foreigner|ask|taslak
+Waiting for a Girl Like You|Foreigner|ask,sabir|taslak
 Alone|Heart|yalnizlik,ask|taslak
 Barracuda|Heart|ofke|taslak
 It's a Heartache|Bonnie Tyler|kirginlik|taslak
-I'll Be There for You|Bon Jovi|pismanlik,ask|taslak
+I'll Be There for You|Bon Jovi|pismanlik,ask,affetme|taslak
 Bed of Roses|Bon Jovi|ozlem,yorgunluk|taslak
-Wanted Dead or Alive|Bon Jovi|yorgunluk,yalnizlik|taslak
-Never Say Goodbye|Bon Jovi|ozlem|taslak
-You Give Love a Bad Name|Bon Jovi|kirginlik,ofke|taslak
+Wanted Dead or Alive|Bon Jovi|yorgunluk,yalnizlik,gurbet|taslak
+Never Say Goodbye|Bon Jovi|ozlem,nostalji|taslak
+You Give Love a Bad Name|Bon Jovi|kirginlik,ofke,ihanet|taslak
 November Rain|Guns N' Roses|ayrilik,kararsizlik|taslak
 Don't Cry|Guns N' Roses|ayrilik,sefkat|taslak
-Patience|Guns N' Roses|ask,umut|taslak
+Patience|Guns N' Roses|ask,umut,sabir|taslak
 Welcome to the Jungle|Guns N' Roses|korku,cosku|taslak
 Estranged|Guns N' Roses|yalnizlik,ayrilik|taslak
 Nobody Knows You When You're Down and Out|Eric Clapton|yalnizlik,dostluk|taslak
-Layla|Derek & The Dominos|ask,umutsuzluk|taslak
+Layla|Derek & The Dominos|ask,umutsuzluk,karsiliksiz|taslak
 Change the World|Eric Clapton|ask,hayal|taslak
 My Father's Eyes|Eric Clapton|aile,ozlem|taslak
-I Want to Break Free|Queen|isyan,ask|taslak
+I Want to Break Free|Queen|isyan,ask,ozgurluk|taslak
 Love of My Life|Queen|ayrilik,ask|taslak
 Somebody to Love|Queen|yalnizlik,arayis|taslak
 Too Much Love Will Kill You|Queen|kararsizlik,umutsuzluk|taslak
-These Are the Days of Our Lives|Queen|ozlem,varolus|taslak
+These Are the Days of Our Lives|Queen|ozlem,varolus,nostalji|taslak
 Save Me|Queen|ayrilik,umutsuzluk|taslak
 Father to Son|Queen|aile|taslak
 Zor Aşk|Haluk Levent|ask|taslak
-Kağızman|Haluk Levent|ozlem|taslak
+Kağızman|Haluk Levent|ozlem,gurbet|taslak
 Anlasana|Haluk Levent|ask|taslak
 İzmir'in Kavakları|Haluk Levent|yas|taslak
 Bu Şehir|Haluk Levent|yalnizlik|taslak
@@ -1895,7 +1895,7 @@ Rapstar|Ceza|guc|taslak
 Düşünmek İçin Vaktin Var|Sagopa Kajmer|varolus|taslak
 Bir Dizi İz|Sagopa Kajmer|ozlem|taslak
 Gölge Haramileri|Sagopa Kajmer|korku,isyan|taslak
-Kötü İnsanları Tanıma Senesi|Sagopa Kajmer|kirginlik,ofke|taslak
+Kötü İnsanları Tanıma Senesi|Sagopa Kajmer|kirginlik,ofke,ihanet|taslak
 Al 1'de Burdan Yak|Sagopa Kajmer|ofke,isyan|taslak
 Sürahi|Sagopa Kajmer|kirginlik|taslak
 Ben Hüsrana Komşuyum|Sagopa Kajmer|umutsuzluk|taslak
@@ -1911,17 +1911,17 @@ Dünya Gül Bana|No.1|umut,varolus|taslak
 Mekanın Sahibi|Norm Ender|guc,ofke|taslak
 Çıktık Yine Yollara|Norm Ender|arayis|taslak
 Kaktüs|Norm Ender|yalnizlik|taslak
-Heyecanı Yok|Gazapizm|yorgunluk|taslak
+Heyecanı Yok|Gazapizm|yorgunluk,bosluk|taslak
 Unutulacak Dünler|Gazapizm|umut|taslak
 Kalbim Çukurda|Gazapizm|guc|taslak
-Memleketsiz|Gazapizm|isyan|taslak
-Bir Gün Her Şey|Gazapizm|umut|taslak
+Memleketsiz|Gazapizm|isyan,gurbet|taslak
+Bir Gün Her Şey|Gazapizm|umut,sabir|taslak
 Bir Pesimistin Gözyaşları|Sagopa|umutsuzluk|taslak
 Yokluğunda|Leyla The Band|ozlem|taslak
 Yok ki|Sezen Aksu|ayrilik|taslak
 Olmaz Olsun|Sezen Aksu|kirginlik|taslak
 Allahaısmarladık|Sezen Aksu|ayrilik|taslak
-Kaç Yıl Geçti Aradan|Sezen Aksu|ozlem|taslak
+Kaç Yıl Geçti Aradan|Sezen Aksu|ozlem,nostalji|taslak
 Minik Serçe|Sezen Aksu|sefkat|taslak
 Gölge Etme|Sezen Aksu|guc,kirginlik|taslak
 Herkes Yaralı|Sezen Aksu|kirginlik,sefkat|taslak
@@ -1930,20 +1930,20 @@ Ah Felek Yordun Beni|Sezen Aksu|yorgunluk,isyan|taslak
 Sayım|Sezen Aksu|varolus|taslak
 Birtanem|Yaşar|ask|taslak
 Kuşlar|Yaşar|ozlem|taslak
-Cezayir|Yaşar|ozlem|taslak
+Cezayir|Yaşar|ozlem,gurbet|taslak
 The Long and Winding Road|The Beatles|ozlem,yorgunluk|taslak
 Something|The Beatles|hayranlik,ask|taslak
-In My Life|The Beatles|ozlem,ask|taslak
-We Can Work It Out|The Beatles|umut,kararsizlik|taslak
+In My Life|The Beatles|ozlem,ask,nostalji|taslak
+We Can Work It Out|The Beatles|umut,kararsizlik,affetme|taslak
 Don't Let Me Down|The Beatles|kaygi,ask|taslak
-Two of Us|The Beatles|dostluk,huzur|taslak
+Two of Us|The Beatles|dostluk,huzur,tevekkul|taslak
 Good Day Sunshine|The Beatles|nese,ask|taslak
 I Feel Fine|The Beatles|nese,ask|taslak
 Ticket to Ride|The Beatles|ayrilik,huzun|taslak
 You've Got to Hide Your Love Away|The Beatles|yalnizlik,huzun|taslak
 Norwegian Wood (This Bird Has Flown)|The Beatles|kirginlik|taslak
 Michelle|The Beatles|ask|taslak
-Girl|The Beatles|kirginlik,ask|taslak
+Girl|The Beatles|kirginlik,ask,karsiliksiz|taslak
 Strawberry Fields Forever|The Beatles|hayal,kararsizlik|taslak
 Hello, Goodbye|The Beatles|kararsizlik|taslak
 Golden Slumbers|The Beatles|sefkat,ozlem|taslak
@@ -1954,14 +1954,14 @@ Hey You|Pink Floyd|yalnizlik,umutsuzluk|taslak
 Brain Damage|Pink Floyd|korku,kaygi|taslak
 Fearless|Pink Floyd|guc|taslak
 Goodbye Blue Sky|Pink Floyd|korku|taslak
-Going to California|Led Zeppelin|arayis,umut|taslak
+Going to California|Led Zeppelin|arayis,umut,ozgurluk|taslak
 Thank You|Led Zeppelin|sukur,ask|taslak
 Babe I'm Gonna Leave You|Led Zeppelin|kararsizlik,ayrilik|taslak
 All My Love|Led Zeppelin|yas,ask|taslak
 Life on Mars?|David Bowie|arayis,hayal|taslak
 Ashes to Ashes|David Bowie|pismanlik,kaygi|taslak
 Tiny Dancer|Elton John|hayranlik|taslak
-Goodbye Yellow Brick Road|Elton John|ozlem,yorgunluk|taslak
+Goodbye Yellow Brick Road|Elton John|ozlem,yorgunluk,gurbet|taslak
 I Guess That's Why They Call It the Blues|Elton John|ozlem,ask|taslak
 Don't Let the Sun Go Down on Me|Elton John|umutsuzluk,ask|taslak
 Sacrifice|Elton John|kirginlik|taslak
@@ -1973,34 +1973,34 @@ Against All Odds (Take a Look at Me Now)|Phil Collins|ayrilik,ozlem|taslak
 Do You Remember?|Phil Collins|ozlem,pismanlik|taslak
 One More Night|Phil Collins|ozlem,ask|taslak
 Everything I Do (I Do It for You)|Bryan Adams|ask|taslak
-Summer of '69|Bryan Adams|ozlem,dostluk|taslak
+Summer of '69|Bryan Adams|ozlem,dostluk,nostalji|taslak
 Heaven|Bryan Adams|ask,sukur|taslak
 Hero|Enrique Iglesias|ask,sefkat|taslak
 Broken Strings|James Morrison|kirginlik,ayrilik|taslak
 You Give Me Something|James Morrison|kararsizlik,ask|taslak
 Warning Sign|Coldplay|pismanlik,ozlem|taslak
 Amsterdam|Coldplay|umutsuzluk,umut|taslak
-When We Were Young|Adele|ozlem,varolus|taslak
+When We Were Young|Adele|ozlem,varolus,nostalji|taslak
 Chasing Pavements|Adele|kararsizlik,ask|taslak
-Hometown Glory|Adele|hayranlik,ozlem|taslak
+Hometown Glory|Adele|hayranlik,ozlem,nostalji|taslak
 Turning Tables|Adele|kirginlik,guc|taslak
-Million Years Ago|Adele|ozlem,pismanlik|taslak
+Million Years Ago|Adele|ozlem,pismanlik,nostalji|taslak
 Don't You Remember|Adele|ozlem,ayrilik|taslak
 Make You Feel My Love|Adele|ask,sefkat|taslak
 Vak the Rock|MFÖ|cosku|taslak
 Olduramadım|MFÖ|pismanlik|taslak
-Adımız Miskindir Bizim|MFÖ|sevk|taslak
+Adımız Miskindir Bizim|MFÖ|sevk,tevekkul|taslak
 Ateş-i Aşka|MFÖ|sevk,ask|taslak
-No Problem|MFÖ|huzur|taslak
+No Problem|MFÖ|huzur,tevekkul|taslak
 Ah Bu Ben|Mazhar Alanson|pismanlik,varolus|taslak
 Yandım|Mazhar Alanson|ask|taslak
 Benim Hala Umudum Var|Mazhar Alanson|umut|taslak
 Destina|Yeni Türkü|ask,ozlem|taslak
-Göç Yolları|Yeni Türkü|ozlem,arayis|taslak
+Göç Yolları|Yeni Türkü|ozlem,arayis,gurbet|taslak
 Resim|Yeni Türkü|ozlem|taslak
 Vira Vira|Yeni Türkü|umut,cosku|taslak
-Yedikule|Yeni Türkü|ozlem|taslak
-Yaşım Çocuk|Mabel Matiz|ozlem,varolus|taslak
+Yedikule|Yeni Türkü|ozlem,nostalji|taslak
+Yaşım Çocuk|Mabel Matiz|ozlem,varolus,nostalji|taslak
 Sultan Süleyman|Mabel Matiz|ask|taslak
 Filler ve Çimen|Mabel Matiz|umutsuzluk|taslak
 Alaimisema|Mabel Matiz|umut|taslak
@@ -2019,7 +2019,7 @@ Wuthering Heights|Kate Bush|ozlem,kiskanclik|taslak
 This Woman's Work|Kate Bush|pismanlik,aile|taslak
 Harvest|Neil Young|kararsizlik|taslak
 Between Two Lungs|Florence + The Machine|ask|taslak
-Pictures of You|The Cure|ozlem,pismanlik|taslak
+Pictures of You|The Cure|ozlem,pismanlik,nostalji|taslak
 Lullaby|The Cure|korku|taslak
 Boys Don't Cry|The Cure|pismanlik,ayrilik|taslak
 Lovesong|The Cure|ask|taslak
@@ -2029,7 +2029,7 @@ Personal Jesus|Depeche Mode|sevk|taslak
 Precious|Depeche Mode|aile,pismanlik|taslak
 How Soon Is Now?|The Smiths|yalnizlik|taslak
 There Is a Light That Never Goes Out|The Smiths|ask,yalnizlik|taslak
-Asleep|The Smiths|umutsuzluk,yorgunluk|taslak
+Asleep|The Smiths|umutsuzluk,yorgunluk,bosluk|taslak
 Love Will Tear Us Apart|Joy Division|ayrilik,umutsuzluk|taslak
 Blue Monday|New Order|kirginlik|taslak
 Everybody Wants to Rule the World|Tears for Fears|varolus|taslak
@@ -2038,9 +2038,9 @@ True Faith|New Order|varolus|taslak
 What a Difference a Day Made|Dinah Washington|sukur,ask|taslak
 Smile|Nat King Cole|sefkat,umut|taslak
 Nature Boy|Nat King Cole|varolus,ask|taslak
-My Way|Frank Sinatra|guc,varolus|taslak
-It Was a Very Good Year|Frank Sinatra|varolus,ozlem|taslak
-That's Life|Frank Sinatra|guc,umut|taslak
+My Way|Frank Sinatra|guc,varolus,ozgurluk|taslak
+It Was a Very Good Year|Frank Sinatra|varolus,ozlem,nostalji|taslak
+That's Life|Frank Sinatra|guc,umut,tevekkul|taslak
 Sığamıyorum|Bengü|ask|taslak
 Saat 03:00|Bengü|yalnizlik,ozlem|taslak
 Yaralı|Bengü|kirginlik|taslak
@@ -2053,7 +2053,7 @@ Haberin Olsun|Bengü|guc|taslak
 Aşk Tadında|Fatma Turgut|ask|taslak
 Yangın Yeri|Fatma Turgut|umutsuzluk|taslak
 Bir Melek Vardı|Model|yas|taslak
-Antidepresan Gülümsemesi|Model|kaygi,yorgunluk|taslak
+Antidepresan Gülümsemesi|Model|kaygi,yorgunluk,bosluk|taslak
 Sarı Kurdeleler|Model|ozlem|taslak
 Ağlamam Zaman Aldı|Model|huzun|taslak
 Mey|Model|umutsuzluk|taslak
@@ -2069,7 +2069,7 @@ Bana Ne Yaptın|Cem Adrian|kirginlik|taslak
 Yalnızlık|Cem Adrian|yalnizlik|taslak
 Nereye Gidiyorsun|Cem Adrian|ayrilik|taslak
 Bitti Tebrikler|Emre Aydın|ayrilik,kirginlik|taslak
-Soğuk Odalar|Emre Aydın|yalnizlik|taslak
+Soğuk Odalar|Emre Aydın|yalnizlik,bosluk|taslak
 Eyvah|Emre Aydın|pismanlik|taslak
 Beni Vurup Yerde Bırakma|Emre Aydın|umutsuzluk|taslak
 Son Defa|Emre Aydın|ayrilik,ozlem|taslak
@@ -2079,26 +2079,26 @@ Bir Beyaz Orkide|Cihan Mürtezaoğlu|ask|taslak
 Sarı Söz|Cihan Mürtezaoğlu|yalnizlik|taslak
 Yaşlı Amca|Yaşlı Amca|varolus|taslak
 Giderdi Hoşuma|Yaşlı Amca|ozlem|taslak
-Seni Kaybettiğimde|Pera|pismanlik,ozlem|taslak
+Seni Kaybettiğimde|Pera|pismanlik,ozlem,affetme|taslak
 Ölürüm Hasretinle|Seksendört|ozlem|taslak
 Söyle|Seksendört|kararsizlik|taslak
 Hayır Olamaz|Seksendört|ayrilik|taslak
 Dokunma|Seksendört|kirginlik|taslak
 Kendime Yalan Söyledim|Seksendört|pismanlik|taslak
 Baba|Gripin|aile,yas|taslak
-Sensiz İstanbul'a Düşmanım|Gripin|ozlem|taslak
-Elalem|Gripin|isyan|taslak
-Karışmasın Kimseler|Gripin|isyan|taslak
+Sensiz İstanbul'a Düşmanım|Gripin|ozlem,sabir|taslak
+Elalem|Gripin|isyan,ozgurluk|taslak
+Karışmasın Kimseler|Gripin|isyan,ozgurluk|taslak
 Neden Bu Elveda|Gripin|ayrilik|taslak
 Nasılım Biliyor musun|Gripin|ayrilik,yorgunluk|taslak
 Weightless|Natasha Bedingfield|huzur|taslak
 Pocketful of Sunshine|Natasha Bedingfield|umut,hayal|taslak
 These Words|Natasha Bedingfield|ask,nese|taslak
 Soulmate|Natasha Bedingfield|arayis,yalnizlik|taslak
-Better Days|OneRepublic|umut|taslak
+Better Days|OneRepublic|umut,sabir|taslak
 All the Right Moves|OneRepublic|kirginlik|taslak
 Good Life|OneRepublic|sukur,nese|taslak
-Come Home|OneRepublic|ozlem|taslak
+Come Home|OneRepublic|ozlem,gurbet|taslak
 Feel Again|OneRepublic|umut,ask|taslak
 Say (All I Need)|OneRepublic|arayis,yalnizlik|taslak
 It's Time|Imagine Dragons|umut,arayis|taslak
@@ -2108,7 +2108,7 @@ I Bet My Life|Imagine Dragons|aile,pismanlik|taslak
 Birds|Imagine Dragons|varolus,ayrilik|taslak
 Bleeding Out|Imagine Dragons|umutsuzluk,guc|taslak
 Next to Me|Imagine Dragons|sukur,ask|taslak
-Waiting for Love|Avicii|umut,ask|taslak
+Waiting for Love|Avicii|umut,ask,sabir|taslak
 Addicted to You|Avicii|ask|taslak
 SOS|Avicii|kaygi,umutsuzluk|taslak
 Without You|Avicii|ayrilik,guc|taslak
@@ -2122,18 +2122,18 @@ Snowman|Sia|ask,sefkat|taslak
 Angel by the Wings|Sia|umut,guc|taslak
 Diamonds|Rihanna|hayranlik,ask|taslak
 Russian Roulette|Rihanna|korku|taslak
-Take a Bow|Rihanna|kirginlik,ayrilik|taslak
+Take a Bow|Rihanna|kirginlik,ayrilik,ihanet|taslak
 Rehab|Rihanna|kirginlik|taslak
-Unfaithful|Rihanna|pismanlik,huzun|taslak
+Unfaithful|Rihanna|pismanlik,huzun,ihanet|taslak
 Hate That I Love You|Rihanna|kararsizlik,ask|taslak
 What Now|Rihanna|kaygi,kararsizlik|taslak
 Love on the Brain|Rihanna|ask|taslak
-Let It Go|Idina Menzel|guc|taslak
-Into the Unknown|Idina Menzel|arayis,korku|taslak
+Let It Go|Idina Menzel|guc,ozgurluk|taslak
+Into the Unknown|Idina Menzel|arayis,korku,ozgurluk|taslak
 Show Yourself|Idina Menzel|arayis,sezgi|taslak
-How Far I'll Go|Auli'i Cravalho|arayis,hayal|taslak
+How Far I'll Go|Auli'i Cravalho|arayis,hayal,ozgurluk|taslak
 I See the Light|Mandy Moore|umut,ask|taslak
-Part of Your World|Jodi Benson|hayal,arayis|taslak
+Part of Your World|Jodi Benson|hayal,arayis,ozgurluk|taslak
 Circle of Life|Elton John|varolus|taslak
 Can You Feel the Love Tonight|Elton John|ask,huzur|taslak
 Remember Me|Miguel|ozlem,yas|taslak
@@ -2152,7 +2152,7 @@ Empire State of Mind (Part II) Broken Down|Alicia Keys|hayranlik,umut|taslak
 Gone|Kelly Clarkson|ayrilik,guc|taslak
 Behind These Hazel Eyes|Kelly Clarkson|kirginlik,ayrilik|taslak
 Stronger (What Doesn't Kill You)|Kelly Clarkson|guc,ayrilik|taslak
-Already Gone|Kelly Clarkson|ayrilik,sefkat|taslak
+Already Gone|Kelly Clarkson|ayrilik,sefkat,affetme|taslak
 Beautiful Disaster|Kelly Clarkson|kararsizlik,ask|taslak
 Ruhun Sarışın|Teoman|hayranlik|taslak
 Gemiler|Teoman|yalnizlik,ozlem|taslak
@@ -2163,19 +2163,19 @@ Tek Başına Dans|Teoman|yalnizlik|taslak
 Bana Öyle Bakma|Teoman|ask|taslak
 Yollar|Teoman|arayis|taslak
 İki Yabancı|Teoman|yalnizlik|taslak
-Mavi Kuş ile Küçük Kız|Teoman|hayal,ozlem|taslak
+Mavi Kuş ile Küçük Kız|Teoman|hayal,ozlem,nostalji|taslak
 Ummadığım Anda|Yıldız Tilbe|ask,kirginlik|taslak
 Haberi Olsun|Yıldız Tilbe|ayrilik|taslak
 Kandıramazsın Beni|Yıldız Tilbe|guc|taslak
 Şivesi Sensin Aşkın|Yıldız Tilbe|ask,hayranlik|taslak
 Sevdanın Tadı|Yıldız Tilbe|ask|taslak
 Çat Kapı|Yıldız Tilbe|ozlem|taslak
-Aşk Laftan Anlamaz ki|Yıldız Tilbe|ask|taslak
+Aşk Laftan Anlamaz ki|Yıldız Tilbe|ask,karsiliksiz|taslak
 Ya Evde Yoksan|Orhan Gencebay|kaygi,ozlem|taslak
 Sevenler Mesut Olmaz|Orhan Gencebay|umutsuzluk|taslak
-Zaman Akıp Gider|Orhan Gencebay|varolus|taslak
-Karlı Kayın Ormanında|Zülfü Livaneli|ozlem|taslak
-Sevdalım Hayat|Zülfü Livaneli|umut|taslak
+Zaman Akıp Gider|Orhan Gencebay|varolus,nostalji|taslak
+Karlı Kayın Ormanında|Zülfü Livaneli|ozlem,gurbet|taslak
+Sevdalım Hayat|Zülfü Livaneli|umut,ozgurluk|taslak
 Böyledir Bizim Sevdamız|Zülfü Livaneli|ask|taslak
 Merhaba|Zülfü Livaneli|dostluk|taslak
 Şık Latife|Bülent Ortaçgil|hayranlik|taslak
@@ -2190,10 +2190,10 @@ Eşkıya Dünyaya Hükümdar Olmaz|Edip Akbayram|isyan|taslak
 Gidenlerin Türküsü|Edip Akbayram|yas|taslak
 Türküler Yanmaz|Edip Akbayram|yas,isyan|taslak
 Akrebin Gözleri|Erkin Koray|korku|taslak
-Köprüden Geçti Gelin|Erkin Koray|ozlem|taslak
-Hor Görme Garibi|Erkin Koray|sefkat|taslak
+Köprüden Geçti Gelin|Erkin Koray|ozlem,gurbet|taslak
+Hor Görme Garibi|Erkin Koray|sefkat,affetme|taslak
 Beast of Burden|The Rolling Stones|yorgunluk,ask|taslak
-Time Is on My Side|The Rolling Stones|sezgi,guc|taslak
+Time Is on My Side|The Rolling Stones|sezgi,guc,sabir|taslak
 Under My Thumb|The Rolling Stones|guc|taslak
 Mind Games|John Lennon|umut|taslak
 Every Little Thing She Does Is Magic|The Police|hayranlik,ask|taslak
@@ -2205,32 +2205,32 @@ Don't Stand So Close to Me|The Police|kaygi|taslak
 Fragile|Sting|varolus,yas|taslak
 Shape of My Heart|Sting|arayis,varolus|taslak
 Fields of Gold|Sting|ask,ozlem|taslak
-Englishman in New York|Sting|yalnizlik,guc|taslak
+Englishman in New York|Sting|yalnizlik,guc,gurbet|taslak
 If I Ever Lose My Faith in You|Sting|ask|taslak
 Human|The Killers|varolus|taslak
 When You Were Young|The Killers|hayal,kirginlik|taslak
 All These Things That I've Done|The Killers|arayis,umut|taslak
 Read My Mind|The Killers|umut,kararsizlik|taslak
-Smile Like You Mean It|The Killers|ozlem|taslak
+Smile Like You Mean It|The Killers|ozlem,nostalji|taslak
 Blown Away|Carrie Underwood|ofke,aile|taslak
 I Will Always Love You|Dolly Parton|ayrilik,ask|taslak
 Stand by Your Man|Tammy Wynette|ask|taslak
-Creep|TLC|kirginlik|taslak
+Creep|TLC|kirginlik,ihanet|taslak
 No Scrubs|TLC|guc|taslak
 Waterfalls|TLC|yas,sefkat|taslak
 Unpretty|TLC|kirginlik|taslak
 Where Did Our Love Go|The Supremes|ayrilik|taslak
 Stop! In the Name of Love|The Supremes|kaygi,ask|taslak
-You Can't Hurry Love|The Supremes|umut|taslak
+You Can't Hurry Love|The Supremes|umut,sabir|taslak
 You Keep Me Hangin' On|The Supremes|ofke,ayrilik|taslak
 Tracks of My Tears|Smokey Robinson|huzun|taslak
-Just My Imagination (Running Away with Me)|The Temptations|hayal,ask|taslak
+Just My Imagination (Running Away with Me)|The Temptations|hayal,ask,karsiliksiz|taslak
 I Wish It Would Rain|The Temptations|huzun,ayrilik|taslak
 Reach Out I'll Be There|Four Tops|sefkat,dostluk|taslak
 I Can Tell|Bo Diddley|sezgi|taslak
 Everywhere|Fleetwood Mac|ask|taslak
 Songbird|Fleetwood Mac|ask,huzur|taslak
-Gypsy|Fleetwood Mac|ozlem|taslak
+Gypsy|Fleetwood Mac|ozlem,nostalji|taslak
 Edge of Seventeen|Stevie Nicks|yas|taslak
 Aşkı Bulamam Ben|Murat Boz|yalnizlik|taslak
 Püf|Murat Boz|guc|taslak
@@ -2256,7 +2256,7 @@ Benim İçin N'apardın|Gökhan Özen|kirginlik|taslak
 Kalbim Seninle|Gökhan Özen|ask|taslak
 Cennet|Ferhat Göçer|ask|taslak
 Kalp Kalbe Karşı|Ferhat Göçer|ask|taslak
-Bizim Şarkımız|Ferhat Göçer|ozlem|taslak
+Bizim Şarkımız|Ferhat Göçer|ozlem,nostalji|taslak
 Direniyorum|Rafet El Roman|guc,ayrilik|taslak
 Leyla|Rafet El Roman|ask|taslak
 Sana Doğru|Bora Duran|ask|taslak
@@ -2268,7 +2268,7 @@ Razıysan Gel|Kıraç|ask|taslak
 Gül ki Sevgilim|Oğuzhan Koç|ask,sefkat|taslak
 Her Aşk Bir Gün Biter|Oğuzhan Koç|ayrilik|taslak
 Yüzük|Oğuzhan Koç|ayrilik|taslak
-Beni İyi Sanıyorlar|Oğuzhan Koç|huzun,yorgunluk|taslak
+Beni İyi Sanıyorlar|Oğuzhan Koç|huzun,yorgunluk,bosluk|taslak
 Vermem Seni Ellere|Oğuzhan Koç|kiskanclik,ask|taslak
 Küsme Aşka|Oğuzhan Koç|umut|taslak
 Bulutlara Esir Olduk|Oğuzhan Koç|ozlem|taslak
@@ -2300,10 +2300,10 @@ Born to Die|Lana Del Rey|ask,varolus|taslak
 West Coast|Lana Del Rey|ask,kararsizlik|taslak
 Blue Jeans|Lana Del Rey|ozlem,ask|taslak
 Love|Lana Del Rey|umut|taslak
-Ride|Lana Del Rey|arayis,yorgunluk|taslak
+Ride|Lana Del Rey|arayis,yorgunluk,ozgurluk|taslak
 Circles|Post Malone|ayrilik,kararsizlik|taslak
 Better Now|Post Malone|ayrilik,kirginlik|taslak
-I Fall Apart|Post Malone|ayrilik,umutsuzluk|taslak
+I Fall Apart|Post Malone|ayrilik,umutsuzluk,bosluk|taslak
 Sunflower|Post Malone|kararsizlik,ask|taslak
 Congratulations|Post Malone|guc,sukur|taslak
 Goodbyes|Post Malone|ayrilik|taslak
@@ -2311,12 +2311,12 @@ Team|Lorde|dostluk|taslak
 Location|Khalid|ask|taslak
 Young Dumb & Broke|Khalid|cosku|taslak
 Saved|Khalid|ozlem|taslak
-Better|Khalid|ask|taslak
+Better|Khalid|ask,karsiliksiz|taslak
 Maniac|Conan Gray|ofke|taslak
-Memories|Conan Gray|ayrilik,ozlem|taslak
+Memories|Conan Gray|ayrilik,ozlem,nostalji|taslak
 Slow Dancing in the Dark|Joji|ayrilik,umutsuzluk|taslak
 Die for You|Joji|ayrilik|taslak
-Bad Habit|Steve Lacy|pismanlik|taslak
+Bad Habit|Steve Lacy|pismanlik,karsiliksiz|taslak
 Good Days|SZA|umut,huzur|taslak
 Snooze|SZA|ask|taslak
 The Weekend|SZA|kiskanclik|taslak
@@ -2324,23 +2324,23 @@ Nobody Gets Me|SZA|ayrilik,ozlem|taslak
 Beautiful Things|Benson Boone|kaygi,sukur|taslak
 In the Stars|Benson Boone|yas|taslak
 Slow It Down|Benson Boone|kaygi,ask|taslak
-Stick Season|Noah Kahan|ozlem,yalnizlik|taslak
-Northern Attitude|Noah Kahan|yalnizlik|taslak
-Growing Sideways|Noah Kahan|kaygi,yorgunluk|taslak
+Stick Season|Noah Kahan|ozlem,yalnizlik,gurbet|taslak
+Northern Attitude|Noah Kahan|yalnizlik,gurbet|taslak
+Growing Sideways|Noah Kahan|kaygi,yorgunluk,bosluk|taslak
 Lose Control|Teddy Swims|ask,kaygi|taslak
 The Door|Teddy Swims|ayrilik,guc|taslak
-Flowers|Miley Cyrus|guc,ayrilik|taslak
-We Can't Stop|Miley Cyrus|cosku,isyan|taslak
-Midnight Sky|Miley Cyrus|guc|taslak
+Flowers|Miley Cyrus|guc,ayrilik,ozgurluk|taslak
+We Can't Stop|Miley Cyrus|cosku,isyan,ozgurluk|taslak
+Midnight Sky|Miley Cyrus|guc,ozgurluk|taslak
 When I Look at You|Miley Cyrus|ask,sukur|taslak
-Used to Be Young|Miley Cyrus|varolus,ozlem|taslak
+Used to Be Young|Miley Cyrus|varolus,ozlem,nostalji|taslak
 Espresso|Sabrina Carpenter|nese|taslak
 Please Please Please|Sabrina Carpenter|kaygi,ask|taslak
 Good Luck, Babe!|Chappell Roan|kirginlik|taslak
-Pink Pony Club|Chappell Roan|cosku,hayal|taslak
+Pink Pony Club|Chappell Roan|cosku,hayal,ozgurluk|taslak
 Vampire Empire|Big Thief|kararsizlik|taslak
-Somewhere Only We Know|Lily Allen|ozlem|taslak
-Smile|Lily Allen|kirginlik|taslak
+Somewhere Only We Know|Lily Allen|ozlem,nostalji|taslak
+Smile|Lily Allen|kirginlik,ihanet|taslak
 Fear|Blue October|korku,guc|taslak
 HAVHAVHAV|Lvbel C5|cosku,kiskanclik|BeyzanurKarademirli
 Gidiyorum Yolcu Et|Zakkum|ayrilik|taslak
@@ -2351,10 +2351,10 @@ Senden, Benden, Bizden|Athena|kirginlik,ayrilik|taslak
 Skalonga|Athena|ask|taslak
 Yalan|Athena|kirginlik|taslak
 Yanmış İçinden|Adamlar|yorgunluk|taslak
-Tın Tın|Adamlar|yorgunluk,varolus|taslak
+Tın Tın|Adamlar|yorgunluk,varolus,bosluk|taslak
 Bilsen de Bilmesen de|Adamlar|varolus|taslak
 Öyle Sarhoş Olsam ki|Kargo|umutsuzluk,ozlem|taslak
-Bitti Rüya|maNga|kirginlik,umutsuzluk|taslak
+Bitti Rüya|maNga|kirginlik,umutsuzluk,ihanet|taslak
 Yad Eller|maNga|ozlem,ayrilik|taslak
 Libido|maNga|ofke|taslak
 Hani Biz|maNga|ayrilik,kirginlik|taslak
@@ -2367,8 +2367,8 @@ Fener|Yüksek Sadakat|ask|taslak
 Bambaşka|Madrigal|arayis,ayrilik|taslak
 Anı|Madrigal|ayrilik|taslak
 Neden Diye Sorma|Madrigal|kirginlik|taslak
-Sen Bilmezsin|Dedublüman|umutsuzluk,yorgunluk|taslak
-Sana Güvenmiyorum|Dedublüman|sezgi,kirginlik|taslak
+Sen Bilmezsin|Dedublüman|umutsuzluk,yorgunluk,bosluk|taslak
+Sana Güvenmiyorum|Dedublüman|sezgi,kirginlik,ihanet|taslak
 Çözemezsin|Dedublüman|ofke,umutsuzluk|taslak
 Günü Gelir|Dedublüman|pismanlik|taslak
 Yalancı|Edis|ask,ozlem|taslak
@@ -2379,18 +2379,18 @@ Gül Döşek|Funda Arar|ask|taslak
 Aşkın Bana Değdi Değeli|Funda Arar|ask|taslak
 Hovarda|Ebru Gündeş|ask|taslak
 Aynı Aşklar|Ebru Gündeş|yorgunluk,ayrilik|taslak
-Cennet|Ebru Gündeş|varolus,huzur|taslak
+Cennet|Ebru Gündeş|varolus,huzur,tevekkul|taslak
 Yalan|Ebru Gündeş|ayrilik,umutsuzluk|taslak
-Çantada Keklik|Sibel Can|guc,kirginlik|taslak
+Çantada Keklik|Sibel Can|guc,kirginlik,ihanet|taslak
 Tamam O Zaman|Sibel Can|ask,kararsizlik|taslak
-Vallahi Yalan|Sibel Can|kirginlik,guc|taslak
+Vallahi Yalan|Sibel Can|kirginlik,guc,ihanet|taslak
 Gittiğinde Anladım|İrem Derici|pismanlik,ayrilik|taslak
 Ben Tek Siz Hepiniz|İrem Derici|guc|taslak
 Sevgi Olsun Taştan Olsun|İrem Derici|ask|taslak
 Evlenmene Bak|İrem Derici|ayrilik,guc|taslak
 Vuracak|Merve Özbey|guc,ayrilik|taslak
 Yerle Yeksan|Merve Özbey|guc,kirginlik|taslak
-Devran|Merve Özbey|kirginlik|taslak
+Devran|Merve Özbey|kirginlik,ihanet|taslak
 Ödeştik|Merve Özbey|ayrilik,guc|taslak
 Ağlar mıyım? Ağlamam|Ziynet Sali|ayrilik,yalnizlik|taslak
 Asrın Hatası|Ziynet Sali|kirginlik|taslak
@@ -2410,7 +2410,7 @@ Dönsen Bile|Nilüfer|ozlem,ayrilik|taslak
 Yalnızlığımla Başbaşa|Nilüfer|yalnizlik,ozlem|taslak
 Ara Sıra Bazı Bazı|Nilüfer|ask,ozlem|taslak
 Bana Da Söyle|Ferdi Tayfur|ozlem,ayrilik|taslak
-Günaha Girme|Ferdi Tayfur|kirginlik|taslak
+Günaha Girme|Ferdi Tayfur|kirginlik,ihanet|taslak
 Felek|Azer Bülbül|isyan,umutsuzluk|taslak
 Herşey Biter|Yavuz Çetin|ayrilik|taslak
 Hayvaaağ1n|Hayko Cepkin|ofke,varolus|taslak
@@ -2439,7 +2439,7 @@ Esirinim|Yaşar|ask|taslak
 Gel Benimle|Yaşar|ask,umut|taslak
 Şarkılar Güzelse Hala|Yaşar|ozlem|taslak
 Nazlanma|Aşkın Nur Yengi|ozlem|taslak
-Hesap Ver|Aşkın Nur Yengi|ofke,ayrilik|taslak
+Hesap Ver|Aşkın Nur Yengi|ofke,ayrilik,ihanet|taslak
 Benimsin|Aşkın Nur Yengi|ask|taslak
 Kara Çiçeğim|Aşkın Nur Yengi|ask|taslak
 Kime Zarar|İzel|ayrilik,pismanlik|taslak
@@ -2458,27 +2458,27 @@ Sen Ağla|Simge|umutsuzluk,huzun|taslak
 Felaket|Ezhel|ask|taslak
 Pofuduk|Ezhel|ask|taslak
 Oynar|Ezhel|ask,nese|taslak
-Olmazlara Vuruluyorum|Mert Demir|ask,ozlem|taslak
+Olmazlara Vuruluyorum|Mert Demir|ask,ozlem,karsiliksiz|taslak
 Antidepresan|Mert Demir|huzun,umutsuzluk|taslak
 Hazırım İnan Kaybolmaya|Mert Demir|ask|taslak
-Yılanlarla|Mert Demir|kirginlik|taslak
-Eyvah Neye Yarar|Semicenk|umutsuzluk|taslak
+Yılanlarla|Mert Demir|kirginlik,ihanet|taslak
+Eyvah Neye Yarar|Semicenk|umutsuzluk,karsiliksiz|taslak
 Kalpsiz|Semicenk|ayrilik,ozlem|taslak
 Al Sevgilim|Semicenk|ozlem,yalnizlik|taslak
 Çıkmaz Bir Sokakta|Semicenk|ozlem|taslak
-Pusulam Rüzgar|Melike Şahin|arayis|taslak
+Pusulam Rüzgar|Melike Şahin|arayis,ozgurluk|taslak
 Deli Kan|Melike Şahin|ask|taslak
 Beni Ancak|Melike Şahin|ask|taslak
 Ölesim Var|Can Bonomo|yorgunluk,ozlem|taslak
-Yan|Can Bonomo|ask|taslak
-Uyku|Son Feci Bisiklet|yalnizlik|taslak
+Yan|Can Bonomo|ask,sabir|taslak
+Uyku|Son Feci Bisiklet|yalnizlik,bosluk|taslak
 Gece|Son Feci Bisiklet|ask|taslak
 Siyah Beyaz|Pilli Bebek|yalnizlik,yas|taslak
 İsyan|Halil Sezai|ozlem|taslak
 Galata|Halil Sezai|ozlem|taslak
 Nazınla Dünya Sazınla Dünya|Gökhan Türkmen|varolus|taslak
 Aşk Lazım|Gökhan Türkmen|ask,ozlem|taslak
-Ben Unuturum|Gökhan Türkmen|ozlem|taslak
+Ben Unuturum|Gökhan Türkmen|ozlem,affetme|taslak
 Esmerin Adı Oya|Derya Uluğ|ask|taslak
 Şımarık|Derya Uluğ|kirginlik|taslak
 Hadi Çal|Derya Uluğ|ask,kaygi|taslak
@@ -2497,14 +2497,14 @@ Aşkın Kanunu|Tuğkan|ayrilik|taslak
 Civciv|Tuğkan|sefkat,ask|taslak
 Böyle Sever|Kahraman Deniz|ask|taslak
 Lapa Lapa|Kahraman Deniz|umutsuzluk|taslak
-Öyle kolay aşık olmam|Canozan|ask|taslak
+Öyle kolay aşık olmam|Canozan|ask,karsiliksiz|taslak
 Seni Gördüm Rüyamda|Canozan|ozlem|taslak
 Haydi Söyle|Kalben|ask,ozlem|taslak
-Sadece|Kalben|yalnizlik|taslak
+Sadece|Kalben|yalnizlik,bosluk|taslak
 Kuşlar|Kalben|ayrilik|taslak
 Kalp Hanım|Kalben|pismanlik,kararsizlik|taslak
 Acita Acita|Zakkum|umutsuzluk,varolus|taslak
-Seni Rastgele Sevmedim|Zakkum|ask,ozlem|taslak
+Seni Rastgele Sevmedim|Zakkum|ask,ozlem,karsiliksiz|taslak
 Serseri Mayın|Athena|yalnizlik|taslak
 For Real|Athena|cosku|taslak
 Dam Üstüne Çul Serer|Athena|ask|taslak
@@ -2516,9 +2516,9 @@ Hepinize El Salladım|Adamlar|yalnizlik,varolus|taslak
 Dursun Zaman|maNga|yas,ozlem|taslak
 Her Aşk Ölümü Tadacak|maNga|ayrilik,yas|taslak
 Raptiye Rap Rap|maNga|isyan|taslak
-Yalan|maNga|kirginlik,ayrilik|taslak
+Yalan|maNga|kirginlik,ayrilik,ihanet|taslak
 Şirket|mor ve ötesi|isyan|taslak
-Dünyaya Bedel|mor ve ötesi|yalnizlik,arayis|taslak
+Dünyaya Bedel|mor ve ötesi|yalnizlik,arayis,bosluk|taslak
 Güneşi Beklerken|mor ve ötesi|umutsuzluk,arayis|taslak
 Darbe|mor ve ötesi|isyan|taslak
 Aklımın İplerini Saldım|Yüksek Sadakat|ayrilik|taslak
@@ -2528,7 +2528,7 @@ Senden Yoksun|Madrigal|kaygi,ozlem|taslak
 Ne Zamandır Sendeyim|Madrigal|umutsuzluk|taslak
 En Dibine Kadar|Dedublüman|umutsuzluk,ayrilik|taslak
 Acı Bal|Dedublüman|ask,umutsuzluk|taslak
-Yanar|Dedublüman|kirginlik|taslak
+Yanar|Dedublüman|kirginlik,ihanet|taslak
 Yalan|Dedublüman|varolus|taslak
 Olmamış Mı ?|Edis|ofke|taslak
 Güzelliğine|Edis|ask|taslak
@@ -2538,7 +2538,7 @@ Ben Tabii Ki|Funda Arar|ask,ozlem|taslak
 Duyanlara Duymayanlara|Funda Arar|ask|taslak
 Alagül|Funda Arar|varolus|taslak
 Akıllı Ol|Ebru Gündeş|kiskanclik,ofke|taslak
-Çağırın Gelsin|Ebru Gündeş|ozlem|taslak
+Çağırın Gelsin|Ebru Gündeş|ozlem,affetme|taslak
 Dön Ne Olur|Ebru Gündeş|ozlem|taslak
 Kurşun Adres Sormaz Ki|Ebru Gündeş|ask,ozlem|taslak
 Berivan|Sibel Can|ask|taslak
@@ -2569,24 +2569,24 @@ Haram Geceler|Nilüfer|ayrilik,ozlem|taslak
 Selam Söyle|Nilüfer|guc,kirginlik|taslak
 İnkar Etme|Nilüfer|ayrilik|taslak
 Emmioğlu|Ferdi Tayfur|ozlem,ask|taslak
-Geçen Yıl|Ferdi Tayfur|ozlem|taslak
+Geçen Yıl|Ferdi Tayfur|ozlem,nostalji|taslak
 Ben de Özledim|Ferdi Tayfur|ozlem|taslak
 Yemin|Azer Bülbül|ayrilik,kirginlik|taslak
-Benimle Uçmak İster Misin?|Yavuz Çetin|hayal,ask|taslak
+Benimle Uçmak İster Misin?|Yavuz Çetin|hayal,ask,ozgurluk|taslak
 Boynuz Track|Hayko Cepkin|kaygi,ofke|taslak
 Geç Kaldım|Hayko Cepkin|pismanlik|taslak
 Hayvaaağ2n|Hayko Cepkin|ofke,isyan|taslak
 Gönlüm Göçebe|Toygar Işıklı|ask|taslak
 Ben Seni Sevduğumi|Kazım Koyuncu|ask,ozlem|taslak
-Sürgün Başlar|Kazım Koyuncu|yalnizlik|taslak
+Sürgün Başlar|Kazım Koyuncu|yalnizlik,gurbet|taslak
 Fadime|Kazım Koyuncu|pismanlik,ask|taslak
 Ötme Bülbül|Koray Avcı|huzun|taslak
 Dertliyim Bu Gece|Koray Avcı|ozlem,huzun|taslak
-Yola Girme Sen|Koray Avcı|sevk|taslak
+Yola Girme Sen|Koray Avcı|sevk,tevekkul|taslak
 Unuttun mu Beni?|Soner Sarıkabadayı|ozlem,yorgunluk|taslak
 Mevzu Derin|Soner Sarıkabadayı|ask|taslak
 Her İki Durumda|Soner Sarıkabadayı|ayrilik|taslak
-Herşeyi Yak|Murat Boz|ofke,kirginlik|taslak
+Herşeyi Yak|Murat Boz|ofke,kirginlik,ihanet|taslak
 Vazgeçmem|Murat Boz|ask|taslak
 Üzüleceksin|Murat Boz|kirginlik,ayrilik|taslak
 Nazlı Ay|Nazan Öncel|yalnizlik,ozlem|taslak
@@ -2597,7 +2597,7 @@ Aldanırım|Yaşar|ayrilik|taslak
 Masal|Yaşar|ask,hayranlik|taslak
 Sevda Sinemalarda|Yaşar|ask|taslak
 Cezayir Menekşesi|Yaşar|ozlem|taslak
-Hiç Ummazdım|Aşkın Nur Yengi|kirginlik,ayrilik|taslak
+Hiç Ummazdım|Aşkın Nur Yengi|kirginlik,ayrilik,ihanet|taslak
 Susma|Aşkın Nur Yengi|ayrilik|taslak
 Yabani|Aşkın Nur Yengi|ask|taslak
 Yazık|Aşkın Nur Yengi|pismanlik,ayrilik|taslak
@@ -2630,7 +2630,7 @@ Bi' fırlatsam|Melike Şahin|guc,umut|taslak
 Diva Yorgun|Melike Şahin|yorgunluk|taslak
 Tükeniyor Ömrüm|Can Bonomo|umutsuzluk|taslak
 Love Me Back|Can Bonomo|ask,nese|taslak
-Rahatsız Vals|Son Feci Bisiklet|yorgunluk|taslak
+Rahatsız Vals|Son Feci Bisiklet|yorgunluk,bosluk|taslak
 Pazar Ve Ertesi|Son Feci Bisiklet|yalnizlik,ozlem|taslak
 Bak|Pilli Bebek|umut,huzur|taslak
 Olsun|Pilli Bebek|yalnizlik|taslak
@@ -2638,7 +2638,7 @@ Yangın Var|Halil Sezai|yorgunluk,kaygi|taslak
 İçim Paramparça|Halil Sezai|umutsuzluk|taslak
 Sen İstanbul'sun|Gökhan Türkmen|ozlem,ayrilik|taslak
 Aşk|Gökhan Türkmen|ask|taslak
-Buz|Gökhan Türkmen|ayrilik,yorgunluk|taslak
+Buz|Gökhan Türkmen|ayrilik,yorgunluk,bosluk|taslak
 Ah Zaman|Derya Uluğ|kirginlik,ayrilik|taslak
 Ne Münasebet|Derya Uluğ|guc,ofke|taslak
 HANİ|Derya Uluğ|ayrilik,ozlem|taslak
@@ -2650,9 +2650,9 @@ Basit Numaralar|Zerrin Özer|guc,ayrilik|taslak
 Her Şey Seninle Güzel|Zerrin Özer|ask,sukur|taslak
 Olamazdım Senle|Zerrin Özer|ayrilik|taslak
 Özledim|Rafet El Roman|ozlem|taslak
-Yalancı Şahidim|Rafet El Roman|ask,ayrilik|taslak
+Yalancı Şahidim|Rafet El Roman|ask,ayrilik,karsiliksiz|taslak
 Senden Sonra|Rafet El Roman|ayrilik,ozlem|taslak
-Kusura Bakma|Tuğkan|pismanlik,ask|taslak
+Kusura Bakma|Tuğkan|pismanlik,ask,affetme|taslak
 Ele Layık|Tuğkan|ask|taslak
 Görmesinler|Tuğkan|kiskanclik,ask|taslak
 Son Durağın|Kahraman Deniz|ask|taslak
@@ -2664,16 +2664,16 @@ Düşünürüm|Kalben|pismanlik|taslak
 Yara|Kalben|kirginlik|taslak
 Have Yourself A Merry Little Christmas|Sam Smith|umut,ozlem|taslak
 Dancing With A Stranger|Sam Smith|yalnizlik,ozlem|taslak
-How Do You Sleep?|Sam Smith|kirginlik,sezgi|taslak
+How Do You Sleep?|Sam Smith|kirginlik,sezgi,ihanet|taslak
 That's What I Like|Bruno Mars|ask|taslak
-Talking to the Moon|Bruno Mars|yalnizlik,ozlem|taslak
+Talking to the Moon|Bruno Mars|yalnizlik,ozlem,karsiliksiz|taslak
 Last Christmas|Ariana Grande|kirginlik|taslak
 we can't be friends|Ariana Grande|ayrilik|taslak
 Drunk in Love|Beyoncé|ask|taslak
 CUFF IT|Beyoncé|cosku|taslak
 Beauty And A Beat|Justin Bieber|cosku|taslak
 Confident|Justin Bieber|hayranlik|taslak
-Hold Me While You Wait|Lewis Capaldi|kaygi,ask|taslak
+Hold Me While You Wait|Lewis Capaldi|kaygi,ask,sabir|taslak
 Anywhere|Passenger|ask|taslak
 Brother|Kodaline|aile,dostluk|taslak
 Cleopatra|The Lumineers|pismanlik,varolus|taslak
@@ -2687,7 +2687,7 @@ Just Say Yes|Snow Patrol|ask|taslak
 Rewrite The Stars|James Arthur|ask|taslak
 Train Wreck|James Arthur|umut,umutsuzluk|taslak
 Naked|James Arthur|ask,kaygi|taslak
-Hunter|Dido|arayis,ayrilik|taslak
+Hunter|Dido|arayis,ayrilik,ozgurluk|taslak
 Christmas Time Is Here|Norah Jones|huzur|taslak
 Bad At Love|Halsey|kararsizlik,ayrilik|taslak
 Could Have Been Me|Halsey|guc|taslak
@@ -2699,15 +2699,15 @@ I miss you, I’m sorry|Gracie Abrams|ozlem,ayrilik|taslak
 I Know The End|Phoebe Bridgers|kaygi,varolus|taslak
 505|Arctic Monkeys|ask,ozlem|taslak
 R U Mine?|Arctic Monkeys|ask|taslak
-Fluorescent Adolescent|Arctic Monkeys|ozlem|taslak
+Fluorescent Adolescent|Arctic Monkeys|ozlem,nostalji|taslak
 Daddy Issues|The Neighbourhood|aile,sefkat|taslak
-Softcore|The Neighbourhood|yorgunluk,ask|taslak
+Softcore|The Neighbourhood|yorgunluk,ask,bosluk|taslak
 Sunsetz|Cigarettes After Sex|ask|taslak
 Cry|Cigarettes After Sex|pismanlik,ayrilik|taslak
 Nothing's Gonna Hurt You Baby|Cigarettes After Sex|ask,sefkat|taslak
 All I Need|Radiohead|ask,ozlem|taslak
 Everything In Its Right Place|Radiohead|kaygi|taslak
-Fake Plastic Trees|Radiohead|yorgunluk|taslak
+Fake Plastic Trees|Radiohead|yorgunluk,bosluk|taslak
 Uprising|Muse|isyan,guc|taslak
 Hysteria|Muse|kaygi,ask|taslak
 The Bitter End|Placebo|ayrilik,ofke|taslak
@@ -2716,10 +2716,10 @@ Rape Me|Nirvana|ofke,isyan|taslak
 Jeremy|Pearl Jam|yalnizlik,ofke|taslak
 Last Kiss|Pearl Jam|yas|taslak
 For Whom The Bell Tolls|Metallica|korku,yas|taslak
-Wherever I May Roam|Metallica|arayis|taslak
+Wherever I May Roam|Metallica|arayis,ozgurluk|taslak
 Sad But True|Metallica|korku|taslak
-Can You Feel My Heart|Bring Me The Horizon|kaygi,yalnizlik|taslak
-Doomed|Bring Me The Horizon|umutsuzluk|taslak
+Can You Feel My Heart|Bring Me The Horizon|kaygi,yalnizlik,bosluk|taslak
+Doomed|Bring Me The Horizon|umutsuzluk,bosluk|taslak
 Dance, Dance|Fall Out Boy|kaygi|taslak
 Centuries|Fall Out Boy|guc|taslak
 The Ghost of You|My Chemical Romance|yas|taslak
@@ -2747,7 +2747,7 @@ I Like Me Better|Lauv|ask|taslak
 Who|Lauv|kirginlik|taslak
 Water Fountain|Alec Benjamin|pismanlik,ozlem|taslak
 Let Me Down Slowly|Alec Benjamin|ayrilik,kirginlik|taslak
-Be Alright|Dean Lewis|ayrilik,dostluk|taslak
+Be Alright|Dean Lewis|ayrilik,dostluk,sabir|taslak
 Half A Man|Dean Lewis|umutsuzluk|taslak
 You Are The Reason|Calum Scott|ask,pismanlik|taslak
 Biblical|Calum Scott|ask|taslak
@@ -2757,8 +2757,8 @@ We Belong Together|Mariah Carey|ayrilik,ozlem|taslak
 Father Figure|George Michael|ask,sefkat|taslak
 One More Try|George Michael|kararsizlik,kaygi|taslak
 Billie Jean|Michael Jackson|kaygi|taslak
-Remember the Time|Michael Jackson|ozlem|taslak
-La Isla Bonita|Madonna|ozlem|taslak
+Remember the Time|Michael Jackson|ozlem,nostalji|taslak
+La Isla Bonita|Madonna|ozlem,gurbet|taslak
 Vogue|Madonna|cosku|taslak
 Gimme! Gimme! Gimme!|ABBA|yalnizlik|taslak
 Lay All Your Love On Me|ABBA|kiskanclik,ask|taslak
@@ -2770,16 +2770,16 @@ It Ain't Me|Kygo|ayrilik|taslak
 Firestone|Kygo|ask|taslak
 Born To Be Yours|Kygo|ask|taslak
 Give Me One Reason|Tracy Chapman|kararsizlik,ask|taslak
-Baby Can I Hold You|Tracy Chapman|pismanlik,ask|taslak
+Baby Can I Hold You|Tracy Chapman|pismanlik,ask,affetme|taslak
 The Promise|Tracy Chapman|ask,ozlem|taslak
 Back To Black|Amy Winehouse|ayrilik,umutsuzluk|taslak
-You Know I'm No Good|Amy Winehouse|pismanlik|taslak
-The Blower's Daughter|Damien Rice|ask,ayrilik|taslak
-9 Crimes|Damien Rice|pismanlik|taslak
+You Know I'm No Good|Amy Winehouse|pismanlik,ihanet|taslak
+The Blower's Daughter|Damien Rice|ask,ayrilik,karsiliksiz|taslak
+9 Crimes|Damien Rice|pismanlik,ihanet|taslak
 Cold Water|Damien Rice|yalnizlik,sevk|taslak
 Oats In The Water|Ben Howard|korku|taslak
 Promise|Ben Howard|ask|taslak
-Unholy|Sam Smith|isyan|taslak
+Unholy|Sam Smith|isyan,ihanet|taslak
 Fire On Fire|Sam Smith|ask|taslak
 Locked out of Heaven|Bruno Mars|ask|taslak
 24K Magic|Bruno Mars|cosku,nese|taslak
@@ -2793,35 +2793,35 @@ Forget Me|Lewis Capaldi|ayrilik,pismanlik|taslak
 Survive|Lewis Capaldi|guc,umut|taslak
 Rolling Stone|Passenger|arayis,varolus|taslak
 The One|Kodaline|ask|taslak
-Sleep On The Floor|The Lumineers|arayis|taslak
+Sleep On The Floor|The Lumineers|arayis,ozgurluk|taslak
 Arsonist's Lullabye|Hozier|korku,varolus|taslak
 Would That I|Hozier|ask|taslak
 Moves Like Jagger|Maroon 5|cosku|taslak
-Memories|Maroon 5|yas,ozlem|taslak
+Memories|Maroon 5|yas,ozlem,nostalji|taslak
 This Love|Maroon 5|ayrilik|taslak
 Open Your Eyes|Snow Patrol|ask|taslak
 Set The Fire To The Third Bar|Snow Patrol|ozlem|taslak
 Car's Outside|James Arthur|ask,ozlem|taslak
-Can I Be Him|James Arthur|kiskanclik,hayranlik|taslak
+Can I Be Him|James Arthur|kiskanclik,hayranlik,karsiliksiz|taslak
 Here With Me|Dido|ask|taslak
-This Land Is Mine|Dido|guc|taslak
+This Land Is Mine|Dido|guc,ozgurluk|taslak
 Turn Me On|Norah Jones|ask|taslak
-Gasoline|Halsey|yalnizlik,umutsuzluk|taslak
+Gasoline|Halsey|yalnizlik,umutsuzluk,bosluk|taslak
 Colors|Halsey|ask,ayrilik|taslak
 Love Lies|Khalid|ask|taslak
 Talk|Khalid|ask|taslak
 you broke me first|Tate McRae|guc,ayrilik|taslak
 I Love You, I'm Sorry|Gracie Abrams|pismanlik,ayrilik|taslak
-If We Make It Through December|Phoebe Bridgers|umut,yorgunluk|taslak
-Do I Wanna Know?|Arctic Monkeys|ask,ozlem|taslak
-I Wanna Be Yours|Arctic Monkeys|ask|taslak
+If We Make It Through December|Phoebe Bridgers|umut,yorgunluk,sabir|taslak
+Do I Wanna Know?|Arctic Monkeys|ask,ozlem,karsiliksiz|taslak
+I Wanna Be Yours|Arctic Monkeys|ask,karsiliksiz|taslak
 Why'd You Only Call Me When You're High?|Arctic Monkeys|yalnizlik,ozlem|taslak
 Sweater Weather|The Neighbourhood|ask|taslak
 Reflections|The Neighbourhood|ayrilik,ozlem|taslak
 Apocalypse|Cigarettes After Sex|sefkat,ask|taslak
 K.|Cigarettes After Sex|ask|taslak
 Sweet|Cigarettes After Sex|ask|taslak
-Let Down|Radiohead|umutsuzluk,yorgunluk|taslak
+Let Down|Radiohead|umutsuzluk,yorgunluk,bosluk|taslak
 Jigsaw Falling Into Place|Radiohead|kaygi|taslak
 Weird Fishes / Arpeggi|Radiohead|ask,arayis|taslak
 Supermassive Black Hole|Muse|ask|taslak
@@ -2844,7 +2844,7 @@ Famous Last Words|My Chemical Romance|guc,korku|taslak
 House of Memories|Panic! At The Disco|kaygi,ozlem|taslak
 Call Me When You're Sober|Evanescence|kirginlik,ofke|taslak
 Everybody's Fool|Evanescence|ofke,kirginlik|taslak
-I Know What You Did Last Summer|Shawn Mendes|kirginlik,sezgi|taslak
+I Know What You Did Last Summer|Shawn Mendes|kirginlik,sezgi,ihanet|taslak
 It'll Be Okay|Shawn Mendes|ayrilik,sefkat|taslak
 Lush Life|Zara Larsson|nese|taslak
 Never Forget You|Zara Larsson|ozlem,ask|taslak
@@ -2856,27 +2856,27 @@ Can't Pretend|Tom Odell|ask,kaygi|taslak
 Real Love|Tom Odell|ask|taslak
 Ends of the Earth|Lord Huron|arayis|taslak
 About Today|The National|ayrilik|taslak
-Fake Empire|The National|kaygi,hayal|taslak
+Fake Empire|The National|kaygi,hayal,bosluk|taslak
 My Love Mine All Mine|Mitski|ask,varolus|taslak
-I Bet on Losing Dogs|Mitski|umutsuzluk,ask|taslak
+I Bet on Losing Dogs|Mitski|umutsuzluk,ask,karsiliksiz|taslak
 Francis Forever|Mitski|ozlem,yalnizlik|taslak
 fuck, i'm lonely|Lauv|yalnizlik,ozlem|taslak
 If We Have Each Other|Alec Benjamin|ask,aile|taslak
 If I Killed Someone for You|Alec Benjamin|ask|taslak
 Boy in the Bubble|Alec Benjamin|ofke,aile|taslak
-Waves|Dean Lewis|ozlem,varolus|taslak
-Dancing On My Own|Calum Scott|yalnizlik,kiskanclik|taslak
-Roots|Calum Scott|aile|taslak
+Waves|Dean Lewis|ozlem,varolus,nostalji|taslak
+Dancing On My Own|Calum Scott|yalnizlik,kiskanclik,karsiliksiz|taslak
+Roots|Calum Scott|aile,nostalji,gurbet|taslak
 I Have Nothing|Whitney Houston|ask|taslak
 All I Want for Christmas Is You|Mariah Carey|ozlem,ask|taslak
 Fantasy|Mariah Carey|hayal,ask|taslak
 Faith|George Michael|guc|taslak
-Freedom! '90|George Michael|guc,isyan|taslak
+Freedom! '90|George Michael|guc,isyan,ozgurluk|taslak
 Don't Let the Sun Go Down on Me|George Michael|umutsuzluk|taslak
 Beat It|Michael Jackson|korku|taslak
 Human Nature|Michael Jackson|arayis|taslak
 Hung Up|Madonna|ozlem,ask|taslak
-Human Nature|Madonna|isyan|taslak
+Human Nature|Madonna|isyan,ozgurluk|taslak
 The Winner Takes It All|ABBA|ayrilik,umutsuzluk|taslak
 Mamma Mia|ABBA|ask,kirginlik|taslak
 Super Trouper|ABBA|yorgunluk,ask|taslak
@@ -2886,7 +2886,7 @@ Too Much Heaven|Bee Gees|ask|taslak
 Stole the Show|Kygo|ayrilik|taslak
 Higher Love|Kygo|umut,ask|taslak
 Manchild|Sabrina Carpenter|kirginlik|taslak
-Talkin' Bout a Revolution|Tracy Chapman|isyan,umut|taslak
+Talkin' Bout a Revolution|Tracy Chapman|isyan,umut,ozgurluk|taslak
 Across the Lines|Tracy Chapman|isyan|taslak
 Change|Tracy Chapman|varolus,arayis|taslak
 Rehab|Amy Winehouse|isyan|taslak
@@ -2894,5 +2894,5 @@ Love Is A Losing Game|Amy Winehouse|umutsuzluk,ayrilik|taslak
 Delicate|Damien Rice|kirginlik,ask|taslak
 Volcano|Damien Rice|ayrilik,kirginlik|taslak
 Only Love|Ben Howard|ask|taslak
-Old Pine|Ben Howard|dostluk,ozlem|taslak
+Old Pine|Ben Howard|dostluk,ozlem,nostalji|taslak
 Time Is Dancing|Ben Howard|cosku|taslak

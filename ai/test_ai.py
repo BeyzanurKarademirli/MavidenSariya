@@ -10,7 +10,7 @@ from sozler import duz, sarkilar
 class Etiket(unittest.TestCase):
     def test_metin_ayikla(self):
         g = haller()
-        self.assertEqual(len(g), 31)
+        self.assertEqual(len(g), 40)
         m = "Merhaba\nFiruze|Sezen Aksu|varolus,uydurma,varolus\n$(rm -rf)|x|yok\nA|B|C|ask\n|Sanatçı|ask\n"
         self.assertEqual(oku(m, g), [("Firuze", "Sezen Aksu", ["varolus"])])
 
