@@ -6,7 +6,7 @@ import { CONTENT, Item, MoodId } from './content';
 // Kaldığın yer telefona kaydedilir (uygulamayı kapatıp açınca da devam eder).
 
 const KEY = 'rotation:v1';
-export const AYAH_PER_PAGE = 2;
+export const AYAH_PER_PAGE = 3;
 export const HADITH_PER_PAGE = 1;
 
 type Pos = { a: number; h: number };
@@ -61,7 +61,7 @@ export async function nextPage(mood: MoodId): Promise<Page> {
   state[mood] = { a: (pos.a + a.length) % ayat.length, h: (pos.h + h.length) % hadis.length };
   await save(state);
   return {
-    items: [a[0], ...h, ...a.slice(1)].filter(Boolean),
+    items: [...a, ...h].filter(Boolean),
     seenAyat: Math.min(pos.a + a.length, ayat.length) || ayat.length,
     totalAyat: ayat.length,
     seenHadis: Math.min(pos.h + h.length, hadis.length) || hadis.length,
@@ -70,8 +70,8 @@ export async function nextPage(mood: MoodId): Promise<Page> {
 }
 
 /**
- * Birden fazla hâl seçiliyse: her hâlden sıradaki 1 ayet; 1–2 hâlde her hâlden 1 hadis,
- * 3 hâlde yalnızca ilk hâlden 1 hadis. Tek hâlde normal sayfa (2 ayet + 1 hadis).
+ * Ağırlık ayetlerdedir. Birden fazla hâl seçiliyse: 2 hâlde her hâlden 2, 3 hâlde her hâlden 1 ayet;
+ * hadis yalnızca ilk hâlden 1 tane. Tek hâlde normal sayfa (3 ayet + 1 hadis).
  */
 export async function nextPageMulti(moods: MoodId[]): Promise<MultiPage> {
   if (moods.length <= 1) {
@@ -84,8 +84,8 @@ export async function nextPageMulti(moods: MoodId[]): Promise<MultiPage> {
   moods.forEach((mood, idx) => {
     const { ayat, hadis } = ordered(mood);
     const pos = state[mood] ?? { a: 0, h: 0 };
-    const a = take(ayat, pos.a, 1);
-    const withHadis = moods.length <= 2 || idx === 0;
+    const a = take(ayat, pos.a, moods.length <= 2 ? 2 : 1);
+    const withHadis = idx === 0;
     const h = withHadis ? take(hadis, pos.h, 1) : [];
     state[mood] = { a: (pos.a + a.length) % ayat.length, h: (pos.h + h.length) % hadis.length };
     a.forEach((item) => items.push({ item, mood }));
@@ -99,7 +99,7 @@ export async function nextPageMulti(moods: MoodId[]): Promise<MultiPage> {
     };
   });
   await save(state);
-  // Ayetler önce, hadisler arada kalsın diye: ayet, ayet, (ayet), hadis, hadis
+  // Ayetler önce, hadisler arada kalsın diye: ayetler, sonra hadis
   items.sort((x, y) => (x.item.kind === y.item.kind ? 0 : x.item.kind === 'ayet' ? -1 : 1));
   return { items, pages };
 }
