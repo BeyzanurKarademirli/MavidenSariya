@@ -126,14 +126,16 @@ export const CONTENT: Record<MoodId, Item[]> = {
     h('Buhârî, Daavât 36', 'Allah\'ım! Kederden ve hüzünden, acizlikten ve tembellikten sana sığınırım.'),
   ],
   yas: [
-    a(2, '154'), a(3, '169', 'Allah yolunda öldürülenleri ölü saymayın, bilakis Rableri katında diridirler.'), a(21, '35'), a(64, '11'), a(16, '96'),
+    a(12, '86'), a(89, '27-30'), a(67, '2'),
+    a(21, '35'), a(64, '11'), a(16, '96'),
     a(2, '46'),
     a(2, '155-157'), a(55, '26-27'), a(29, '57'), a(3, '185', 'Her insan ölümü tadacaktır.'),
     h('Buhârî, Cenâiz 43; Müslim, Fezâil 62', 'Oğlu İbrahim vefat ettiğinde Peygamberimiz şöyle buyurdu: "Göz yaşarır, kalp hüzünlenir. Biz ise ancak Rabbimizin razı olacağı sözü söyleriz. Ey İbrahim! Senin ayrılığınla gerçekten hüzünlüyüz."'),
     h('Buhârî, Cenâiz 32; Müslim, Cenâiz 15', 'Asıl sabır, musibetin ilk geldiği andaki sabırdır.'),
   ],
   ayrilik: [
-    a(2, '229', 'Boşanma iki defadır. Ya iyilikle tutma ya da iyilik yaparak bırakmadır.'), a(2, '237', 'bağışlamanız Allah\'tan sakınmaya daha uygundur. Aranızdaki iyiliği unutmayın.'), a(33, '49', 'onları güzellikle serbest bırakın'), a(64, '11'),
+    a(2, '229', 'Ya iyilikle tutma ya da iyilik yaparak bırakmadır.'),
+    a(2, '237', 'bağışlamanız Allah\'tan sakınmaya daha uygundur. Aranızdaki iyiliği unutmayın.'), a(33, '49', 'onları güzellikle serbest bırakın'), a(64, '11'),
     a(12, '18', 'artık bana güzelce sabır gerekir. Anlattıklarınıza ancak Allah\'tan yardım istenir'), a(65, '7', 'Allah, güçlükten sonra kolaylık verir'), a(16, '96', 'Sizde olanlar tükenir ama, Allah katında olanlar sonsuzdur, tükenmez.'),
     a(2, '216', 'İhtimal ki hoşlanmadığınız şey sizin iyiliğinizedir ve ihtimal ki sevdiğiniz bir şey sizin kötülüğünüzedir. Siz bilmezsiniz, Allah bilir'),
     a(4, '130'), a(93, '4-5'), a(57, '23'), a(94, '5-6'),
@@ -195,14 +197,14 @@ export const CONTENT: Record<MoodId, Item[]> = {
   ],
   yalnizlik: [
     a(9, '40', 'inkar edenler onu Mekke\'den çıkardıklarında mağarada bulunan iki kişiden biri olarak Allah ona yardım etmişti. Arkadaşına (Ebu Bekir\'e) "Üzülme, Allah bizimledir" diyordu'), a(20, '46', 'Allah: Korkmayın, dedi; Ben sizinle beraberim; görür ve işitirim.'), a(26, '62'),
-    a(58, '7', 'Üç kişinin gizli bulunduğu yerde dördüncü mutlaka O\'dur; beş kişinin gizli bulunduğu yerde altıncıları mutlaka O\'dur; bunlardan az veya çok, ne olursa olsunlar nerede bulunurlarsa bulunsunlar, mutlak onlarla beraberdir.'), a(2, '115', 'nereye dönerseniz Allah\'ın yönü orasıdır'), a(21, '89'), a(28, '24'), a(93, '3'),
+    a(58, '7', 'Üç kişinin gizli bulunduğu yerde dördüncü mutlaka O\'dur; beş kişinin gizli bulunduğu yerde altıncıları mutlaka O\'dur; bunlardan az veya çok, ne olursa olsunlar nerede bulunurlarsa bulunsunlar, mutlak onlarla beraberdir.'), a(2, '115', 'nereye dönerseniz Allah\'ın yönü orasıdır'), a(21, '89'), a(93, '3'),
     a(50, '16'), a(57, '4', 'Nerede olursanız olun, O, sizinle beraberdir.'), a(93, '6-8'), a(2, '152'), a(2, '186'),
     H.kudsiYakinlik,
     h('Müslim, İman 232', 'İslam garip başladı ve başladığı gibi yine garip olacaktır. Ne mutlu o gariplere!'),
     H.garip,
   ],
   yorgunluk: [
-    a(4, '28'), a(25, '47'), a(2, '185', 'Allah size kolaylık ister, zorluk istemez.'), a(22, '78', 'O, sizi seçmiş, babanız İbrahim\'in yolu olan dinde sizin için bir zorluk kılmamıştır.'), a(73, '20', 'Gece ve gündüzü Allah ölçer; sizin bu vakitleri takdir edemeyeceğinizi bildiğinden tevbenizi kabul etmiştir. Artık, Kuran\'dan kolayınıza geleni okuyun'),
+    a(4, '28'), a(25, '47'), a(2, '185', 'Allah size kolaylık ister, zorluk istemez.'), a(22, '78', 'O, sizi seçmiş, babanız İbrahim\'in yolu olan dinde sizin için bir zorluk kılmamıştır.'), 
     a(35, '34-35', 'Orada bize ne bir yorgunluk gelecek ve ne de usanç gelecektir'), a(13, '28'), a(94, '1-4'),
     a(2, '286', 'Allah kişiye ancak gücünün yeteceği kadar yükler'), a(94, '7-8'), a(20, '2'), a(78, '9'),
     a(2, '45', 'Sabır ve namazla Allah\'a sığınıp yardım isteyin'),
@@ -221,7 +223,8 @@ export const CONTENT: Record<MoodId, Item[]> = {
     h('Tirmizî, Birr 55', 'Nerede olursan ol Allah\'tan kork. Kötülüğün ardından bir iyilik yap ki onu silsin. İnsanlara güzel ahlakla davran.'),
   ],
   isyan: [
-    a(2, '256', 'Dinde zorlama yoktur'), a(16, '90'), a(42, '39'), a(3, '104'), a(57, '25', 'insanların doğru (adaletli) hareket etmeleri için peygamberlere kitap ve ölçü indirdik'), a(30, '41'),
+    a(14, '42'), a(42, '43'),
+    a(16, '90'), a(42, '39'), a(3, '104'), a(57, '25', 'insanların doğru (adaletli) hareket etmeleri için peygamberlere kitap ve ölçü indirdik'), 
     a(4, '135', 'Ey İnananlar! Kendiniz, ana babanız ve yakınlarınız aleyhlerine de olsa, Allah için şahit olarak adaleti gözetin'),
     a(5, '8', 'Bir topluluğa olan öfkeniz sizi adaletsizliğe sürüklemesin; adil olun'),
     a(11, '112'), a(17, '37'),
@@ -246,22 +249,24 @@ export const CONTENT: Record<MoodId, Item[]> = {
 
   // ───────── Gönül ─────────
   ozlem: [
-    a(12, '96'), a(50, '35'),
+    a(12, '96'), 
     a(28, '13'), a(28, '85', 'seni döneceğin yere döndürecektir'), a(12, '100', 'O zaman Yusuf: "Babacığım! İşte bu, vaktiyle gördüğüm rüyanın çıkışıdır; Rabbim onu gerçekleştirdi.'),
     a(28, '7', 'korkma, üzülme; Biz şüphesiz onu sana döndüreceğiz'), a(84, '6'), a(21, '89'), a(93, '4-5'),
     a(12, '84'), a(12, '94', 'Doğrusu ben Yusuf\'un kokusunu duyuyorum'), a(12, '87', 'Allah\'ın rahmetinden ümidinizi kesmeyin'),
-    a(2, '156'), a(89, '27-30'),
+    a(89, '27-30'),
     H.sevdigiIle,
   ],
   ask: [
+    a(2, '187', 'onlar sizin örtünüz, siz de onların örtülerisiniz'), a(2, '165', 'Müminlerin Allah\'ı sevmesi ise hepsinden kuvvetlidir.'),
     a(5, '54', 'Allah, sevdiği ve onların O\'nu sevdiği'),
-    a(2, '165', 'İnsanlar arasında, Allah\'ı bırakıp, O\'na koştukları eşleri tanrı olarak benimseyenler ve onları, Allah\'ı severcesine sevenler vardır. Müminlerin Allah\'ı sevmesi ise hepsinden kuvvetlidir.'), a(7, '189', 'Sizi bir nefisten yaratan ve gönlünün huzura kavuşacağı eşini de ondan var eden Allah\'tır.'),
-    a(2, '187', 'Oruç tuttuğunuz günlerin gecesi kadınlarınıza yaklaşmanız size helal kılındı, onlar sizin örtünüz, siz de onların örtülerisiniz.'), a(11, '90', 'doğrusu Rabbim merhamet eder ve çok sever'), a(25, '74'), a(60, '7'),
+    a(7, '189', 'Sizi bir nefisten yaratan ve gönlünün huzura kavuşacağı eşini de ondan var eden Allah\'tır.'),
+    a(11, '90', 'doğrusu Rabbim merhamet eder ve çok sever'), a(25, '74'), 
     a(30, '21'), a(3, '31'), a(85, '14'), a(19, '96'), a(20, '39', 'Ey Musa! Gözümün önünde yetişesin diye seni sevimli kıldım'),
     H.aileyeHayirli, H.sevdigiIle,
   ],
   sefkat: [
-    a(93, '9-10'), a(76, '8'), a(48, '29', 'Muhammed Allah\'ın elçisidir. Onun beraberinde bulunanlar, inkarcılara karşı sert, birbirlerine merhametlidirler.'), a(19, '14', 'katımızdan kalp yumuşaklığı ve safiyet verdik'), a(15, '88', 'inananları kanatların altına al'), a(16, '90'), a(2, '263'),
+    a(48, '29', 'birbirlerine merhametlidirler'),
+    a(93, '9-10'), a(76, '8'), a(19, '14', 'katımızdan kalp yumuşaklığı ve safiyet verdik'), a(15, '88', 'inananları kanatların altına al'), a(16, '90'), a(2, '263'),
     a(21, '107'), a(9, '128'), a(17, '24'), a(90, '17'),
     a(3, '159', 'Allah\'ın rahmetinden dolayı, sen onlara karşı yumuşak davrandın. Eğer kaba ve katı kalbli olsaydın, şüphesiz etrafından dağılır giderlerdi.'),
     h('Buhârî, Edeb 18; Müslim, Fezâil 65', 'Merhamet etmeyene merhamet olunmaz.'),
@@ -269,10 +274,11 @@ export const CONTENT: Record<MoodId, Item[]> = {
     h('Tirmizî, Birr 15', 'Küçüklerimize merhamet etmeyen, büyüklerimize saygı göstermeyen bizden değildir.'),
   ],
   dostluk: [
+    a(48, '29', 'birbirlerine merhametlidirler'),
     a(9, '71', 'Mümin erkekler ve mümin kadınlar birbirlerinin velileridir'), a(3, '103', 'Düşmandınız, kalblerinizin arasını uzlaştırdı da onun nimeti sayesinde kardeş oldunuz.'),
     a(8, '63', 'Eğer yeryüzünde olan her şeyi sarfetsen bile, sen onların kalblerini uzlaştıramazdın, ama Allah onları uzlaştırdı.'),
     a(49, '11', 'Ey inananlar! Bir topluluk bir diğerini alaya almasın, belki de onlar kendilerinden daha iyidirler.'), a(49, '12', 'Birbirinizin suçunu araştırmayın; kimse kimseyi çekiştirmesin; hangi biriniz ölü kardeşinin etini yemekten hoşlanır? Ondan tiksinirsiniz'),
-    a(48, '29', 'Muhammed Allah\'ın elçisidir. Onun beraberinde bulunanlar, inkarcılara karşı sert, birbirlerine merhametlidirler.'), a(17, '53'),
+    a(17, '53'),
     a(49, '10'), a(43, '67'),
     a(25, '27-28', 'O gün, zalim kimse ellerini ısırıp: "Keşke Peygamberle beraber bir yol tutsaydım, vay başıma gelene; keşke falancayı dost edinmeseydim.'),
     a(18, '28', 'Sabah akşam Rablerinin rızasını dileyerek O\'na yalvaranlarla beraber sen de sabret.'),
@@ -282,8 +288,9 @@ export const CONTENT: Record<MoodId, Item[]> = {
     h('Buhârî, İman 7; Müslim, İman 71', 'Sizden biriniz kendisi için istediğini kardeşi için de istemedikçe (gerçek anlamda) iman etmiş olmaz.'),
   ],
   aile: [
+    a(19, '32', 'anneme iyi davranmamı emretti'),
     a(46, '15', 'Biz insana, anne ve babasına karşı iyi davranmasını tavsiye etmişizdir; zira annesi, onu, karnında, zorluğa uğrayarak taşımış; onu güçlükle doğurmuştur.'),
-    a(19, '14', 'O, Allah\'tan sakınan ve anasına babasına karşı iyi davranan bir kimse idi'), a(19, '32', 'Çocuk: "Ben şüphesiz Allah\'ın kuluyum. Bana kitap verdi ve beni peygamber yaptı, nerede olursam olayım beni mübarek kıldı. Yaşadığım müddetçe namaz kılmamı, zekat vermemi ve anneme iyi davranmamı emretti.'),
+    a(19, '14', 'O, Allah\'tan sakınan ve anasına babasına karşı iyi davranan bir kimse idi'), 
     a(31, '15', 'dünya işlerinde onlarla güzel geçin'), a(71, '28', 'Rabbim! Beni, anamı, babamı, evime inanmış olarak gireni, inanan erkek ve kadınları bağışla'), a(28, '13'),
     a(27, '19', 'Rabbim! Bana ve ana babama verdiğin nimete şükürde, hoşnut olacağın işi yapmakta beni muvaffak kıl.'), a(30, '21'),
     a(17, '23'), a(17, '24'), a(31, '14'), a(25, '74'), a(14, '41'),
@@ -292,13 +299,13 @@ export const CONTENT: Record<MoodId, Item[]> = {
   ],
   nostalji: [
     a(29, '64'), a(93, '11'), a(18, '45'),
-    a(3, '140', 'bu günleri bazen lehe, bazen de aleyhe döndürüp duruyoruz'), a(30, '54'), a(18, '46'), a(57, '20', 'Bilin ki, dünya hayatı oyun, oyalanma, süslenme, aranızda övünme ve daha çok mal ve çocuk sahibi olmaktan ibarettir.'), a(59, '18'), a(103, '1-3'), a(12, '100', 'O zaman Yusuf: "Babacığım! İşte bu, vaktiyle gördüğüm rüyanın çıkışıdır; Rabbim onu gerçekleştirdi.'), a(93, '4-5'), a(16, '96', 'Sizde olanlar tükenir ama, Allah katında olanlar sonsuzdur, tükenmez.'), a(57, '23'), a(55, '26-27'), a(40, '67'),
+    a(3, '140', 'bu günleri bazen lehe, bazen de aleyhe döndürüp duruyoruz'), a(30, '54'), a(18, '46'), a(57, '20', 'Bilin ki, dünya hayatı oyun, oyalanma, süslenme, aranızda övünme ve daha çok mal ve çocuk sahibi olmaktan ibarettir.'), a(103, '1-3'), a(12, '100', 'O zaman Yusuf: "Babacığım! İşte bu, vaktiyle gördüğüm rüyanın çıkışıdır; Rabbim onu gerçekleştirdi.'), a(93, '4-5'), a(16, '96', 'Sizde olanlar tükenir ama, Allah katında olanlar sonsuzdur, tükenmez.'), a(57, '23'), a(55, '26-27'), a(40, '67'),
     h('Hâkim, el-Müstedrek 4/341', 'Beş şey gelmeden önce beş şeyin kıymetini bil: İhtiyarlıktan önce gençliğin, hastalıktan önce sağlığın, fakirlikten önce zenginliğin, meşguliyetten önce boş vaktin ve ölümden önce hayatın.'),
     h('Buhârî, Rikâk 1', 'İki nimet vardır ki insanların çoğu onların kıymetini bilmez: Sağlık ve boş vakit.'),
   ],
   gurbet: [
     a(16, '41'), a(17, '80'), a(21, '71'), a(67, '15'), a(106, '3-4'),
-    a(4, '100', 'Allah yolunda hicret eden kişi, yeryüzünde çok bereketli yer ve genişlik bulur.'), a(28, '22'), a(28, '24'), a(28, '85', 'seni döneceğin yere döndürecektir'), a(29, '26'), a(29, '56'), a(57, '4', 'Nerede olursanız olun, O, sizinle beraberdir.'), a(14, '37'), a(37, '99'), a(2, '156'), a(93, '6-8'), a(9, '40', 'inkar edenler onu Mekke\'den çıkardıklarında mağarada bulunan iki kişiden biri olarak Allah ona yardım etmişti. Arkadaşına (Ebu Bekir\'e) "Üzülme, Allah bizimledir" diyordu'),
+    a(4, '100', 'Allah yolunda hicret eden kişi, yeryüzünde çok bereketli yer ve genişlik bulur.'), a(28, '22'), a(28, '24'), a(28, '85', 'seni döneceğin yere döndürecektir'), a(29, '26'), a(29, '56'), a(57, '4', 'Nerede olursanız olun, O, sizinle beraberdir.'), a(14, '37'), a(37, '99'), a(93, '6-8'), a(9, '40', 'inkar edenler onu Mekke\'den çıkardıklarında mağarada bulunan iki kişiden biri olarak Allah ona yardım etmişti. Arkadaşına (Ebu Bekir\'e) "Üzülme, Allah bizimledir" diyordu'),
     H.garip,
   ],
   karsiliksiz: [
@@ -332,7 +339,7 @@ export const CONTENT: Record<MoodId, Item[]> = {
     H.gucluMumin, H.fidan,
   ],
   guc: [
-    a(3, '26'), a(35, '10', 'Kudret isteyen kimse bilsin ki, kudret, bütünüyle Allah\'ındır.'), a(31, '19'), a(20, '68'), a(95, '4'),
+    a(3, '26'), a(35, '10', 'Kudret isteyen kimse bilsin ki, kudret, bütünüyle Allah\'ındır.'), a(20, '68'), a(95, '4'),
     a(13, '11', 'Bir millet kendini bozmadıkça Allah onların durumunu değiştirmez.'), a(3, '139'),
     a(3, '160'), a(110, '1-3'), a(17, '37'),
     a(28, '77', 'Allah\'ın sana verdiği şeylerde, ahiret yurdunu gözet, dünyadaki payını da unutma; Allah\'ın sana yaptığı iyilik gibi, sen de iyilik yap'),
@@ -355,14 +362,14 @@ export const CONTENT: Record<MoodId, Item[]> = {
   ],
   ozgurluk: [
     a(41, '46'), a(94, '1-3'), a(17, '15', 'Kimse kimsenin günahını çekmez.'),
-    a(2, '256', 'Dinde zorlama yoktur'), a(90, '12-13'), a(10, '99'), a(17, '70'), a(76, '3'), a(88, '21-22'), a(67, '19'), a(29, '56'), a(13, '11', 'Bir millet kendini bozmadıkça Allah onların durumunu değiştirmez.'), a(28, '21'), a(53, '39'), a(39, '53'),
+    a(2, '256', 'Dinde zorlama yoktur'), a(90, '12-13'), a(10, '99'), a(17, '70'), a(67, '19'), a(29, '56'), a(13, '11', 'Bir millet kendini bozmadıkça Allah onların durumunu değiştirmez.'), a(28, '21'), a(53, '39'), 
     h('Buhârî, Cihâd 171', 'Esiri kurtarın, aç olanı doyurun, hastayı ziyaret edin.'),
     h('Ahmed b. Hanbel, Müsned 5/411', 'Arabın Arap olmayana, beyazın siyaha üstünlüğü yoktur; üstünlük ancak takva iledir.'),
   ],
 
   // ───────── Derinlik ve dinginlik ─────────
   huzur: [
-    a(9, '26', 'Bozgundan sonra Allah, Peygamberine, müminlere güvenlik verdi'), a(16, '97'), a(10, '9-10'), a(36, '58'), a(56, '25-26', 'Sadece selama karşılık selam sözü işitirler'), a(6, '82'), a(73, '8'),
+    a(16, '97'), a(10, '9-10'), a(36, '58'), a(56, '25-26', 'Sadece selama karşılık selam sözü işitirler'), a(6, '82'), a(73, '8'),
     a(48, '18', 'Gönüllerinde olanı da bilmiş, onlara güvenlik vermiş'),
     a(13, '28'), a(89, '27-30'), a(25, '63'),
     a(48, '4', 'İnananların, imanlarını kat kat artırmaları için, kalblerine güven indiren O\'dur.'),
@@ -377,11 +384,11 @@ export const CONTENT: Record<MoodId, Item[]> = {
     h('Müslim, İman 147', 'Allah güzeldir, güzelliği sever.'),
   ],
   hayal: [
-    a(47, '36', 'Doğrusu dünya hayatı oyun ve oyalanmadır.'), a(6, '32'), a(29, '64'), a(87, '16-17'), a(25, '47'),
+    a(78, '9'),
+    a(6, '32'), a(29, '64'), a(25, '47'),
     a(12, '100', 'O zaman Yusuf: "Babacığım! İşte bu, vaktiyle gördüğüm rüyanın çıkışıdır; Rabbim onu gerçekleştirdi.'), a(27, '88'),
     a(12, '4'), a(39, '42'), a(30, '23'),
     a(57, '20', 'Bilin ki, dünya hayatı oyun, oyalanma, süslenme, aranızda övünme ve daha çok mal ve çocuk sahibi olmaktan ibarettir.'),
-    a(18, '46'),
     h('Buhârî, Rikâk 1', 'İki nimet vardır ki insanların çoğu onların kıymetini bilmez: Sağlık ve boş vakit.'),
     h('Buhârî, Bed\'ü\'l-halk 11; Müslim, Rü\'yâ 1', 'Güzel rüya Allah\'tandır; kötü rüya şeytandandır.'),
   ],
@@ -423,8 +430,9 @@ export const CONTENT: Record<MoodId, Item[]> = {
     H.supheyiBirak,
   ],
   sevk: [
+    a(2, '165', 'Müminlerin Allah\'ı sevmesi ise hepsinden kuvvetlidir.'),
     a(73, '8'), a(17, '109'), a(19, '58', 'İşte bunlar Allah\'ın kendilerine nimetler sunduğu peygamberler; Adem\'in soyundan, Nuh ile beraber taşıdıklarımızdan; İbrahim ve İsmail\'in neslinden ve doğru yola erdirdiğimizden, seçip beğendiklerimizdendirler. Rahman\'ın ayetleri onlara okunduğu zaman ağlayarak secdeye kapanırlardı'), a(23, '1-2'),
-    a(32, '16', 'vücudlarını yataklardan uzak tutup korkarak ve umarak Rablerine yalvaranlar'), a(6, '162'), a(2, '165', 'İnsanlar arasında, Allah\'ı bırakıp, O\'na koştukları eşleri tanrı olarak benimseyenler ve onları, Allah\'ı severcesine sevenler vardır. Müminlerin Allah\'ı sevmesi ise hepsinden kuvvetlidir.'), a(3, '191'), a(13, '28'),
+    a(32, '16', 'vücudlarını yataklardan uzak tutup korkarak ve umarak Rablerine yalvaranlar'), a(6, '162'), a(3, '191'), a(13, '28'),
     a(8, '2', 'İnananlar ancak, o kimselerdir ki Allah anıldığı zaman kalbleri titrer, ayetleri okunduğu zaman bu onların imanlarını artırır.'),
     a(39, '23', 'Rablerinden korkanların, bu Kitap\'tan tüyleri ürperir, sonra hem derileri ve hem de kalbleri Allah\'ın zikrine yumuşar ve yatışır.'),
     a(33, '41-42'), a(7, '205'),

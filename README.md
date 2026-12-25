@@ -39,8 +39,9 @@ Ruh hâlini tahmin eden modeli kendimiz eğitiyoruz. Telefonda çalışır; API 
 
 ## Ayet ve hadisler
 
-- **Ayetler (545 referans, 352 farklı ayet; hâl başına 10–18):** `src/content.ts` içinde yalnızca sure/ayet numarası tutulur. Meal ve Arapça metin `npm run ayat` komutuyla **Diyanet İşleri Başkanlığı meali** verisinden (tanzil.net `tr.diyanet`, `quran-json` paketi) `src/data/ayat.json` dosyasına üretilir. Uzun ayetlerde gösterilen kesit mealde **kelimesi kelimesine** geçmek zorundadır; geçmezse komut hata verir. Kesitli ayetlerde Arapça metin gösterilmez (tam metin ile kısmi meal karışmasın diye).
+- **Ayetler (532 referans, 339 farklı ayet; hâl başına 10–18):** `src/content.ts` içinde yalnızca sure/ayet numarası tutulur. Meal ve Arapça metin `npm run ayat` komutuyla **Diyanet İşleri Başkanlığı meali** verisinden (tanzil.net `tr.diyanet`, `quran-json` paketi) `src/data/ayat.json` dosyasına üretilir. Uzun ayetlerde gösterilen kesit mealde **kelimesi kelimesine** geçmek zorundadır; geçmezse komut hata verir. Kesitli ayetlerde Arapça metin gösterilmez (tam metin ile kısmi meal karışmasın diye).
 - **Hadisler (65):** Ağırlık ayetlerdedir; bir sayfada 3 ayete karşı 1 hadis gösterilir. Elle derlenmiş, kaynağı (Buhârî, Müslim, Tirmizî…) yazılı özet meallerdir. Yayına almadan önce bir ilahiyatçıya kontrol ettirmen önerilir.
+- **Gönül sözleri (82):** Ana kısımdan ayrı, isteyenin açtığı bölüm (`src/sozler.ts`, `src/Sozler.tsx`). Yunus Emre, Mevlânâ, İbn Atâullah, Kuşeyrî Risâlesi'ndeki ilk sûfîler, Niyâzî-i Mısrî, Hacı Bayrâm-ı Velî ve Erzurumlu İbrahim Hakkı. Arapça/Farsça olanların Türkçesi anlam özetidir.
 
 Ayet eklemek için `src/content.ts`'de ilgili hâle `a(sure, 'ayet')` veya `a(sure, 'ayet', 'mealden birebir kesit')` ekle, sonra:
 ```bash

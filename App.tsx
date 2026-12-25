@@ -17,6 +17,7 @@ import { clearDeviceHistory, deviceSupported, hasDevicePermission, openAppSettin
 import { getSource, setSource, Source } from './src/source';
 import { AI_URL, AiInfo, attachAi, clearAiCache, isAiEnabled, setAiEnabled } from './src/ai';
 import { Settings } from './src/Settings';
+import { Sozler } from './src/Sozler';
 import { Welcome } from './src/Welcome';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import {
@@ -54,6 +55,7 @@ export default function App() {
   const [aiInfo, setAiInfo] = useState<AiInfo | null>(null);
   const [aiOn, setAiOn] = useState(true);
   const [settingsOpen, setSettingsOpen] = useState(false);
+  const [sozlerOpen, setSozlerOpen] = useState(false);
   const [chipsExpanded, setChipsExpanded] = useState(false);
   const [source, setSourceState] = useState<Source | null>(null);
   const [model, setModel] = useState<Model | null>(null);
@@ -518,6 +520,9 @@ export default function App() {
                 {' · hepsi bitince baştan başlar'}
               </Text>
             )}
+            <Pressable style={styles.linkBtn} onPress={() => setSozlerOpen(true)} accessibilityRole="button">
+              <Text style={[styles.link, { color: theme.accent }]}>📖 Gönül sözleri: Yunus, Mevlânâ ve diğerleri  ›</Text>
+            </Pressable>
           </FadeIn>
         )}
 
@@ -580,6 +585,7 @@ export default function App() {
           özet olarak verilmiştir. Şarkı sözleri LRCLIB'den alınır. Bu uygulama bir tahmin yapar; gerçek hâlini en iyi sen bilirsin.
         </Text>
       </ScrollView>
+      <Sozler visible={sozlerOpen} moods={active} theme={theme} onClose={() => setSozlerOpen(false)} />
       <Settings
         visible={settingsOpen}
         onClose={() => setSettingsOpen(false)}
